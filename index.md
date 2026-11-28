@@ -1,0 +1,43 @@
+---
+layout: home
+title: SaraçCAD Dokümantasyon
+description: 2D deri kalıbı CAD, parametrik dikiş, 3D montaj ve 1:1 üretim çıktıları için resmî Türkçe rehber.
+image: /images/editor-2d.png
+hero:
+  name: SaraçCAD
+  text: Deri kalıbını milimetre hassasiyetinde tasarla
+  tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF, DXF ve STL
+  image:
+    src: /images/editor-2d.png
+    alt: SaraçCAD 2D editörü
+  actions:
+    - theme: brand
+      text: Başla
+      link: /getting-started/what-is-saraccad
+    - theme: alt
+      text: Kısayollar
+      link: /cloud/shortcuts
+features:
+  - icon: 📐
+    title: Hassas 2D çizim
+    details: Snap, çeyreğe duyarlı sayısal giriş, komut satırı ve profesyonel düzenleme araçları.
+    link: /drawing/basics
+  - icon: 🧵
+    title: Parametrik dikiş
+    details: Adım, delik tipi, köşe optimizasyonu ve çok parçalı delik aktarımı.
+    link: /stitching/parametric-stitch
+  - icon: 🧊
+    title: 3D montaj ve BOM
+    details: Deri dokuları, patlatılmış görünüm, montaj kılavuzu ve malzeme listesi.
+    link: /3d/assembly-scene
+  - icon: 🖨️
+    title: Üretime hazır çıktı
+    details: 20 mm bindirmeli 1:1 PDF, mm DXF ve delik izolasyonlu STL.
+    link: /export/pdf-1to1
+---
+
+<VideoTutorial videoId="" title="SaraçCAD ile deri kalıbı tasarımı" />
+
+::: tip Yeni misiniz?
+[SaraçCAD Nedir?](/getting-started/what-is-saraccad) sayfasından başlayın, ardından [5 dakikada ilk projenizi](/getting-started/first-project) oluşturun.
+:::

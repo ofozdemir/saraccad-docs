@@ -1,0 +1,106 @@
+---
+title: "Düzenleme Komutları"
+description: "SaraçCAD'de taşıma, kopyalama, aynalama, döndürme, kırpma, uzatma, birleştirme, köşe yuvarlama ve ofset komutlarını adım adım kullanın."
+image: /images/editor-2d.png
+---
+
+Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](./basics.md), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md) sayfasına bakın.
+
+<VideoTutorial videoId="" title="Düzenleme komutları: taşı, kopyala, aynala, döndür" />
+
+## Taşı ve Kopyala
+
+`M` (Taşı) ve `CO` (Kopyala) aynı akışı kullanır; fark kopyalama döngüsünün tekrar etmesidir.
+
+| Adım | Komut satırı mesajı | Yapılacak işlem |
+| --- | --- | --- |
+| 1 | *Taşınacak objeleri seçin ve Enter ile onaylayın* | Nesnelere tıklayın veya pencere çizin; birden fazla seçim için `Shift + tıklama`. |
+| 2 | *Seçimi onayla* | `Enter` veya **sağ tuş** ile seçimi bitirin. |
+| 3 | *1. Adım: Referans (Baz) Noktası Seç* | Taşımanın başlangıç noktasını tıklayın (snap kullanın). |
+| 4 | *2. Adım: Hedef nokta veya mesafe* | Hedefi tıklayın ya da mesafeyi yazıp `Enter`'a basın. |
+
+1. **Seçimi yapın.** `M`'ye basın, parçayı tıklayın ve `Enter`'a basın.
+2. **Baz noktayı seçin.** Köşe veya uç noktaya snap ile tıklayın. Bu nokta taşınan geometrinin referansıdır.
+3. **Hedefi belirleyin.** Fareyle tıklayabilir veya `40` yazıp `Enter`'a basabilirsiniz. Sayı yazarsanız yön, baz noktadan imlece doğru olan yön kullanılır.
+4. **Kopyalamayı tekrarlayın.** `CO` ile aynı adımları uygulayın; her yeni hedef bir kopya daha oluşturur. Referans noktası sabit kalır, mesafeler aynı bazdan ölçülür.
+5. **Döngüyü bitirin.** `Esc`'ye basın veya komut satırında boş `Enter` yapın. Komut satırı *Kopyalama tamamlandı.* mesajını gösterir.
+
+::: tip
+Hedef noktayı seçerken `Shift` basılı tutarsanız hareket 0°/45°/90° katlarına kilitlenir. Ardından `40` yazarsanız parça tam yatay, dikey veya 45° yönde 40 mm taşınır. Aynı kilidi sürükleme sırasında da kullanabilirsiniz.
+:::
+
+## Ayna (Mirror)
+
+`MI`, simetrik parçaları hızlı üretir. En pratik yöntem, mevcut bir çizgiyi veya kendi bloğunun kenarını eksen olarak kullanmaktır.
+
+1. `MI`'ye basın.
+2. Aynalanacak nesneleri tıklayın veya pencere çizerek seçin; `Enter` ya da sağ tuş ile onaylayın.
+3. **Tek tıklamalı yöntem:** Mevcut bir çizgiye, bloğun kenarına veya parça sınırına tıklayın. SaraçCAD o kenarı ayna ekseni olarak algılar ve yansımayı anında uygular.
+4. **İki noktalı yöntem:** Uygun kenar yoksa eksenin ilk ve ikinci noktasını sırayla tıklayın; ikinci noktada aynalama tamamlanır.
+5. **Kaynağı silme ayarını kontrol edin.** Komut satırında *Kaynağı sil? Hayır/Kopyala* veya *Kaynağı sil? Evet/Sil* seçeneği görünür. Varsayılan **Hayır/Kopyala**'dır; yani orijinal korunur.
+
+::: warning
+Kaynağı sil seçeneği açıkken aynalanan orijinal nesne silinir. Kartlık veya cüzdan gibi iki parçalı kalıplarda genellikle orijinali korumak istersiniz; varsayılan ayarı değiştirmeden bırakın.
+:::
+
+## Döndür (Rotate)
+
+`RO` iki modda çalışır: pivot gizmosunu sürükleyerek veya açı yazıp `Enter`'a basarak.
+
+1. `RO`'ya basın. Nesneye tıklayarak veya `Shift + sürükleme` ile pencere çizerek seçin. Komut satırı seçili nesne sayısını ve açıyı gösterir.
+2. **Pivotı ayarlayın.** Varsayılan pivot seçimin sınırlayıcı kutusunun merkezidir. Gizmoyu fare ile sürükleyebilir veya *Pivot Noktası Seç* düğmesine basıp bir nesne noktasına tıklayabilirsiniz. Pivot taşınırsa dönüş merkezi ve gizmo birlikte hareket eder.
+3. **Açı verin.** Komut satırına `90`, `-45` veya `12.5` yazıp `Enter`'a basın. Pozitif değer standart yönde döndürür.
+4. **Alternatif olarak sürükleyin.** Pivot çevresinde boş alanda fareyi sürükleyin; açı canlı güncellenir. `Shift + sürükleme` seçim penceresi açar, döndürme yapmaz.
+5. **Çıkın.** `Esc` aracı bırakır; `rotateAngle` ve pivot sıfırlanır.
+
+## Kes, Uzat ve Birleştir
+
+| Komut | Kısayol | Kullanım | Sonuç |
+| --- | --- | --- | --- |
+| Trim | `TR` | Kırpılacak parçaya tıklayın. | Tıklama noktasını çevreleyen iki kesişim arasındaki parça kaldırılır. |
+| Extend | `EX` | Uzatılacak çizgi veya yaya tıklayın. | Nesne en yakın sınıra kadar uzatılır. |
+| Join | `J` | Birbirine bağlı çizgileri seçin. | Seçim tek polyline'a dönüşür; 3D montaj ve dikiş dağıtımı için gerekir. |
+
+Kes ve uzat işlemleri snappe duyarlıdır: kesişim noktalarına yaklaşmak için `K`'yi açık tutun. Bir yayın uzatılması, yay merkezinin korunup uç açısının değiştirilmesi anlamına gelir.
+
+::: tip
+`J` ile birleştirmeden önce uç noktaların gerçekten çakıştığından emin olun. Görsel olarak yakın ama koordinat olarak farklı uçlar birleşmez; `DI` (Ölç) ile aralığı kontrol edip gerekirse uç noktaya snap ile taşıyın.
+:::
+
+## Köşe yuvarla ve ofset
+
+**Köşe Yuvarla (`F`):** Varsayılan radyüs 5 mm'dir. İki kullanım biçimi vardır:
+
+1. Komut satırına `F 10` yazıp `Enter`'a basın; radyüs 10 mm olur ve araç açılır.
+2. Aracı açtıktan sonra `F`'ye basıp sayı yazın; komut satırı *Fillet radyüsü: 10.00 mm* mesajını gösterir. Ardından köşeye tıklayın.
+
+**Ötele (`O`):**
+
+1. `O`'ya basın ve mesafeyi yazın (örn. `5`). Komut satırı *Offset mesafesi: 5.00 mm — nesneye, sonra yön tarafına tıklayın.* der.
+2. Ötelenecek nesneye tıklayın.
+3. Hangi tarafta kopya oluşacağını belirtmek için nesnenin ilgili tarafına tıklayın.
+
+Dikiş payı için ofset mesafesi genellikle 4–6 mm, küçük kartlıklarda 3–5 mm aralığındadır. Ofset sonucu yeni bir nesnedir; orijinal korunur.
+
+## Tipik düzenleme sırası
+
+Pratik bir çalışma oturumu şöyle görünür:
+
+1. Konturu `R` veya `P` ile çiz.
+2. `F` ile dış köşeleri yuvarla.
+3. `O` ile iç dikiş hattını oluştur.
+4. `MI` ile simetrik parçayı ekle; kaynağı koru.
+5. `TR` ve `EX` ile taşan parçaları temizle.
+6. `J` ile segmentleri tek polyline yap.
+7. `RO` veya `M` ile yerleşimi sonlandır.
+8. `S` ile dikiş deliklerini dağıt ve `DI` ile ölçüyü doğrula.
+
+::: warning
+Kilitli katmandaki nesneler taşınamaz ve silinemez. Komut satırında *Katman kilitli; nesneler taşınamadı.* mesajını görürseniz sağ paneldeki kilit simgesini kaldırın. Değişiklikler `Ctrl/⌘ + Z` ile geri alınabilir, `Ctrl/⌘ + Y` ile yinelenir.
+:::
+
+## İlgili sayfalar
+
+- Araç kısayollarının tamamı: [Temel Çizim Araçları](./basics.md)
+- Shift/Alt ve sayısal giriş ayrıntıları: [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md)
+- İlk kalıbınızı oluşturma: [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](../getting-started/first-project.md)

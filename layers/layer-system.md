@@ -1,0 +1,76 @@
+---
+title: Katman Sistemi
+description: SaraçCAD'deki altı varsayılan katmanın renkleri, çizgi stilleri, görünürlük ve kilit ayarları ile üretim çıktısı üzerindeki etkileri.
+image: /images/layer-manager.png
+---
+
+# Katman Sistemi
+
+SaraçCAD'de her çizgi, çoklu çizgi, yay, metin, dikiş dizisi veya aksesuar bir katmana ait olur. Katmanlar yalnızca renk ve çizgi stili sağlamaz; hangi nesnelerin kesileceğini, hangilerinin yalnızca yardımcı olduğunu ve lazer/PDF/STL çıktısına gireceğini de belirler. Katman yöneticisi sağ panelin **Katmanlar** sekmesindedir. Üst menüdeki **Katman Yöneticisini Aç** komutu da aynı paneli gösterir.
+
+## Varsayılan katmanlar
+
+Proje açıldığında altı katman hazır gelir. Her katmanın görünürlük (`visible`) ve kilit (`locked`) durumu bağımsız değiştirilebilir.
+
+| Katman kimliği | Türkçe ad | İngilizce ad | Renk | Çizgi stili | Kullanım amacı |
+| --- | --- | --- | --- | --- | --- |
+| `cut` | Kesim Çizgisi | Cut Line | `#ff4d4d` | düz (`solid`) | Lazer kesim ana hattı; üretim çıktısının esasını oluşturur |
+| `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | kesikli (`dashed`) | Dikiş payı hattı ve parametrik delik dizileri |
+| `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | taralı (`hatched`) | Tıraşlanıp yapıştırılacak alanlar |
+| `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | çizgi-nokta (`dashdot`) | Katlanma ve büküm eksenleri |
+| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | kesikli (`dashed`) | Lazerle kazınacak yazı ve desenler |
+| `reference` | Referans / Ölçü | Reference | `#8b98a8` | kesikli (`dashed`) | Ölçü ve yerleşim yardımcıları; **çıktıya dahil edilmez** |
+
+Katman listesindeki sayı, o katmandaki nesne sayısını gösterir. Aktif katmanın sol kenarı vurgulanır; yeni çizilen nesneler aktif katmana yazılır.
+
+::: tip
+Kesim hattını her zaman `cut` katmanında, dikiş deliklerini ise `stitch` katmanında çizin. Bu ayrım, lazer DXF çıktısının yalnızca gerçek kesim konturlarını almasını ve 3D montajda deliklerin doğru parçaya bağlanmasını sağlar.
+:::
+
+## Katman yöneticisini kullanma
+
+1. Sağ panelde **Katmanlar** sekmesini açın. **Katman Yöneticisi** başlığının yanında kaç katman olduğu gösterilir.
+2. Etkin katman olmak için satıra tıklayın. Sonraki çizim komutları bu katmana kaydedilir.
+3. Satırın sağındaki göz simgesiyle katmanı gizleyin veya yeniden gösterin. Gizli katman satırı soluklaşır; nesneler tuvalde görünmez.
+4. Kilit simgesiyle katmanı kilitleyin. Kilitli katmandaki nesneler seçilemez, taşınamaz ve düzenlenemez; satırda küçük kilit simgesi görünür.
+5. Çizimden bir veya daha fazla nesne seçin, katman satırına **sağ tıklayın** ve **Seçili objeleri bu katmana taşı** komutunu çalıştırın. Hedef katman kilitliyse komut devre dışıdır.
+6. **Görünüm Ayarları** bölümünden kesim dışı katmanları, dikiş deliklerini, ölçü etiketlerini ve blok çizgisi/adını ayrı ayrı açıp kapatın.
+
+| Görünüm anahtarı | Etkisi |
+| --- | --- |
+| Kesim dışı katmanları göster | `stitch`, `glue`, `crease`, `laser`, `reference` nesnelerini tuvalde gösterir/gizler |
+| Dikiş deliklerini göster | Dikiş dizilerine ait delik işaretlerini gösterir/gizler |
+| Ölçü etiketleri | Ölçü nesnelerinin yazılarını gösterir/gizler |
+| Blok çizgisi ve adı | Blok sınırını ve parça adını gösterir/gizler |
+
+::: warning
+Katmanı kilitlemek nesneleri silmez; yalnızca düzenlemeyi engeller. Bir nesneyi taşıyamıyorsanız önce nesnenin kendi kilidini ve ait olduğu katmanın kilidini kontrol edin.
+:::
+
+## Katmanlar ve üretim çıktısı
+
+- **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı hiçbir çıktıya dahil edilmez; dikiş ve katlama katmanları da kesim dosyasına girmez.
+- **1:1 PDF:** Kesim konturları, dikiş delikleri ve katlama çizgileri birlikte yerleştirilir. Referans/ölçü yardımcıları üretim sayfasında yer almaz.
+- **3D montaj:** Bloklar `thickness` değeri kadar extrude edilir; dikiş dizileri delik ve iplik olarak, aksesuarlar ise `cutsHole` ayarına göre delik olarak işlenir.
+- **Üretim özeti:** Kesim uzunluğu ve alan yalnızca `cut` katmanından; parça sayısı bloklardan; delik ve ip uzunluğu dikiş dizilerinden hesaplanır.
+
+Katmanlarla ilgili tipik bir iş akışı:
+
+1. `cut` katmanını etkinleştirin ve kapalı parça konturunu çizin.
+2. `crease` katmanına katlama eksenini, `glue` katmanına yapıştırma alanını ekleyin.
+3. `reference` katmanına 1:1 kart veya banknot şablonu yerleştirin; bu nesne kesilmez.
+4. `stitch` katmanında dikiş hattını çizin ve delikleri üretin; ayrıntı için [Parametrik Dikiş Motoru](../stitching/parametric-stitch.md) sayfasına bakın.
+5. Nesneleri [Blok ve Parça Yönetimi](./block-management.md) ile parçalara bağlayıp 3D montajda kat sırasını doğrulayın.
+
+## Sık yapılan hatalar
+
+| Belirti | Nedeni | Çözüm |
+| --- | --- | --- |
+| Lazer dosyasında ölçü çizgileri görünüyor | Ölçü nesnesi `cut` katmanına çizilmiş | Nesneyi `reference` katmanına taşıyın |
+| Dikiş delikleri kesim dosyasında görünmüyor | Normal davranış | Dikiş delikleri PDF/3D/STL içindir; kesim DXF'i yalnızca `cut` kullanır |
+| Yeni çizim yanlış renkte | Aktif katman farklı | Katman satırına tıklayarak doğru katmanı etkinleştirin |
+| Nesne taşınmıyor | Katman veya nesne kilitli | Kilit simgesine tıklayın |
+
+::: tip
+Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) içindeki referans seçeneklerini kullanın.
+:::

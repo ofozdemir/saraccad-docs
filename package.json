@@ -1,0 +1,16 @@
+{
+  "name": "saraccad-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SaraçCAD documentation — static, multilingual, LLM-friendly VitePress site",
+  "scripts": {
+    "dev": "vitepress dev . --port 5174 --host",
+    "build": "vitepress build .",
+    "preview": "vitepress preview . --port 5174 --host"
+  },
+  "devDependencies": {
+    "minisearch": "^7.2.0",
+    "vitepress": "^1.6.4"
+  }
+}

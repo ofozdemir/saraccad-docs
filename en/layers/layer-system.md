@@ -1,0 +1,76 @@
+---
+title: Layer System
+description: The six default layers in SaraçCAD, their colours and line styles, visibility and lock settings, and their effect on production output.
+image: /images/layer-manager.png
+---
+
+# Layer System
+
+In SaraçCAD every line, polyline, arc, text object, stitch row and accessory belongs to a layer. Layers do more than supply a colour and line style: they decide which objects are cut, which are helpers and what enters laser, PDF and STL output. The layer manager lives on the **Layers** tab of the right panel. The top-menu **Open Layer Manager** command opens the same panel.
+
+## Default layers
+
+Six layers are ready when a project opens. Each layer has its own visible (`visible`) and locked (`locked`) state.
+
+| Layer ID | Turkish name | English name | Colour | Line style | Purpose |
+| --- | --- | --- | --- | --- | --- |
+| `cut` | Kesim Çizgisi | Cut Line | `#ff4d4d` | solid | Main laser-cut path; the basis of production output |
+| `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line and parametric hole rows |
+| `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Areas to skive and glue |
+| `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | dashdot | Folding and bending axes |
+| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | dashed | Text and patterns to laser-engrave |
+| `reference` | Referans / Ölçü | Reference | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
+
+The number next to a layer shows how many entities it contains. The active layer is highlighted on its left edge; newly drawn objects are written to the active layer.
+
+::: tip
+Always draw the cut outline on `cut` and stitch holes on `stitch`. This separation keeps laser DXF files limited to real cut contours and lets 3D assembly attach holes to the correct part.
+:::
+
+## Using the layer manager
+
+1. Open the **Layers** tab in the right panel. The **Layer Manager** heading shows how many layers exist.
+2. Click a row to make it active. Subsequent drawing commands are saved to that layer.
+3. Use the eye icon on the right of the row to hide or show the layer. A hidden row is dimmed and its objects disappear from the canvas.
+4. Use the lock icon to lock the layer. Objects on a locked layer cannot be selected, moved or edited; a small lock icon appears on the row.
+5. Select one or more objects on the canvas, **right-click** a layer row and run **Move selected objects to this layer**. The command is disabled when the target layer is locked.
+6. In **View Settings** toggle non-cut layers, stitch holes, dimension labels and the block line/name independently.
+
+| View toggle | Effect |
+| --- | --- |
+| Show non-cut layers | Shows or hides `stitch`, `glue`, `crease`, `laser` and `reference` objects on the canvas |
+| Show stitch holes | Shows or hides hole markers belonging to stitch rows |
+| Dimension labels | Shows or hides dimension entity labels |
+| Block line and name | Shows or hides the block boundary and part name |
+
+::: warning
+Locking a layer does not delete its objects; it only prevents editing. If an object will not move, check both the object's own lock and its layer's lock.
+:::
+
+## Layers and production output
+
+- **Laser DXF:** Laser cutting uses only the `cut` layer. The Reference layer is excluded from all output; stitch and crease layers do not enter the cut file.
+- **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed on the production page.
+- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`.
+- **Production summary:** Cut length and area are calculated only from the `cut` layer, part count from blocks, and hole and thread length from stitch rows.
+
+A typical layer workflow:
+
+1. Activate `cut` and draw the closed part contour.
+2. Add the fold axis on `crease` and the glue area on `glue`.
+3. Place a 1:1 card or banknote template on `reference`; this object is not cut.
+4. Draw the stitch line on `stitch` and generate holes; see [Parametric Stitch Engine](/en/stitching/parametric-stitch).
+5. Connect the objects to parts with [Block and Part Management](/en/layers/block-management) and check the stack order in 3D assembly.
+
+## Common mistakes
+
+| Symptom | Cause | Fix |
+| --- | --- | --- |
+| Dimension lines appear in the laser file | Dimension entity was drawn on `cut` | Move it to `reference` |
+| Stitch holes are missing from the cut file | Expected behaviour | Stitch holes are for PDF/3D/STL; laser DXF uses only `cut` |
+| New drawing has the wrong colour | A different layer is active | Click the correct layer row to activate it |
+| Object will not move | Object or layer is locked | Click the lock icon to unlock it |
+
+::: tip
+To keep ready 1:1 reference templates out of production layers, use the reference options in the [Parametric Pattern Wizard](/en/stitching/wizard).
+:::

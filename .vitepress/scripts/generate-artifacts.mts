@@ -1,0 +1,289 @@
+import { existsSync } from 'node:fs'
+import { copyFile, mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises'
+import path from 'node:path'
+
+interface BuildSiteConfig {
+  outDir: string
+  srcDir: string
+  pages: string[]
+  logger?: { info?: (message: string) => void }
+}
+
+interface ArtifactOptions {
+  siteUrl: string
+  docsUrl: string
+}
+
+interface DocPage {
+  file: string
+  route: string
+  lang: 'tr' | 'en'
+  title: string
+  description: string
+  image: string
+  modified: string
+  markdown: string
+  headings: string[]
+}
+
+const ORDER = [
+  'index.md',
+  'getting-started/what-is-saraccad.md',
+  'getting-started/interface-tour.md',
+  'getting-started/first-project.md',
+  'drawing/basics.md',
+  'drawing/precision-and-snaps.md',
+  'drawing/editing.md',
+  'layers/layer-system.md',
+  'layers/block-management.md',
+  'stitching/parametric-stitch.md',
+  'stitching/transfer-and-accessories.md',
+  'stitching/wizard.md',
+  '3d/assembly-scene.md',
+  '3d/guide-and-bom.md',
+  'export/pdf-1to1.md',
+  'export/dxf-laser.md',
+  'export/stl-3dprint.md',
+  'export/import-formats.md',
+  'cloud/projects-and-sharing.md',
+  'cloud/shortcuts.md',
+  'cloud/faq.md',
+]
+
+const TOOL_INDEX = [
+  ['Select / Seç', 'Esc'], ['Line / Doğru', 'L'], ['Polyline / Çoklu Çizgi', 'P'],
+  ['Rectangle / Dikdörtgen', 'R'], ['Circle / Daire', 'C'], ['Arc / Yay', 'A'],
+  ['Spline', 'SPL'], ['Dimension / Ölçü', 'D'], ['Hatch / Tarama', 'H'],
+  ['Text / Yazı', 'T'], ['Measure / Ölç', 'DI'], ['Pan / Kaydır', 'PAN'],
+  ['Fillet / Köşe Yuvarla', 'F'], ['Offset / Ötele', 'O'], ['Move / Taşı', 'M'],
+  ['Copy / Kopyala', 'CO'], ['Mirror / Ayna', 'MI'], ['Trim / Kes', 'TR'],
+  ['Extend / Uzat', 'EX'], ['Join / Birleştir', 'J'], ['Rotate / Döndür', 'RO'],
+  ['Stitch / Dikiş Deliği', 'S'], ['Burn / Yak', 'YK'], ['Deboss / Baskı', 'BS'],
+  ['Grid / Izgara', 'G'], ['Snap', 'K'], ['Flip H / Yatay Çevir', 'Shift+H'],
+  ['Flip V / Dikey Çevir', 'Shift+V'],
+] as const
+
+const stripQuotes = (value: string) => value.trim().replace(/^['"]|['"]$/g, '')
+const stripMarkdown = (value: string) => value
+  .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+  .replace(/[`*_~]/g, '')
+  .trim()
+
+function frontmatter(markdown: string, key: string): string {
+  const match = markdown.match(new RegExp(`^${key}:\\s*(.+)$`, 'm'))
+  return match ? stripQuotes(match[1]) : ''
+}
+
+function routeFromFile(file: string): { route: string; lang: 'tr' | 'en' } {
+  const normalized = file.replace(/\\/g, '/').replace(/\.md$/, '')
+  if (normalized === 'index') return { route: '/', lang: 'tr' }
+  if (normalized === 'en/index') return { route: '/en/', lang: 'en' }
+  if (normalized.startsWith('en/')) return { route: `/en/${normalized.slice(3)}`, lang: 'en' }
+  return { route: `/${normalized}`, lang: 'tr' }
+}
+
+function urlFor(route: string, docsUrl: string): string {
+  const clean = route.replace(/^\/+|\/+$/g, '')
+  return new URL(clean ? `${clean}/` : '', docsUrl).toString()
+}
+
+function alternateRoutes(route: string): { tr: string; en: string } {
+  if (route === '/') return { tr: '/', en: '/en/' }
+  if (route === '/en/') return { tr: '/', en: '/en/' }
+  if (route.startsWith('/en/')) return { tr: route.replace(/^\/en/, '') || '/', en: route }
+  return { tr: route, en: `/en${route}` }
+}
+
+function escapeHtml(value: string): string {
+  return value.replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[char] ?? char)
+}
+
+function escapeXml(value: string): string {
+  return escapeHtml(value)
+}
+
+function jsonLd(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e')
+}
+
+async function collectPages(site: BuildSiteConfig): Promise<DocPage[]> {
+  const pages: DocPage[] = []
+  for (const file of site.pages.filter((item) => item.endsWith('.md') && !/(^|\/)README\.md$/.test(item))) {
+    const source = path.join(site.srcDir, file)
+    const markdown = await readFile(source, 'utf8')
+    const { route, lang } = routeFromFile(file)
+    const info = await stat(source)
+    const title = frontmatter(markdown, 'title')
+      || stripMarkdown((markdown.match(/^#\s+(.+)$/m)?.[1] ?? route))
+    const description = frontmatter(markdown, 'description')
+      || stripMarkdown(markdown.split('\n').find((line) => line.trim() && !line.startsWith('#') && !line.startsWith('---')) ?? '')
+    const image = frontmatter(markdown, 'image') || '/images/editor-2d.png'
+    const headings = [...markdown.matchAll(/^##\s+(.+)$/gm)]
+      .map((match) => stripMarkdown(match[1]))
+      .filter((heading) => !/^(see also|ayrıca bakınız|kaynaklar|sources)$/i.test(heading))
+      .slice(0, 12)
+    pages.push({
+      file, route, lang, title, description, image,
+      modified: info.mtime.toISOString().slice(0, 10),
+      markdown, headings,
+    })
+  }
+  const rank = (page: DocPage) => {
+    const base = page.lang === 'en' ? `en/${page.file.replace(/^en\//, '')}` : page.file
+    const index = ORDER.indexOf(base)
+    return index === -1 ? ORDER.length : index
+  }
+  return pages.sort((a, b) => rank(a) - rank(b) || a.route.localeCompare(b.route))
+}
+
+function htmlForRoute(outDir: string, route: string): string | null {
+  const relative = route.replace(/^\/+|\/+$/g, '')
+  const candidates = relative ? [path.join(outDir, relative, 'index.html'), path.join(outDir, `${relative}.html`)] : [path.join(outDir, 'index.html')]
+  return candidates.find((candidate) => existsSync(candidate)) ?? null
+}
+
+async function injectPageMetadata(page: DocPage, site: BuildSiteConfig, options: ArtifactOptions): Promise<void> {
+  const target = htmlForRoute(site.outDir, page.route)
+  if (!target) return
+  let html = await readFile(target, 'utf8')
+  const canonical = urlFor(page.route, options.docsUrl)
+  const alternates = alternateRoutes(page.route)
+  const imageUrl = new URL(page.image.replace(/^\//, ''), options.docsUrl).toString()
+  const language = page.lang === 'tr' ? 'tr-TR' : 'en-US'
+  const steps = page.headings.length
+    ? page.headings.map((name, index) => ({ '@type': 'HowToStep', position: index + 1, name }))
+    : [{ '@type': 'HowToStep', position: 1, name: page.lang === 'tr' ? 'Rehberi açın' : 'Open the guide' }]
+  const schema = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      '@id': `${canonical}#techarticle`,
+      headline: page.title,
+      description: page.description,
+      image: imageUrl,
+      dateModified: page.modified,
+      inLanguage: language,
+      author: { '@type': 'Organization', name: 'SaraçCAD', url: options.siteUrl },
+      publisher: { '@type': 'Organization', name: 'SaraçCAD', url: options.siteUrl },
+      mainEntityOfPage: canonical,
+      proficiencyLevel: 'Beginner to Advanced',
+      dependencies: 'SaraçCAD',
+      about: ['CAD', 'Leathercraft', 'Pattern Making', 'Laser Cutting', '3D Assembly'],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      '@id': `${canonical}#howto`,
+      name: page.title,
+      description: page.description,
+      image: imageUrl,
+      totalTime: 'PT5M',
+      step: steps,
+    },
+  ]
+  const head = [
+    `<link rel="canonical" href="${escapeHtml(canonical)}">`,
+    `<link rel="alternate" hreflang="tr" href="${escapeHtml(urlFor(alternates.tr, options.docsUrl))}">`,
+    `<link rel="alternate" hreflang="en" href="${escapeHtml(urlFor(alternates.en, options.docsUrl))}">`,
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtml(urlFor(alternates.tr, options.docsUrl))}">`,
+    `<meta property="og:locale" content="${language}">`,
+    `<meta property="og:title" content="${escapeHtml(page.title)}">`,
+    `<meta property="og:description" content="${escapeHtml(page.description)}">`,
+    `<meta property="og:url" content="${escapeHtml(canonical)}">`,
+    `<meta property="og:image" content="${escapeHtml(imageUrl)}">`,
+    `<meta name="twitter:title" content="${escapeHtml(page.title)}">`,
+    `<meta name="twitter:description" content="${escapeHtml(page.description)}">`,
+    `<meta name="twitter:image" content="${escapeHtml(imageUrl)}">`,
+    `<script type="application/ld+json">${jsonLd(schema)}</script>`,
+  ].join('\n')
+  html = html.replace(/<link rel="canonical"[^>]*>/g, '')
+    .replace(/<link rel="alternate" hreflang="(?:tr|en|x-default)"[^>]*>/g, '')
+    .replace(/<meta (?:property="og:(?:locale|title|description|url|image)"|name="twitter:(?:title|description|image)")[^>]*>/g, '')
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+    .replace('</head>', `${head}\n  </head>`)
+  await writeFile(target, html)
+}
+
+function llmsIndex(pages: DocPage[], options: ArtifactOptions): string {
+  const pathMap = new Map(pages.map((page) => [page.route, page]))
+  const line = (route: string) => {
+    const page = pathMap.get(route)
+    if (!page) return ''
+    return `- [${page.title}](${urlFor(route, options.docsUrl)}): ${page.description}`
+  }
+  const trRoutes = ORDER.map((file) => routeFromFile(file).route)
+  const enRoutes = ORDER.map((file) => routeFromFile(`en/${file}`).route)
+  const toolRows = TOOL_INDEX.map(([name, key]) => `  - ${name}: \`${key}\``).join('\n')
+  return `# SaraçCAD\n\n> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.\n> Official docs: ${options.docsUrl}\n> Language: Turkish (root) and English (/en/).\n\n## Core capabilities\n\n- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry and command line.\n- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension.\n- Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.\n- Blocks with thickness, grain direction, stack level and per-part hole isolation.\n- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, BOM and guide PDF.\n- Outputs: true 1:1 PDF with 20 mm overlap and a 50 mm / 10 mm L-ruler on every page, DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), STL with 0.5 mm embedded text, .sarac local projects, .lcc and .dxf import.\n- Cloud save and read-only / edit share links.\n\n## Tool and shortcut index\n\n${toolRows}\n\n## Turkish documentation\n\n${trRoutes.map(line).filter(Boolean).join('\n')}\n\n## English documentation\n\n${enRoutes.map(line).filter(Boolean).join('\n')}\n\n## Machine-readable full text\n\n- [llms-full.txt (all pages, TR + EN)](${new URL('llms-full.txt', options.docsUrl)})\n- [sitemap.xml](${new URL('sitemap.xml', options.docsUrl)})\n- [YouTube channel](https://www.youtube.com/@SaracCAD)\n`
+}
+
+function llmsFull(pages: DocPage[], options: ArtifactOptions): string {
+  const sections = pages.map((page) => {
+    const clean = page.markdown.replace(/^---[\s\S]*?---\s*/, '')
+    return `\n\n---\n\n# ${page.title} (${page.lang === 'tr' ? 'Türkçe' : 'English'})\n\nSource: ${urlFor(page.route, options.docsUrl)}\n\n${clean.trim()}`
+  })
+  return `# SaraçCAD — complete documentation corpus (TR + EN)\n\nGenerated for ChatGPT, Claude, Cursor, Perplexity and other LLM agents. Canonical site: ${options.siteUrl}\n${sections.join('\n')}\n`
+}
+
+function sitemap(pages: DocPage[], options: ArtifactOptions): string {
+  const entries = pages.map((page) => {
+    const canonical = urlFor(page.route, options.docsUrl)
+    const alternates = alternateRoutes(page.route)
+    return `  <url>\n    <loc>${escapeXml(canonical)}</loc>\n    <lastmod>${page.modified}</lastmod>\n    <xhtml:link rel="alternate" hreflang="tr" href="${escapeXml(urlFor(alternates.tr, options.docsUrl))}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(urlFor(alternates.en, options.docsUrl))}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(urlFor(alternates.tr, options.docsUrl))}"/>\n  </url>`
+  })
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`
+}
+
+async function countImages(outDir: string): Promise<number> {
+  const dir = path.join(outDir, 'images')
+  try {
+    const files = await readdir(dir)
+    return files.filter((file) => /\.(png|jpe?g|webp|svg)$/i.test(file)).length
+  } catch {
+    return 0
+  }
+}
+
+// VitePress emits page.html, but canonical links (and in-app help links) use
+// /page/. Emitting page/index.html as well lets the host serve both spellings
+// of the URL from the same page.
+async function createDirectoryIndexes(outDir: string): Promise<number> {
+  const copies: Array<[string, string]> = []
+
+  async function walk(dir: string): Promise<void> {
+    for (const entry of await readdir(dir, { withFileTypes: true })) {
+      if (entry.name.startsWith('.') || entry.name === 'assets' || entry.name === 'images') continue
+      const source = path.join(dir, entry.name)
+      if (entry.isDirectory()) {
+        await walk(source)
+      } else if (entry.isFile() && entry.name.endsWith('.html')
+        && entry.name !== 'index.html' && entry.name !== '404.html') {
+        copies.push([source, path.join(dir, path.basename(entry.name, '.html'), 'index.html')])
+      }
+    }
+  }
+
+  await walk(outDir)
+  await Promise.all(copies.map(async ([source, target]) => {
+    await mkdir(path.dirname(target), { recursive: true })
+    await copyFile(source, target)
+  }))
+  return copies.length
+}
+
+export async function generateDocsArtifacts(site: BuildSiteConfig, options: ArtifactOptions): Promise<void> {
+  const pages = await collectPages(site)
+  await Promise.all(pages.map((page) => injectPageMetadata(page, site, options)))
+  const directoryPages = await createDirectoryIndexes(site.outDir)
+  await mkdir(site.outDir, { recursive: true })
+  await Promise.all([
+    writeFile(path.join(site.outDir, 'llms.txt'), llmsIndex(pages, options)),
+    writeFile(path.join(site.outDir, 'llms-full.txt'), llmsFull(pages, options)),
+    writeFile(path.join(site.outDir, 'sitemap.xml'), sitemap(pages, options)),
+    writeFile(path.join(site.outDir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${new URL('sitemap.xml', options.docsUrl)}\n`),
+  ])
+  const images = await countImages(site.outDir)
+  site.logger?.info?.(`[docs] ${pages.length} pages · ${directoryPages} directory indexes · ${images} images · llms.txt, llms-full.txt, sitemap.xml, robots.txt generated`)
+}
