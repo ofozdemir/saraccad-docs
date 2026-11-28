@@ -93,7 +93,9 @@ Dikiş delikleri `stitch` katmanında tutulur ve lazer kesim DXF'ine girmez; 1:1
 1. 3D görünüme geçin ve deliklerin parçayı gerçekten deldiğini kontrol edin.
 2. İplik rengini/kalınlığını dizi bazında ayarlayın; varsayılanlar Ekru `#F4EFE6` ve 0.5 mm'dir.
 3. Komşu parçada aynı delikleri kullanmanız gerekiyorsa [Delik Aktarımı ve Varlıklar](./transfer-and-accessories.md) adımlarını izleyin.
-4. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](./wizard.md) ile adım aralığını belirleyebilirsiniz.
+4. Bir kavisin gerçek yay uzunluğunu düz şeride açıp kenarlara dikiş rayı eklemek için [Körük Açılımı (GU)](./gusset-unroll.md) araçlarını kullanın.
+5. Referans uzunluk ve delik sayısını yeni bir çizgiye/eğriye birebir kopyalamak için [Denk Dikiş (MD)](./match-stitch-length.md) aracını kullanın.
+6. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](./wizard.md) ile adım aralığını belirleyebilirsiniz.
 
 ::: warning
 Kilitli katman veya kilitli nesne üzerindeki dikiş dizileri düzenlenemez ve yeniden üretilemez. Önce kilidi açın.

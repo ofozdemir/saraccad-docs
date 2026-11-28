@@ -36,6 +36,8 @@
 ### Dikiş Motoru
 
 - [Parametrik Dikiş](https://saraccad.com/docs/stitching/parametric-stitch/) · [Parametric Stitch](https://saraccad.com/docs/en/stitching/parametric-stitch/)
+- [Körük Açılımı (GU)](https://saraccad.com/docs/stitching/gusset-unroll/) · [Gusset Unroll (GU)](https://saraccad.com/docs/en/stitching/gusset-unroll/)
+- [Denk Dikiş (MD)](https://saraccad.com/docs/stitching/match-stitch-length/) · [Match Stitch Length (MD)](https://saraccad.com/docs/en/stitching/match-stitch-length/)
 - [Aktarım ve Varlıklar](https://saraccad.com/docs/stitching/transfer-and-accessories/) · [Transfer & Assets](https://saraccad.com/docs/en/stitching/transfer-and-accessories/)
 - [Kalıp Sihirbazı](https://saraccad.com/docs/stitching/wizard/) · [Pattern Wizard](https://saraccad.com/docs/en/stitching/wizard/)
 

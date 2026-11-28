@@ -71,6 +71,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/stitching/parametric-stitch/"/>
   </url>
   <url>
+    <loc>https://saraccad.com/docs/stitching/gusset-unroll/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/stitching/gusset-unroll/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/stitching/gusset-unroll/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/stitching/gusset-unroll/"/>
+  </url>
+  <url>
+    <loc>https://saraccad.com/docs/stitching/match-stitch-length/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/stitching/match-stitch-length/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/stitching/match-stitch-length/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/stitching/match-stitch-length/"/>
+  </url>
+  <url>
     <loc>https://saraccad.com/docs/stitching/transfer-and-accessories/</loc>
     <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/stitching/transfer-and-accessories/"/>
@@ -272,6 +286,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/layers/layer-system/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/layers/layer-system/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/layers/layer-system/"/>
+  </url>
+  <url>
+    <loc>https://saraccad.com/docs/en/stitching/gusset-unroll/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/stitching/gusset-unroll/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/stitching/gusset-unroll/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/stitching/gusset-unroll/"/>
+  </url>
+  <url>
+    <loc>https://saraccad.com/docs/en/stitching/match-stitch-length/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/stitching/match-stitch-length/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/stitching/match-stitch-length/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/stitching/match-stitch-length/"/>
   </url>
   <url>
     <loc>https://saraccad.com/docs/en/stitching/parametric-stitch/</loc>

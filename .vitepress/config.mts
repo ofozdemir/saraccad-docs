@@ -39,6 +39,8 @@ const groups = [
     enText: 'Stitching Engine',
     items: [
       { text: 'Parametrik Dikiş', enText: 'Parametric Stitch', link: '/stitching/parametric-stitch' },
+      { text: 'Körük Açılımı (GU)', enText: 'Gusset Unroll (GU)', link: '/stitching/gusset-unroll' },
+      { text: 'Denk Dikiş (MD)', enText: 'Match Stitch Length (MD)', link: '/stitching/match-stitch-length' },
       { text: 'Aktarım ve Varlıklar', enText: 'Transfer & Assets', link: '/stitching/transfer-and-accessories' },
       { text: 'Kalıp Sihirbazı', enText: 'Pattern Wizard', link: '/stitching/wizard' },
     ],

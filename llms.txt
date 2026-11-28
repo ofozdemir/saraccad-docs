@@ -1,16 +1,17 @@
 # SaraçCAD
 
-> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.
+> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.
 > Official docs: https://saraccad.com/docs/
 > Language: Turkish (root) and English (/en/).
 
 ## Core capabilities
 
-- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry and command line.
-- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension.
+- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry, direct distance entry from the cursor direction, draggable/2D-snapped rotate pivot, edge and corner mirror, Shift+H / Shift+V flips, adaptive join and arc-trimmed offset, and command line.
+- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension, plus 5–100% reference-image opacity and per-image lock protection.
 - Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.
+- Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.
 - Blocks with thickness, grain direction, stack level and per-part hole isolation.
-- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, BOM and guide PDF.
+- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.
 - Outputs: true 1:1 PDF with 20 mm overlap and a 50 mm / 10 mm L-ruler on every page, DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), STL with 0.5 mm embedded text, .sarac local projects, .lcc and .dxf import.
 - Cloud save and read-only / edit share links.
 
@@ -38,6 +39,8 @@
   - Join / Birleştir: `J`
   - Rotate / Döndür: `RO`
   - Stitch / Dikiş Deliği: `S`
+  - Gusset Unroll / Körük Açılımı: `GU`
+  - Match Stitch / Denk Dikiş: `MD`
   - Burn / Yak: `YK`
   - Deboss / Baskı: `BS`
   - Grid / Izgara: `G`
@@ -57,6 +60,8 @@
 - [Katman Sistemi](https://saraccad.com/docs/layers/layer-system/): SaraçCAD'deki altı varsayılan katmanın renkleri, çizgi stilleri, görünürlük ve kilit ayarları ile üretim çıktısı üzerindeki etkileri.
 - [Blok ve Parça Yönetimi](https://saraccad.com/docs/layers/block-management/): SaraçCAD'de blok oluşturma, üyeleri düzenleme, kalınlık/kat sırası/sırça yönü ayarları ve parçaya özel delik sahipliği.
 - [Parametrik Dikiş Motoru](https://saraccad.com/docs/stitching/parametric-stitch/): SaraçCAD dikiş adımı, uç tipleri, köşe algılama, yay uzunluğuna göre dağılım ve dikiş dizilerinin yeniden üretilmesi.
+- [Körük Açılımı (GU)](https://saraccad.com/docs/stitching/gusset-unroll/): SaraçCAD Körük Açılımı (GU): yay uzunluğundan yatay/dikey körük şeridi, büküm çentikleri, dikiş payı ve eş delik sayısı oluşturma.
+- [Denk Dikiş (MD)](https://saraccad.com/docs/stitching/match-stitch-length/): SaraçCAD Denk Dikiş (MD): referans uzunluk ve delik sayısını yeni bir doğru veya farklı bir eğriye birebir kopyalama.
 - [Delik Aktarımı ve Varlıklar](https://saraccad.com/docs/stitching/transfer-and-accessories/): SaraçCAD'de dikiş deliklerini parçalara aktarma, delik sahipliği, delik hizalama ve perçin/mıknatıslı çıtçıt yerleştirme.
 - [Parametrik Kalıp Sihirbazı](https://saraccad.com/docs/stitching/wizard/): SaraçCAD'de kartlık, klasik cüzdan ve uzun cüzdan kalıplarını milimetrik parametrelerle üretme, canlı 2D/3D önizleme ve editöre aktarma.
 - [3D Montaj Sahnesi](https://saraccad.com/docs/3d/assembly-scene/): SaraçCAD 3D montaj sahnesinde deri kalınlığı, kat sırası, dikiş delikleri, dokular, X-Ray denetimi ve patlatılmış görünüm kullanımı.
@@ -81,6 +86,8 @@
 - [Layer System](https://saraccad.com/docs/en/layers/layer-system/): The six default layers in SaraçCAD, their colours and line styles, visibility and lock settings, and their effect on production output.
 - [Block and Part Management](https://saraccad.com/docs/en/layers/block-management/): Creating blocks in SaraçCAD, editing members, setting thickness/stack level/grain side, and part-specific hole ownership.
 - [Parametric Stitch Engine](https://saraccad.com/docs/en/stitching/parametric-stitch/): SaraçCAD stitch pitch, hole tips, corner detection, arc-length distribution and regeneration of stitch rows.
+- [Gusset Unroll (GU)](https://saraccad.com/docs/en/stitching/gusset-unroll/): SaraçCAD Gusset Unroll (GU): create horizontal/vertical gusset strips from arc length, bend notches, stitch margin and matching hole counts.
+- [Match Stitch Length (MD)](https://saraccad.com/docs/en/stitching/match-stitch-length/): SaraçCAD Match Stitch Length (MD): copy a reference length and hole count exactly onto a new line or a different curve.
 - [Stitch Transfer and Assets](https://saraccad.com/docs/en/stitching/transfer-and-accessories/): Transferring stitch holes to parts in SaraçCAD, hole ownership, hole alignment, and placing rivets and magnetic snaps.
 - [Parametric Pattern Wizard](https://saraccad.com/docs/en/stitching/wizard/): Generating card-holder, bifold-wallet and long-wallet patterns in SaraçCAD with millimetre parameters, live 2D/3D preview and editor import.
 - [3D Assembly Scene](https://saraccad.com/docs/en/3d/assembly-scene/): Inspect leather thickness, stack order, stitch holes, textures, X-Ray mode and the exploded view in SaraçCAD's 3D assembly scene.

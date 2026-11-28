@@ -20,15 +20,26 @@ While drawing, pressing a digit, dot, comma, minus sign or `@` moves focus to th
 | `GRID 5` | Sets grid spacing to 5 mm. | Type `GRID 5` |
 | Empty `Enter` | Finishes the active draw; closes a copy loop. | `P` → points → `Enter` |
 
-### Quadrant rules for rectangles and lines
+### Quadrant-aware numeric drawing
 
-When you type `90,55`, SaraçCAD takes the **signs from the cursor's quadrant**. If the cursor is to the right of the first corner, width is positive; if it is to the left, width is negative. Height works the same way for above/below. The rectangle is always stored with positive width and height, so you get the same result regardless of drawing direction.
+With `R`, click the first corner and type `50,50`. SaraçCAD takes the **signs from the cursor's quadrant**. If the cursor is to the right of the first corner, width is positive; if it is to the left, width is negative. Height works the same way for above/below. The rectangle is always stored with positive width and height, so the result is identical regardless of drawing direction.
 
-For lines and polylines, `dx,dy` is relative to the last point: `20,10` means 20 mm right and 10 mm up. The `@` prefix states this explicitly and improves readability in long polylines.
+| Cursor position | Direction of `50,50` |
+| --- | --- |
+| Upper right | 50 mm right, 50 mm up |
+| Lower right | 50 mm right, 50 mm down |
+| Upper left | 50 mm left, 50 mm up |
+| Lower left | 50 mm left, 50 mm down |
+
+For `L` (Line) and `P` / `PL` (Polyline), `dx,dy` is relative to the last point and uses the same quadrant rule for signs: `20,10` means 20 mm right and 10 mm up. The `@20,10` prefix states this explicitly and improves readability in long polylines. With `C` (Circle), the number typed after the centre is the radius; the live preview follows the direction from the centre to the cursor.
 
 ::: tip
 The `Tab` key switches between numeric fields. The first press inserts a `,` and moves to the second field; further presses alternate between the two. Typing `90`, pressing `Tab`, then typing `55` and `Enter` gives the same result as `90,55`.
 :::
+
+### Direct Distance Entry
+
+After picking the base point with `M` or `CO`, type a number instead of clicking the target. SaraçCAD applies it **from the base point toward the current cursor direction**; `40` with the cursor to the right moves the part exactly 40 mm right. Holding `Shift` locks the direction to 0°/45°/90° increments, so the typed distance lands exactly on an axis. In Copy the reference point stays fixed, distance is measured from the same base every time, and the loop remains open for the next copy.
 
 ## Snap types and priority
 

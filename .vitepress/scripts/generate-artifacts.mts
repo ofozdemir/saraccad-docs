@@ -37,6 +37,8 @@ const ORDER = [
   'layers/layer-system.md',
   'layers/block-management.md',
   'stitching/parametric-stitch.md',
+  'stitching/gusset-unroll.md',
+  'stitching/match-stitch-length.md',
   'stitching/transfer-and-accessories.md',
   'stitching/wizard.md',
   '3d/assembly-scene.md',
@@ -58,7 +60,8 @@ const TOOL_INDEX = [
   ['Fillet / Köşe Yuvarla', 'F'], ['Offset / Ötele', 'O'], ['Move / Taşı', 'M'],
   ['Copy / Kopyala', 'CO'], ['Mirror / Ayna', 'MI'], ['Trim / Kes', 'TR'],
   ['Extend / Uzat', 'EX'], ['Join / Birleştir', 'J'], ['Rotate / Döndür', 'RO'],
-  ['Stitch / Dikiş Deliği', 'S'], ['Burn / Yak', 'YK'], ['Deboss / Baskı', 'BS'],
+  ['Stitch / Dikiş Deliği', 'S'], ['Gusset Unroll / Körük Açılımı', 'GU'],
+  ['Match Stitch / Denk Dikiş', 'MD'], ['Burn / Yak', 'YK'], ['Deboss / Baskı', 'BS'],
   ['Grid / Izgara', 'G'], ['Snap', 'K'], ['Flip H / Yatay Çevir', 'Shift+H'],
   ['Flip V / Dikey Çevir', 'Shift+V'],
 ] as const
@@ -216,7 +219,7 @@ function llmsIndex(pages: DocPage[], options: ArtifactOptions): string {
   const trRoutes = ORDER.map((file) => routeFromFile(file).route)
   const enRoutes = ORDER.map((file) => routeFromFile(`en/${file}`).route)
   const toolRows = TOOL_INDEX.map(([name, key]) => `  - ${name}: \`${key}\``).join('\n')
-  return `# SaraçCAD\n\n> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.\n> Official docs: ${options.docsUrl}\n> Language: Turkish (root) and English (/en/).\n\n## Core capabilities\n\n- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry and command line.\n- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension.\n- Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.\n- Blocks with thickness, grain direction, stack level and per-part hole isolation.\n- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, BOM and guide PDF.\n- Outputs: true 1:1 PDF with 20 mm overlap and a 50 mm / 10 mm L-ruler on every page, DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), STL with 0.5 mm embedded text, .sarac local projects, .lcc and .dxf import.\n- Cloud save and read-only / edit share links.\n\n## Tool and shortcut index\n\n${toolRows}\n\n## Turkish documentation\n\n${trRoutes.map(line).filter(Boolean).join('\n')}\n\n## English documentation\n\n${enRoutes.map(line).filter(Boolean).join('\n')}\n\n## Machine-readable full text\n\n- [llms-full.txt (all pages, TR + EN)](${new URL('llms-full.txt', options.docsUrl)})\n- [sitemap.xml](${new URL('sitemap.xml', options.docsUrl)})\n- [YouTube channel](https://www.youtube.com/@SaracCAD)\n`
+  return `# SaraçCAD\n\n> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.\n> Official docs: ${options.docsUrl}\n> Language: Turkish (root) and English (/en/).\n\n## Core capabilities\n\n- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry, direct distance entry from the cursor direction, draggable/2D-snapped rotate pivot, edge and corner mirror, Shift+H / Shift+V flips, adaptive join and arc-trimmed offset, and command line.\n- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension, plus 5–100% reference-image opacity and per-image lock protection.\n- Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.\n- Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.\n- Blocks with thickness, grain direction, stack level and per-part hole isolation.\n- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.\n- Outputs: true 1:1 PDF with 20 mm overlap and a 50 mm / 10 mm L-ruler on every page, DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), STL with 0.5 mm embedded text, .sarac local projects, .lcc and .dxf import.\n- Cloud save and read-only / edit share links.\n\n## Tool and shortcut index\n\n${toolRows}\n\n## Turkish documentation\n\n${trRoutes.map(line).filter(Boolean).join('\n')}\n\n## English documentation\n\n${enRoutes.map(line).filter(Boolean).join('\n')}\n\n## Machine-readable full text\n\n- [llms-full.txt (all pages, TR + EN)](${new URL('llms-full.txt', options.docsUrl)})\n- [sitemap.xml](${new URL('sitemap.xml', options.docsUrl)})\n- [YouTube channel](https://www.youtube.com/@SaracCAD)\n`
 }
 
 function llmsFull(pages: DocPage[], options: ArtifactOptions): string {

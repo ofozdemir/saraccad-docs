@@ -26,9 +26,13 @@ features:
     title: Parametric stitching
     details: Pitch, hole types, corner optimisation and multi-part hole transfer.
     link: /en/stitching/parametric-stitch
+  - icon: ✂️
+    title: Leather production tools
+    details: Gusset Unroll (GU) turns arc length into strips and notches; Match Stitch Length (MD) copies exact length and hole count.
+    link: /en/stitching/gusset-unroll
   - icon: 🧊
     title: 3D assembly and BOM
-    details: Leather textures, exploded view, assembly guide and bill of materials.
+    details: Leather textures, exploded view, assembly guide and a bill of materials with automatic hardware counts.
     link: /en/3d/assembly-scene
   - icon: 🖨️
     title: Production-ready output

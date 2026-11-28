@@ -12,7 +12,7 @@ image: /images/stitch-settings.png
 
 Kaynak olarak doğrudan seçilmiş dikiş dizileri, kaynak hattı seçiliyse o hata bağlı tüm diziler kullanılır. Yalnızca blok seçilmişse o bloğun `reference` katmanında olmayan dikiş dizileri kaynak kabul edilir.
 
-1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](./parametric-stitch.md).
+1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](./parametric-stitch.md). Körük şeridi için [Körük Açılımı (GU)](./gusset-unroll.md), eş uzunlukta dikiş için [Denk Dikiş (MD)](./match-stitch-length.md) kaynak delikleri hazırlar.
 2. Delik dizisini veya kaynak hattı seçin.
 3. Delikleri almasını istediğiniz alt parça bloklarını da seçime ekleyin.
 4. Üst menüde **Delikleri Alt Bloklara Transfer Et** komutunu çalıştırın, komut satırına `DT`, `TRF` veya `TRANSFER` yazın ya da **Delik Transferi (Alt Bloklara Aktar)** aracını kullanın. Klavye ile `D` ardından `T` (350 ms içinde) çalışır.

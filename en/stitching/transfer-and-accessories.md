@@ -12,7 +12,7 @@ When two leather pieces are sewn along a shared edge, the holes must exist on bo
 
 Sources are directly selected stitch rows, or all rows attached to a selected source line. If only a block is selected, its stitch rows outside the `reference` layer are used as sources.
 
-1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](/en/stitching/parametric-stitch).
+1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](/en/stitching/parametric-stitch). For gusset strips, [Gusset Unroll (GU)](/en/stitching/gusset-unroll) prepares source holes; for equal-length rows use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
 2. Select the hole row or its source line.
 3. Add the lower part blocks that should receive the holes to the selection.
 4. Run **Transfer Holes to Child Blocks** from the top menu, type `DT`, `TRF` or `TRANSFER` on the command line, or use the **Hole Transfer (Transfer to Child Blocks)** tool. The keyboard chord `D` then `T` also works within 350 ms.

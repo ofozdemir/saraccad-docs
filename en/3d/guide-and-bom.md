@@ -49,7 +49,7 @@ The **Part Pool** is empty when there is no closed contour in the 2D drawing. Dr
 
 ## Editing the BOM table
 
-The **Production Data Table** is filled from the 2D data. Column headers are fixed:
+The **Production Data Table** is filled from the 2D project when the card is added; later 2D edits do not automatically refresh existing rows. Column headers are fixed:
 
 | Part Name | Qty | Thickness | Size (W × H) | Stitch Length |
 | --- | --- | --- | --- | --- |
@@ -63,6 +63,22 @@ The **Production Data Table** is filled from the 2D data. Column headers are fix
 ::: tip
 `Stitch Length` is a thread-consumption estimate. If you change a stitch group's pitch, regenerate it as described in [Parametric Stitch](/en/stitching/parametric-stitch).
 :::
+
+### Automatic hardware counts
+
+The BOM block counts every `accessory` entity in the project (mounted or not) and groups them by `kind | diameter | metalPreset`, so the same type, size and finish appear on one row.
+
+| Hardware | Automatic row rule | Quantity unit |
+| --- | --- | --- |
+| Rivet | One row per diameter and finish combination | `N pc(s)` |
+| Magnetic snap | Male/female counts form `sets`; leftovers become separate rows | `N set(s)` / `N pc(s)` |
+| Other kinds | Unknown `kind` opens its own row | `N pc(s)` |
+
+- Finish options: **Brass, Anthracite, Gold, Silver, Matte Black**.
+- Diameter options: **6, 8, 10, 12, 14, 18 mm**; a row looks like `Rivet (Ø 8 mm, Brass)`.
+- Hardware rows are listed under `Donanım & Aksesuarlar (Hardware)`; thickness and stitch-length cells show `—`.
+
+The same grouping is preserved in the PDF: BOM title, section/hardware row colours and cell borders remain, while long text shrinks to fit the page. To refresh the BOM with current 2D data, delete the block and add the card again.
 
 ## Tools, numbering and PDF
 

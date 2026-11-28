@@ -49,7 +49,7 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 
 ## BOM tablosunu düzenleme
 
-**Üretim Verisi Tablosu** kartı 2D verilerden otomatik doldurulur. Sütun başlıkları sabittir:
+**Üretim Verisi Tablosu** kartı, eklendiği anda 2D projeden alınan verilerle doldurulur; sonraki 2D değişiklikleri mevcut satırları kendiliğinden güncellemez. Sütun başlıkları sabittir:
 
 | Parça Adı | Adet | Kalınlık | Ölçü (G × Y) | Dikiş Uzunluğu |
 | --- | --- | --- | --- | --- |
@@ -63,6 +63,22 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 ::: tip
 BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasındaki yeniden üretme adımlarını uygulayın.
 :::
+
+### Otomatik donanım adetleri
+
+BOM bloğu projedeki tüm `accessory` nesnelerini (monteli olsun veya olmasın) sayar ve `kind | diameter | metalPreset` anahtarıyla gruplar; böylece aynı tür, çap ve kaplamaya sahip parçalar tek satırda toplanır.
+
+| Donanım | Otomatik satır kuralı | Adet birimi |
+| --- | --- | --- |
+| Perçin | Her çap ve kaplama kombinasyonu ayrı satır | `N adet` |
+| Mıknatıs çıtçıt | Erkek ve dişi adedinin küçüğü takım sayısı; fazlası ayrı erkek/dişi satırı | `N takım` / `N adet` |
+| Diğer türler | Bilinmeyen `kind` kendi satırını açar | `N adet` |
+
+- Kaplama seçenekleri: **Pirinç, Antrasit, Altın, Gümüş, Mat Siyah**.
+- Çap seçenekleri: **6, 8, 10, 12, 14, 18 mm**; satır adı `Perçin (Ø 8 mm, Pirinç)` biçimindedir.
+- Donanım satırları `Donanım & Aksesuarlar (Hardware)` başlığı altında listelenir; kalınlık ve dikiş uzunluğu hücreleri `—` olur.
+
+Bu gruplama PDF çıktısında da korunur: BOM başlığı, bölüm/donanım satır renkleri ve hücre sınırları aynı kalır; uzun satırlar sayfaya sığması için küçültülür. BOM'u güncel 2D verilerle yenilemek için mevcut bloğu silip kartı yeniden ekleyin.
 
 ## Araçlar, kılavuzları numaralandırma ve PDF
 

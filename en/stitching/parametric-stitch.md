@@ -93,7 +93,9 @@ Stitch holes remain on the `stitch` layer and do not enter laser DXF; they are u
 1. Switch to the 3D view and verify that holes really pass through the part.
 2. Set thread colour and width per row; defaults are Ecru `#F4EFE6` and 0.5 mm.
 3. If the same holes are needed on a neighbouring part, follow [Stitch Transfer and Assets](/en/stitching/transfer-and-accessories).
-4. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](/en/stitching/wizard) instead of rebuilding stitches manually.
+4. To flatten a curve's true arc length into a strip with stitch rails, use [Gusset Unroll (GU)](/en/stitching/gusset-unroll).
+5. To copy a reference length and hole count exactly onto a new line or curve, use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
+6. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](/en/stitching/wizard) instead of rebuilding stitches manually.
 
 ::: warning
 Stitch rows on a locked layer or locked object cannot be edited or regenerated. Unlock them first.

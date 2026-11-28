@@ -47,6 +47,22 @@ Kesim hattını her zaman `cut` katmanında, dikiş deliklerini ise `stitch` kat
 Katmanı kilitlemek nesneleri silmez; yalnızca düzenlemeyi engeller. Bir nesneyi taşıyamıyorsanız önce nesnenin kendi kilidini ve ait olduğu katmanın kilidini kontrol edin.
 :::
 
+## Referans görseller: opaklık ve kilit koruması
+
+PNG, JPG veya SVG olarak içe aktarılan referans görseller ölçek/konum açısından diğer nesneler gibi davranır, ancak ek olarak **Görünürlük / Opaklık** kontrolü sunar. Görseli seçin, sağ paneldeki özellikler bölümünde kaydırıcıyı veya yüzde alanını kullanın:
+
+| Ayar | Aralık | Varsayılan | Not |
+| --- | --- | --- | --- |
+| `opacity` | `%5 – %100` (1% adımlarla) | `%100` | Düşük değerler görseli iz sürme altlığına dönüştürür; eski/bozuk değerler güvenli aralığa sıkıştırılır. |
+
+Görselin kendi kilidi özellik panelindeki kilit düğmesiyle açılır/kapanır; kilitliyse başlıkta **· KİLİTLİ** görünür. Kilit koruması kapsamı şunlardır:
+
+- Nesnenin kendi `locked` bayrağı,
+- Görselin bulunduğu katmanın kilidi,
+- Görselin üyesi olduğu bloğun veya blok üyelerinden birinin kilidi.
+
+Kilitli görsel taşınamaz, döndürülemez, yeniden boyutlandırılamaz, değiştirilemez veya silinemez. Referans katmanında tutulan görseller üretim çıktılarına girmez; opaklık yalnızca tuvaldeki görünümü etkiler, kesim/dikiş geometrisini değiştirmez.
+
 ## Katmanlar ve üretim çıktısı
 
 - **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı hiçbir çıktıya dahil edilmez; dikiş ve katlama katmanları da kesim dosyasına girmez.

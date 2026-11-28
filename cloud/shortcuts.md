@@ -49,8 +49,12 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | Kes (Trim) | `TR` | Fazla çizgileri kırpar |
 | Uzat | `EX` | En yakın sınıra uzatır |
 | Birleştir | `J` | Seçili çizgileri tek polyline yapar |
-| Döndür | `RO` | Pencere ile seç, açı yaz |
+| Döndür | `RO` | Pivot noktasını sürükle veya snap ile seç, açı yaz |
 | Dikiş Deliği | `S` | Seçim varsa seçime uygular, yoksa aracı açar |
+| Körük Açılımı | `GU` | Kavis yolundan dikey/yatay körük şeridi üretir |
+| Denk Dikiş | `MD` | Referans uzunluk ve delik sayısına eş dikiş üretir |
+| Yatay Çevir (Flip H) | `Shift + H` | Yüzen seçim barından tekil/çoklu seçimi çevirir |
+| Dikey Çevir (Flip V) | `Shift + V` | Yüzen seçim barından tekil/çoklu seçimi çevirir |
 | Yak (Burn) | `YK` | `Y` tek harfli bekleme tuşu |
 | Baskı (Deboss) | `BS` | `B` tek harfli bekleme tuşu |
 | Spline | `SPL` | `SP` takma adı |
@@ -65,7 +69,6 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | `E` veya `Delete` / `Backspace` | Seçili nesneleri siler |
 | `G` | Izgarayı aç / kapat |
 | `K` | Nesne yakalamayı aç / kapat |
-| `Shift + H` / `Shift + V` | Yatay / dikey çevir |
 | Ok tuşları | Seçimi bir grid aralığı kadar taşır |
 | `0–9`, `.`, `,`, `@`, `-` | Aktif çizimde sayı girişini komut satırına yönlendirir |
 

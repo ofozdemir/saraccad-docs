@@ -29,14 +29,18 @@ Editing commands turn drafted geometry into a manufacturable pattern. In SaraçC
 Hold `Shift` while choosing the target point to lock movement to 0°/45°/90° steps. If you then type `40`, the part moves exactly 40 mm horizontally, vertically or at 45°. The same lock works while dragging.
 :::
 
+### Direct Distance Entry
+
+After picking the base point, type only the distance (`40`, `12.5`) instead of clicking the target. SaraçCAD applies it **from the base point toward the current cursor direction**; move the cursor to change the direction. `Shift` locks it to 0°/45°/90° increments. With `CO`, the base stays fixed and each number is measured from the same origin; the loop remains open for the next copy until you press an empty `Enter` or `Esc`.
+
 ## Mirror
 
 `MI` creates symmetric parts quickly. The fastest method is to use an existing line or the edge of your own block as the mirror axis.
 
 1. Press `MI`.
 2. Click the objects to mirror or drag a selection window; confirm with `Enter` or the right mouse button.
-3. **One-click method:** Click an existing line, a block edge or a part boundary. SaraçCAD uses that edge as the axis and applies the reflection immediately.
-4. **Two-point method:** If no suitable edge exists, click the first and second points of the axis; the reflection completes at the second click.
+3. **One-click method:** Click an existing line, the selected object's/block's own edge or a part boundary. SaraçCAD uses that edge as the axis and applies the reflection immediately.
+4. **Two-point method:** If no suitable edge exists, click the first and second points of the axis; the reflection completes at the second click. The selected object's own corners are self-snap candidates too: snap the first point to a corner, then define the axis with the second point. With `K` enabled, endpoint, midpoint and centre snapping are available.
 5. **Check the source-delete option.** The command line shows *Delete source? No/Copy* or *Delete source? Yes/Delete*. The default is **No/Copy**, so the original is kept.
 
 ::: warning
@@ -48,10 +52,21 @@ With the delete-source option enabled, the original object is removed after mirr
 `RO` works in two modes: dragging the pivot gizmo or typing an angle and pressing `Enter`.
 
 1. Press `RO`. Select by clicking an object or by dragging a window with `Shift + drag`. The command line shows the selection count and angle.
-2. **Set the pivot.** By default it is the centre of the selection's bounding box. Drag the gizmo, or press the *Pick Pivot Point* button and click an object point. When the pivot moves, the rotation centre and gizmo follow it.
+2. **Set the pivot.** By default it is the centre of the selection's bounding box. Drag the gizmo, or press the *Pick Pivot Point* button and click an object point. The pivot supports 2D snapping to endpoints, intersections, centres, midpoints and grid points. When the pivot moves, the rotation centre and gizmo follow it.
 3. **Enter an angle.** Type `90`, `-45` or `12.5` and press `Enter`. Positive values follow the standard direction.
 4. **Or drag instead.** Drag in empty space around the pivot; the angle updates live. `Shift + drag` opens a selection window instead of rotating.
 5. **Exit.** `Esc` cancels the tool and resets the rotation angle and pivot.
+
+## Flip Horizontal / Vertical (Flip H / Flip V)
+
+Once something is selected, the floating selection bar at the bottom of the canvas shows **Flip horizontal · Shift+H** and **Flip vertical · Shift+V**. The shortcuts only fire when no text field has focus.
+
+| Command | Axis | Result |
+| --- | --- | --- |
+| `Shift + H` | Vertical axis through the centre of the selection bounding box | Selected objects mirror left-to-right. |
+| `Shift + V` | Horizontal axis through the centre of the selection bounding box | Selected objects mirror top-to-bottom. |
+
+A single object flips around its own centre. With multiple objects, everything flips together around the **shared selection-box centre**, so an assembly layout is mirrored in one step. Block members, attached stitch rows and mounted accessories are included in the same reflection group. Locked entities are skipped with a warning, and the result is written as one undo step.
 
 ## Trim, Extend and Join
 
@@ -64,8 +79,14 @@ With the delete-source option enabled, the original object is removed after mirr
 Trim and Extend depend on snapping: keep `K` enabled to approach intersection points accurately. Extending an arc keeps its centre and changes the end angle.
 
 ::: tip
-Before `J`, make sure the endpoints truly coincide. Visually close but numerically different endpoints will not join. Check the gap with `DI` (Measure) and move an endpoint onto the other with endpoint snapping if needed.
+Before `J`, make sure the endpoints truly coincide. Visually close but numerically different endpoints will not join. Check the gap with `DI` (Measure) and move an endpoint onto the other with endpoint snapping if needed. The join tolerance is `0.05 mm`; endpoints inside it are clustered into one corner node.
 :::
+
+### Adaptive Join and Offset
+
+`J` does more than connect endpoints: it turns selected `line`, `polyline`, `arc` and `spline` entities into chains using tolerant endpoint nodes, samples arcs adaptively to a `0.08 mm` chord error, and writes every connected component as **one polyline**. Closed loops stay `closed`; disconnected groups become separate polylines.
+
+With several adjoining pieces selected, `O` first builds the same chains, then offsets the **whole contour at once**. Intersections of neighbouring offset lines form miter corners; when the miter ratio exceeds `4`, the corner is closed with an arc centred on the original corner and with the offset distance as radius (*arc-trim*). On closed contours, overlapping tails at concave corners are trimmed at the intersection and redundant points are simplified. The result is a single offset polyline instead of hundreds of independent lines. A single entity keeps its original; with a multi-selection the source pieces are replaced by that polyline in one undo step.
 
 ## Fillet and Offset
 

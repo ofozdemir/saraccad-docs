@@ -20,15 +20,26 @@ SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığın�
 | `GRID 5` | Izgara aralığını 5 mm yapar. | Komut satırına `GRID 5` |
 | Boş `Enter` | Aktif çizimi bitirir; kopyalama döngüsünü kapatır. | `P` → noktalar → `Enter` |
 
-### Dikdörtgen ve çizgi için çeyrek kuralı
+### Quadrant duyarlı sayısal çizim
 
-`90,55` yazdığınızda SaraçCAD işaretleri **imlecin bulunduğu çeyrekten** alır. İlk köşenin sağındaysanız genişlik pozitif, solundaysanız negatif kabul edilir; yükseklik için de üst/alt yön aynı şekilde belirlenir. Dikdörtgen her zaman pozitif genişlik ve yükseklikle kaydedilir, yani çizim yönünden bağımsız aynı sonucu görürsünüz.
+`R` ile ilk köşeyi tıklayıp `50,50` yazdığınızda SaraçCAD işaretleri **imlecin bulunduğu çeyrekten** alır. İlk köşenin sağındaysanız genişlik pozitif, solundaysanız negatif kabul edilir; yükseklik için de üst/alt yön aynı şekilde belirlenir. Dikdörtgen her zaman pozitif genişlik ve yükseklikle kaydedilir, yani çizim yönünden bağımsız aynı sonucu görürsünüz.
 
-Çizgi ve çoklu çizgide `dx,dy` göreli olarak uygulanır: `20,10` son noktadan 20 mm sağa, 10 mm yukarı demektir. `@` öneki aynı davranışı açıkça belirtir ve özellikle uzun polyline'larda okunabilirliği artırır.
+| İmlecin konumu | `50,50` girdisinin yönü |
+| --- | --- |
+| Sağ üst | 50 mm sağa, 50 mm yukarı |
+| Sağ alt | 50 mm sağa, 50 mm aşağı |
+| Sol üst | 50 mm sola, 50 mm yukarı |
+| Sol alt | 50 mm sola, 50 mm aşağı |
+
+`L` (Doğru) ve `P` / `PL` (Çoklu Çizgi) için `dx,dy` son noktaya göredir ve aynı çeyrek kuralı işaretleri belirler: `20,10` son noktadan 20 mm sağa, 10 mm yukarı demektir. `@20,10` öneki bunu açıkça belirtir ve uzun polyline'larda okunabilirliği artırır. `C` (Daire) ile merkez tıklandıktan sonra yazdığınız `12.5` yarıçap olur; canlı önizleme yarıçapı imlecin merkezden bulunduğu yöne göre gösterir.
 
 ::: tip
 `Tab` tuşu sayısal alanlar arasında geçiş yapar. İlk kez bastığınızda girdiye `,` ekler ve ikinci alana geçer; tekrar bastığınızda birinci ve ikinci alan arasında gidip gelir. Örneğin `90` yazıp `Tab`, ardından `55` yazıp `Enter` aynı sonucu verir.
 :::
+
+### Doğrudan mesafe girişi (Direct Distance Entry)
+
+`M` veya `CO` ile baz noktayı seçtikten sonra hedefi tıklamak yerine yalnızca bir sayı yazın. SaraçCAD sayıyı **baz noktadan imlecin o anki yönüne** uygular; `40` ve imleç sağdaysa parça tam 40 mm sağa taşınır. `Shift` ile yön 0°/45°/90° katlarına kilitlenir, böylece yazdığınız mesafe tam eksen yönünde uygulanır. Kopyalada referans noktası sabit kalır; her yeni mesafe aynı bazdan ölçülür ve bir sonraki kopya için döngü açık kalır.
 
 ## Snap türleri ve öncelik
 

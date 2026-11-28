@@ -49,8 +49,12 @@ SaraçCAD uses AutoCAD-style single-letter tool shortcuts and two-letter chord c
 | Trim | `TR` | Remove excess lines |
 | Extend | `EX` | Extend to nearest boundary |
 | Join | `J` | Merge selected lines into one polyline |
-| Rotate | `RO` | Window-select, then drag or type an angle |
+| Rotate | `RO` | Drag or snap the pivot, then type an angle |
 | Stitch Hole | `S` | With a selection, applies stitching; otherwise opens the tool |
+| Gusset Unroll | `GU` | Creates a vertical/horizontal gusset strip from a curved path |
+| Match Stitch Length | `MD` | Creates a stitch matching a reference length and hole count |
+| Flip Horizontal (Flip H) | `Shift + H` | Flips a single or multi-selection from the floating selection bar |
+| Flip Vertical (Flip V) | `Shift + V` | Flips a single or multi-selection from the floating selection bar |
 | Burn | `YK` | Single-key waiting alias `Y` |
 | Deboss | `BS` | Single-key waiting alias `B` |
 | Spline | `SPL` | `SP` alias |
@@ -65,7 +69,6 @@ SaraçCAD uses AutoCAD-style single-letter tool shortcuts and two-letter chord c
 | `E` or `Delete` / `Backspace` | Delete selected objects |
 | `G` | Toggle the grid |
 | `K` | Toggle object snapping |
-| `Shift + H` / `Shift + V` | Flip horizontally / vertically |
 | Arrow keys | Nudge the selection by one grid step |
 | `0–9`, `.`, `,`, `@`, `-` | Route numeric input to the command line during a draw |
 

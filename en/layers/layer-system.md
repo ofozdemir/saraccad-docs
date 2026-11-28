@@ -47,6 +47,22 @@ Always draw the cut outline on `cut` and stitch holes on `stitch`. This separati
 Locking a layer does not delete its objects; it only prevents editing. If an object will not move, check both the object's own lock and its layer's lock.
 :::
 
+## Reference images: opacity and lock protection
+
+Images imported as PNG, JPG or SVG scale and position like other entities, but also expose **Visibility / Opacity** control. Select the image and use the slider or percentage field in the properties panel:
+
+| Setting | Range | Default | Note |
+| --- | --- | --- | --- |
+| `opacity` | `5% – 100%` (1% steps) | `100%` | Lower values turn the image into a tracing underlay; old or invalid values are clamped into the safe range. |
+
+An image has its own lock button in the properties panel; when locked, the header shows **· LOCKED**. Lock protection covers:
+
+- the entity's own `locked` flag,
+- the lock on the image's layer,
+- the lock on its owning block or any locked member of that block.
+
+A locked image cannot be moved, rotated, resized, replaced or deleted. Images kept on the Reference layer are excluded from production output; opacity affects only the on-canvas view and never changes cut or stitch geometry.
+
 ## Layers and production output
 
 - **Laser DXF:** Laser cutting uses only the `cut` layer. The Reference layer is excluded from all output; stitch and crease layers do not enter the cut file.

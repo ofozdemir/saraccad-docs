@@ -29,14 +29,18 @@ Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönü�
 Hedef noktayı seçerken `Shift` basılı tutarsanız hareket 0°/45°/90° katlarına kilitlenir. Ardından `40` yazarsanız parça tam yatay, dikey veya 45° yönde 40 mm taşınır. Aynı kilidi sürükleme sırasında da kullanabilirsiniz.
 :::
 
+### Doğrudan mesafe girişi (Direct Distance Entry)
+
+Baz noktayı seçtikten sonra hedefe tıklamak yerine yalnızca mesafeyi yazın (`40`, `12.5`). SaraçCAD bu değeri **baz noktadan imlecin bulunduğu yöne** uygular; yönü değiştirmek için imleci taşımanız yeterlidir. `Shift` ile yön 0°/45°/90° katlarına kilitlenir. `CO` ile çoklu kopyada baz noktası sabit kalır, her yeni sayı aynı bazdan ölçülür ve döngü bir sonraki kopya için açık kalır; boş `Enter` veya `Esc` döngüyü bitirir.
+
 ## Ayna (Mirror)
 
 `MI`, simetrik parçaları hızlı üretir. En pratik yöntem, mevcut bir çizgiyi veya kendi bloğunun kenarını eksen olarak kullanmaktır.
 
 1. `MI`'ye basın.
 2. Aynalanacak nesneleri tıklayın veya pencere çizerek seçin; `Enter` ya da sağ tuş ile onaylayın.
-3. **Tek tıklamalı yöntem:** Mevcut bir çizgiye, bloğun kenarına veya parça sınırına tıklayın. SaraçCAD o kenarı ayna ekseni olarak algılar ve yansımayı anında uygular.
-4. **İki noktalı yöntem:** Uygun kenar yoksa eksenin ilk ve ikinci noktasını sırayla tıklayın; ikinci noktada aynalama tamamlanır.
+3. **Tek tıklamalı yöntem:** Mevcut bir çizgiye, seçili objenin/bloğun kendi kenarına veya parça sınırına tıklayın. SaraçCAD o kenarı ayna ekseni olarak algılar ve yansımayı anında uygular.
+4. **İki noktalı yöntem:** Uygun kenar yoksa eksenin ilk ve ikinci noktasını sırayla tıklayın; ikinci noktada aynalama tamamlanır. Seçili nesnenin kendi köşeleri de *self-snap* adayıdır: ilk noktayı bir köşeye yakalayıp ikinci noktayla ekseni tanımlayabilirsiniz; `K` açıksa uç nokta, orta nokta ve merkez yakalamaları kullanılabilir.
 5. **Kaynağı silme ayarını kontrol edin.** Komut satırında *Kaynağı sil? Hayır/Kopyala* veya *Kaynağı sil? Evet/Sil* seçeneği görünür. Varsayılan **Hayır/Kopyala**'dır; yani orijinal korunur.
 
 ::: warning
@@ -48,10 +52,21 @@ Kaynağı sil seçeneği açıkken aynalanan orijinal nesne silinir. Kartlık ve
 `RO` iki modda çalışır: pivot gizmosunu sürükleyerek veya açı yazıp `Enter`'a basarak.
 
 1. `RO`'ya basın. Nesneye tıklayarak veya `Shift + sürükleme` ile pencere çizerek seçin. Komut satırı seçili nesne sayısını ve açıyı gösterir.
-2. **Pivotı ayarlayın.** Varsayılan pivot seçimin sınırlayıcı kutusunun merkezidir. Gizmoyu fare ile sürükleyebilir veya *Pivot Noktası Seç* düğmesine basıp bir nesne noktasına tıklayabilirsiniz. Pivot taşınırsa dönüş merkezi ve gizmo birlikte hareket eder.
+2. **Pivotı ayarlayın.** Varsayılan pivot seçimin sınırlayıcı kutusunun merkezidir. Gizmoyu fare ile sürükleyebilir veya *Pivot Noktası Seç* düğmesine basıp bir nesne noktasına tıklayabilirsiniz. Bu nokta 2D snap destekler: uç nokta, kesişim, merkez, orta nokta ve grid adaylarına yakalanır. Pivot taşınırsa dönüş merkezi ve gizmo birlikte hareket eder.
 3. **Açı verin.** Komut satırına `90`, `-45` veya `12.5` yazıp `Enter`'a basın. Pozitif değer standart yönde döndürür.
 4. **Alternatif olarak sürükleyin.** Pivot çevresinde boş alanda fareyi sürükleyin; açı canlı güncellenir. `Shift + sürükleme` seçim penceresi açar, döndürme yapmaz.
 5. **Çıkın.** `Esc` aracı bırakır; `rotateAngle` ve pivot sıfırlanır.
+
+## Yatay / Dikey Çevir (Flip H / Flip V)
+
+Seçim yapıldığında tuvalin altındaki yüzen seçim barında **Yatay çevir · Shift+H** ve **Dikey çevir · Shift+V** düğmeleri görünür. Kısayollar yalnızca metin alanı odaklı değilken çalışır.
+
+| Komut | Eksen | Sonuç |
+| --- | --- | --- |
+| `Shift + H` | Seçimin sınırlayıcı kutusunun **merkezinden geçen dikey eksen** | Seçili nesneler soldan sağa aynalanır. |
+| `Shift + V` | Seçimin sınırlayıcı kutusunun **merkezinden geçen yatay eksen** | Seçili nesneler yukarıdan aşağıya aynalanır. |
+
+Tekil seçimde nesne kendi merkezine göre çevrilir. Çoklu seçimde hepsi **ortak seçim kutusunun merkezine** göre birlikte çevrilir; böylece parça diziliminin aynası tek adımda oluşur. Blok üyeleri, bağlı dikişler ve monteli aksesuarlar da aynı öteleme/aynama grubuna dahildir. Kilitli nesneler uyarı verilerek atlanır; sonuç tek geri alma adımına yazılır.
 
 ## Kes, Uzat ve Birleştir
 
@@ -64,8 +79,14 @@ Kaynağı sil seçeneği açıkken aynalanan orijinal nesne silinir. Kartlık ve
 Kes ve uzat işlemleri snappe duyarlıdır: kesişim noktalarına yaklaşmak için `K`'yi açık tutun. Bir yayın uzatılması, yay merkezinin korunup uç açısının değiştirilmesi anlamına gelir.
 
 ::: tip
-`J` ile birleştirmeden önce uç noktaların gerçekten çakıştığından emin olun. Görsel olarak yakın ama koordinat olarak farklı uçlar birleşmez; `DI` (Ölç) ile aralığı kontrol edip gerekirse uç noktaya snap ile taşıyın.
+`J` ile birleştirmeden önce uç noktaların gerçekten çakıştığından emin olun. Görsel olarak yakın ama koordinat olarak farklı uçlar birleşmez; `DI` (Ölç) ile aralığı kontrol edip gerekirse uç noktaya snap ile taşıyın. Birleştirme toleransı `0.05 mm`'dir; bu aralıktaki uçlar aynı köşe düğümüne kümelenir.
 :::
+
+### Adaptif Join ve Offset
+
+`J`, yalnızca uçları birleştirmekle kalmaz: seçili `line`, `polyline`, `arc` ve `spline` nesnelerini toleranslı uç düğümleriyle zincirlere ayırır, yayları kiriş hatası `0.08 mm` olacak şekilde adaptif örnekler ve her bağlı bileşeni **tek polyline** olarak yazar. Kapalı halkalar `closed` işaretli kalır; birbirinden bağımsız bağlı gruplar ayrı polyline üretir.
+
+Birden fazla bitişik parça seçiliyken `O` önce aynı zincirleri oluşturur, sonra ofseti **bütün kontura tek seferde** uygular. Komşu ötelenmiş doğruların kesişimi miter köşesidir; miter oranı `4` sınırını aşarsa köşe orijinal köşe merkezli, ofset mesafesi yarıçaplı bir yayla (*arc-trim*) kapatılır. Kapalı konturlarda içbükey köşelerin üst üste binen kuyrukları kesişimde kırpılır ve gereksiz noktalar sadeleştirilir. Sonuç yüzlerce bağımsız çizgi değil, tek bir ötelenmiş polyline'dır. Tek nesnede orijinal korunur; çoklu seçimde kaynak parçalar bu polyline ile değiştirilir ve işlem tek geri alma adımına yazılır.
 
 ## Köşe yuvarla ve ofset
 

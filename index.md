@@ -26,9 +26,13 @@ features:
     title: Parametrik dikiş
     details: Adım, delik tipi, köşe optimizasyonu ve çok parçalı delik aktarımı.
     link: /stitching/parametric-stitch
+  - icon: ✂️
+    title: Deri üretim araçları
+    details: Körük açılımı (GU), yay uzunluğuna göre şerit ve çentikler; denk dikiş (MD) ile birebir uzunluk ve delik sayısı.
+    link: /stitching/gusset-unroll
   - icon: 🧊
     title: 3D montaj ve BOM
-    details: Deri dokuları, patlatılmış görünüm, montaj kılavuzu ve malzeme listesi.
+    details: Deri dokuları, patlatılmış görünüm, montaj kılavuzu ve donanım adetlerini içeren malzeme listesi.
     link: /3d/assembly-scene
   - icon: 🖨️
     title: Üretime hazır çıktı

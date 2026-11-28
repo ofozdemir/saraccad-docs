@@ -376,15 +376,26 @@ SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığın�
 | `GRID 5` | Izgara aralığını 5 mm yapar. | Komut satırına `GRID 5` |
 | Boş `Enter` | Aktif çizimi bitirir; kopyalama döngüsünü kapatır. | `P` → noktalar → `Enter` |
 
-### Dikdörtgen ve çizgi için çeyrek kuralı
+### Quadrant duyarlı sayısal çizim
 
-`90,55` yazdığınızda SaraçCAD işaretleri **imlecin bulunduğu çeyrekten** alır. İlk köşenin sağındaysanız genişlik pozitif, solundaysanız negatif kabul edilir; yükseklik için de üst/alt yön aynı şekilde belirlenir. Dikdörtgen her zaman pozitif genişlik ve yükseklikle kaydedilir, yani çizim yönünden bağımsız aynı sonucu görürsünüz.
+`R` ile ilk köşeyi tıklayıp `50,50` yazdığınızda SaraçCAD işaretleri **imlecin bulunduğu çeyrekten** alır. İlk köşenin sağındaysanız genişlik pozitif, solundaysanız negatif kabul edilir; yükseklik için de üst/alt yön aynı şekilde belirlenir. Dikdörtgen her zaman pozitif genişlik ve yükseklikle kaydedilir, yani çizim yönünden bağımsız aynı sonucu görürsünüz.
 
-Çizgi ve çoklu çizgide `dx,dy` göreli olarak uygulanır: `20,10` son noktadan 20 mm sağa, 10 mm yukarı demektir. `@` öneki aynı davranışı açıkça belirtir ve özellikle uzun polyline'larda okunabilirliği artırır.
+| İmlecin konumu | `50,50` girdisinin yönü |
+| --- | --- |
+| Sağ üst | 50 mm sağa, 50 mm yukarı |
+| Sağ alt | 50 mm sağa, 50 mm aşağı |
+| Sol üst | 50 mm sola, 50 mm yukarı |
+| Sol alt | 50 mm sola, 50 mm aşağı |
+
+`L` (Doğru) ve `P` / `PL` (Çoklu Çizgi) için `dx,dy` son noktaya göredir ve aynı çeyrek kuralı işaretleri belirler: `20,10` son noktadan 20 mm sağa, 10 mm yukarı demektir. `@20,10` öneki bunu açıkça belirtir ve uzun polyline'larda okunabilirliği artırır. `C` (Daire) ile merkez tıklandıktan sonra yazdığınız `12.5` yarıçap olur; canlı önizleme yarıçapı imlecin merkezden bulunduğu yöne göre gösterir.
 
 ::: tip
 `Tab` tuşu sayısal alanlar arasında geçiş yapar. İlk kez bastığınızda girdiye `,` ekler ve ikinci alana geçer; tekrar bastığınızda birinci ve ikinci alan arasında gidip gelir. Örneğin `90` yazıp `Tab`, ardından `55` yazıp `Enter` aynı sonucu verir.
 :::
+
+### Doğrudan mesafe girişi (Direct Distance Entry)
+
+`M` veya `CO` ile baz noktayı seçtikten sonra hedefi tıklamak yerine yalnızca bir sayı yazın. SaraçCAD sayıyı **baz noktadan imlecin o anki yönüne** uygular; `40` ve imleç sağdaysa parça tam 40 mm sağa taşınır. `Shift` ile yön 0°/45°/90° katlarına kilitlenir, böylece yazdığınız mesafe tam eksen yönünde uygulanır. Kopyalada referans noktası sabit kalır; her yeni mesafe aynı bazdan ölçülür ve bir sonraki kopya için döngü açık kalır.
 
 ## Snap türleri ve öncelik
 
@@ -472,14 +483,18 @@ Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönü�
 Hedef noktayı seçerken `Shift` basılı tutarsanız hareket 0°/45°/90° katlarına kilitlenir. Ardından `40` yazarsanız parça tam yatay, dikey veya 45° yönde 40 mm taşınır. Aynı kilidi sürükleme sırasında da kullanabilirsiniz.
 :::
 
+### Doğrudan mesafe girişi (Direct Distance Entry)
+
+Baz noktayı seçtikten sonra hedefe tıklamak yerine yalnızca mesafeyi yazın (`40`, `12.5`). SaraçCAD bu değeri **baz noktadan imlecin bulunduğu yöne** uygular; yönü değiştirmek için imleci taşımanız yeterlidir. `Shift` ile yön 0°/45°/90° katlarına kilitlenir. `CO` ile çoklu kopyada baz noktası sabit kalır, her yeni sayı aynı bazdan ölçülür ve döngü bir sonraki kopya için açık kalır; boş `Enter` veya `Esc` döngüyü bitirir.
+
 ## Ayna (Mirror)
 
 `MI`, simetrik parçaları hızlı üretir. En pratik yöntem, mevcut bir çizgiyi veya kendi bloğunun kenarını eksen olarak kullanmaktır.
 
 1. `MI`'ye basın.
 2. Aynalanacak nesneleri tıklayın veya pencere çizerek seçin; `Enter` ya da sağ tuş ile onaylayın.
-3. **Tek tıklamalı yöntem:** Mevcut bir çizgiye, bloğun kenarına veya parça sınırına tıklayın. SaraçCAD o kenarı ayna ekseni olarak algılar ve yansımayı anında uygular.
-4. **İki noktalı yöntem:** Uygun kenar yoksa eksenin ilk ve ikinci noktasını sırayla tıklayın; ikinci noktada aynalama tamamlanır.
+3. **Tek tıklamalı yöntem:** Mevcut bir çizgiye, seçili objenin/bloğun kendi kenarına veya parça sınırına tıklayın. SaraçCAD o kenarı ayna ekseni olarak algılar ve yansımayı anında uygular.
+4. **İki noktalı yöntem:** Uygun kenar yoksa eksenin ilk ve ikinci noktasını sırayla tıklayın; ikinci noktada aynalama tamamlanır. Seçili nesnenin kendi köşeleri de *self-snap* adayıdır: ilk noktayı bir köşeye yakalayıp ikinci noktayla ekseni tanımlayabilirsiniz; `K` açıksa uç nokta, orta nokta ve merkez yakalamaları kullanılabilir.
 5. **Kaynağı silme ayarını kontrol edin.** Komut satırında *Kaynağı sil? Hayır/Kopyala* veya *Kaynağı sil? Evet/Sil* seçeneği görünür. Varsayılan **Hayır/Kopyala**'dır; yani orijinal korunur.
 
 ::: warning
@@ -491,10 +506,21 @@ Kaynağı sil seçeneği açıkken aynalanan orijinal nesne silinir. Kartlık ve
 `RO` iki modda çalışır: pivot gizmosunu sürükleyerek veya açı yazıp `Enter`'a basarak.
 
 1. `RO`'ya basın. Nesneye tıklayarak veya `Shift + sürükleme` ile pencere çizerek seçin. Komut satırı seçili nesne sayısını ve açıyı gösterir.
-2. **Pivotı ayarlayın.** Varsayılan pivot seçimin sınırlayıcı kutusunun merkezidir. Gizmoyu fare ile sürükleyebilir veya *Pivot Noktası Seç* düğmesine basıp bir nesne noktasına tıklayabilirsiniz. Pivot taşınırsa dönüş merkezi ve gizmo birlikte hareket eder.
+2. **Pivotı ayarlayın.** Varsayılan pivot seçimin sınırlayıcı kutusunun merkezidir. Gizmoyu fare ile sürükleyebilir veya *Pivot Noktası Seç* düğmesine basıp bir nesne noktasına tıklayabilirsiniz. Bu nokta 2D snap destekler: uç nokta, kesişim, merkez, orta nokta ve grid adaylarına yakalanır. Pivot taşınırsa dönüş merkezi ve gizmo birlikte hareket eder.
 3. **Açı verin.** Komut satırına `90`, `-45` veya `12.5` yazıp `Enter`'a basın. Pozitif değer standart yönde döndürür.
 4. **Alternatif olarak sürükleyin.** Pivot çevresinde boş alanda fareyi sürükleyin; açı canlı güncellenir. `Shift + sürükleme` seçim penceresi açar, döndürme yapmaz.
 5. **Çıkın.** `Esc` aracı bırakır; `rotateAngle` ve pivot sıfırlanır.
+
+## Yatay / Dikey Çevir (Flip H / Flip V)
+
+Seçim yapıldığında tuvalin altındaki yüzen seçim barında **Yatay çevir · Shift+H** ve **Dikey çevir · Shift+V** düğmeleri görünür. Kısayollar yalnızca metin alanı odaklı değilken çalışır.
+
+| Komut | Eksen | Sonuç |
+| --- | --- | --- |
+| `Shift + H` | Seçimin sınırlayıcı kutusunun **merkezinden geçen dikey eksen** | Seçili nesneler soldan sağa aynalanır. |
+| `Shift + V` | Seçimin sınırlayıcı kutusunun **merkezinden geçen yatay eksen** | Seçili nesneler yukarıdan aşağıya aynalanır. |
+
+Tekil seçimde nesne kendi merkezine göre çevrilir. Çoklu seçimde hepsi **ortak seçim kutusunun merkezine** göre birlikte çevrilir; böylece parça diziliminin aynası tek adımda oluşur. Blok üyeleri, bağlı dikişler ve monteli aksesuarlar da aynı öteleme/aynama grubuna dahildir. Kilitli nesneler uyarı verilerek atlanır; sonuç tek geri alma adımına yazılır.
 
 ## Kes, Uzat ve Birleştir
 
@@ -507,8 +533,14 @@ Kaynağı sil seçeneği açıkken aynalanan orijinal nesne silinir. Kartlık ve
 Kes ve uzat işlemleri snappe duyarlıdır: kesişim noktalarına yaklaşmak için `K`'yi açık tutun. Bir yayın uzatılması, yay merkezinin korunup uç açısının değiştirilmesi anlamına gelir.
 
 ::: tip
-`J` ile birleştirmeden önce uç noktaların gerçekten çakıştığından emin olun. Görsel olarak yakın ama koordinat olarak farklı uçlar birleşmez; `DI` (Ölç) ile aralığı kontrol edip gerekirse uç noktaya snap ile taşıyın.
+`J` ile birleştirmeden önce uç noktaların gerçekten çakıştığından emin olun. Görsel olarak yakın ama koordinat olarak farklı uçlar birleşmez; `DI` (Ölç) ile aralığı kontrol edip gerekirse uç noktaya snap ile taşıyın. Birleştirme toleransı `0.05 mm`'dir; bu aralıktaki uçlar aynı köşe düğümüne kümelenir.
 :::
+
+### Adaptif Join ve Offset
+
+`J`, yalnızca uçları birleştirmekle kalmaz: seçili `line`, `polyline`, `arc` ve `spline` nesnelerini toleranslı uç düğümleriyle zincirlere ayırır, yayları kiriş hatası `0.08 mm` olacak şekilde adaptif örnekler ve her bağlı bileşeni **tek polyline** olarak yazar. Kapalı halkalar `closed` işaretli kalır; birbirinden bağımsız bağlı gruplar ayrı polyline üretir.
+
+Birden fazla bitişik parça seçiliyken `O` önce aynı zincirleri oluşturur, sonra ofseti **bütün kontura tek seferde** uygular. Komşu ötelenmiş doğruların kesişimi miter köşesidir; miter oranı `4` sınırını aşarsa köşe orijinal köşe merkezli, ofset mesafesi yarıçaplı bir yayla (*arc-trim*) kapatılır. Kapalı konturlarda içbükey köşelerin üst üste binen kuyrukları kesişimde kırpılır ve gereksiz noktalar sadeleştirilir. Sonuç yüzlerce bağımsız çizgi değil, tek bir ötelenmiş polyline'dır. Tek nesnede orijinal korunur; çoklu seçimde kaynak parçalar bu polyline ile değiştirilir ve işlem tek geri alma adımına yazılır.
 
 ## Köşe yuvarla ve ofset
 
@@ -597,6 +629,22 @@ Kesim hattını her zaman `cut` katmanında, dikiş deliklerini ise `stitch` kat
 ::: warning
 Katmanı kilitlemek nesneleri silmez; yalnızca düzenlemeyi engeller. Bir nesneyi taşıyamıyorsanız önce nesnenin kendi kilidini ve ait olduğu katmanın kilidini kontrol edin.
 :::
+
+## Referans görseller: opaklık ve kilit koruması
+
+PNG, JPG veya SVG olarak içe aktarılan referans görseller ölçek/konum açısından diğer nesneler gibi davranır, ancak ek olarak **Görünürlük / Opaklık** kontrolü sunar. Görseli seçin, sağ paneldeki özellikler bölümünde kaydırıcıyı veya yüzde alanını kullanın:
+
+| Ayar | Aralık | Varsayılan | Not |
+| --- | --- | --- | --- |
+| `opacity` | `%5 – %100` (1% adımlarla) | `%100` | Düşük değerler görseli iz sürme altlığına dönüştürür; eski/bozuk değerler güvenli aralığa sıkıştırılır. |
+
+Görselin kendi kilidi özellik panelindeki kilit düğmesiyle açılır/kapanır; kilitliyse başlıkta **· KİLİTLİ** görünür. Kilit koruması kapsamı şunlardır:
+
+- Nesnenin kendi `locked` bayrağı,
+- Görselin bulunduğu katmanın kilidi,
+- Görselin üyesi olduğu bloğun veya blok üyelerinden birinin kilidi.
+
+Kilitli görsel taşınamaz, döndürülemez, yeniden boyutlandırılamaz, değiştirilemez veya silinemez. Referans katmanında tutulan görseller üretim çıktılarına girmez; opaklık yalnızca tuvaldeki görünümü etkiler, kesim/dikiş geometrisini değiştirmez.
 
 ## Katmanlar ve üretim çıktısı
 
@@ -811,11 +859,128 @@ Dikiş delikleri `stitch` katmanında tutulur ve lazer kesim DXF'ine girmez; 1:1
 1. 3D görünüme geçin ve deliklerin parçayı gerçekten deldiğini kontrol edin.
 2. İplik rengini/kalınlığını dizi bazında ayarlayın; varsayılanlar Ekru `#F4EFE6` ve 0.5 mm'dir.
 3. Komşu parçada aynı delikleri kullanmanız gerekiyorsa [Delik Aktarımı ve Varlıklar](./transfer-and-accessories.md) adımlarını izleyin.
-4. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](./wizard.md) ile adım aralığını belirleyebilirsiniz.
+4. Bir kavisin gerçek yay uzunluğunu düz şeride açıp kenarlara dikiş rayı eklemek için [Körük Açılımı (GU)](./gusset-unroll.md) araçlarını kullanın.
+5. Referans uzunluk ve delik sayısını yeni bir çizgiye/eğriye birebir kopyalamak için [Denk Dikiş (MD)](./match-stitch-length.md) aracını kullanın.
+6. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](./wizard.md) ile adım aralığını belirleyebilirsiniz.
 
 ::: warning
 Kilitli katman veya kilitli nesne üzerindeki dikiş dizileri düzenlenemez ve yeniden üretilemez. Önce kilidi açın.
 :::
+
+
+---
+
+# Körük Açılımı (GU) (Türkçe)
+
+Source: https://saraccad.com/docs/stitching/gusset-unroll/
+
+# Körük Açılımı (GU)
+
+**Körük Açılımı**, bir kavis/zincirin gerçek yay uzunluğunu düz bir şeride açar. SaraçCAD şeridi kesim katmanında tek bir kapalı polyline olarak yazar; büküm noktalarına katlama çentikleri, kenarlara istenirse paralel dikiş rayları ve delikler ekler.
+
+## Aracı açma
+
+| Yöntem | Kullanım |
+| --- | --- |
+| Kısayol | `GU` yazın veya `G` tek tuş beklemesinden sonra `U` |
+| Komut satırı | `GU`, `GUSSET`, `KÖRÜK` veya `KORUK` yazıp boşluk/Enter |
+
+Araç açıldığında geçerli seçim otomatik kaynak olarak alınır. Seçim yoksa kavisli kenarı, dikiş hattını veya kesim çizgisini tıklayın; zincirler `0.05 mm` uç toleransıyla izlenir. Kaynak bir dikiş grubuna sahipse delik sayısı doğrudan ondan alınır. Kilitli nesneler kaynak olamaz.
+
+## Parametreler
+
+Parametre paneli üst cetvelin altında, üstte kalacak şekilde konumlanır; cetveli kapatmaz.
+
+| Alan | Kısa ad | Aralık / varsayılan | Açıklama |
+| --- | --- | --- | --- |
+| Körük genişliği | `GEN` / `WID` | 5–2000 mm, varsayılan **40 mm** | Şeridin eni; her iki yönde de kullanılır. |
+| Dikiş payı / kenar ofseti | `PAY` / `MRG` | 0.2–100 mm, varsayılan **3 mm** | Rayların kenardan içe uzaklığı; `0` ise ray/delik üretilmez. |
+| Yön | — | **Dikey Şerit** (varsayılan) / **Yatay Şerit** | Uzunluğun X veya Y ekseninde yerleşimi. |
+| Büküm çentikleri | — | açık (varsayılan) | Yay başı/sonu ve keskin köşelere çentik koyar. |
+
+Komut satırından `40` genişliği, `40,3` genişlik ve payı birlikte ayarlar. Görüntü birimi imperial ise mm değerleri inç olarak gösterilir ve girilen inç değeri mm'ye çevrilir.
+
+## Şerit yönü ve geometri
+
+| Mod | X ekseni | Y ekseni | Uzun kenarlar | Delik açısı |
+| --- | --- | --- | --- | --- |
+| **Yatay Şerit** | Toplam yay uzunluğu `L` | Körük genişliği | Üst ve alt | `0°` |
+| **Dikey Şerit** (varsayılan) | Körük genişliği | Toplam yay uzunluğu `L` | Sol ve sağ | `90°` |
+
+Çentikler ve paralel dikiş rayları her zaman **uzun kenarlarda** oluşur: yatay modda üst/alt, dikey modda sol/sağ. Şerit `(0,0)` başlangıcından ilgili eksene doğru kurulur; ikinci tıklama veya `Enter` ile boşluğa yerleştirilir. Önizleme aynı ayarları kullanır.
+
+## Delik sayısı
+
+1. Kaynak hatta bağlı, kilitli olmayan bir dikiş grubu varsa **o grubun delik sayısı `N`** kullanılır.
+2. Düz kesim/yay ve dikiş yoksa, `stitchMargin > 0` olduğunda varsayılan adıma göre üretilir:
+
+   `N = max(2, round(L / max(0.5, pitch)) + 1)`
+
+   Varsayılan `pitch = 3.85 mm`'dir. Delikler iki ucu da kapsayacak şekilde `L / (N - 1)` aralıkla eşit dağıtılır.
+3. `pay = 0` ise ray ve delik oluşturulmaz; yalnızca kesim şeridi ve çentikler kalır.
+
+`GU` her başlatmada ve her tamamlamada kendi geçici seçim/yerleştirme durumunu sıfırlar; önceki koşudan kalan kaynak veya delik sayısı yeni işleme taşınmaz. İkinci çalıştırmada yeni kaynak seçilirse delik sayısı yeniden hesaplanır.
+
+## Büküm çentikleri
+
+`PathMark` çözümlemesi yay başı/sonu ve `22°`'den büyük yön değişimlerini bulur. Her işaret için iki katlama çizgisi üretilir; uzunluk `clamp(genişlik × 0.12, 1.5, 5) mm`'dir. Çentikler `crease` katmanında, raylar `reference` katmanında, şerit gövdesi `cut` katmanında tutulur.
+
+## Çıktı ve geri alma
+
+Tüm nesneler tek geri alma adımına yazılır ve ilk nesne seçilir. Durum çubuğu `N nesne körük açılımı olarak oluşturuldu · L mm` mesajını gösterir. Dikiş stilleri (uç tipi, delik boyutu, iplik rengi) araç anındaki varsayılanlardan alınır.
+
+İlgili araçlar: [Parametrik Dikiş](parametric-stitch.md) · [Denk Dikiş (MD)](match-stitch-length.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
+
+
+---
+
+# Denk Dikiş (MD) (Türkçe)
+
+Source: https://saraccad.com/docs/stitching/match-stitch-length/
+
+# Denk Dikiş (MD)
+
+**Denk Dikiş**, bir referans dikişin/çizginin uzunluğunu ve delik sayısını alıp aynı değerleri yeni bir doğruya veya mevcut bir forma uygular. Delik sayısı adımdan yeniden hesaplanmaz; hedef tam olarak referansın `L` ve `N` değerlerini korur.
+
+## Aracı açma
+
+| Yöntem | Kullanım |
+| --- | --- |
+| Kısayol | `MD` yazın |
+| Komut satırı | `MD`, `MATCH` veya `DENK` yazıp boşluk/Enter |
+
+Araç açıldığında kilitli olmayan geçerli seçim referans olarak alınır ve hedef hemen belirlenir. Aksi halde bir dikiş veya çizgi/eğri tıklayın. Referans, kaynak geometrinin uzunluğu ve bağlı dikişin delik sayısıdır (dikiş yoksa GU ile aynı varsayılan adım fallback'i kullanılır). Kilitli nesneler referans olamaz.
+
+## Hedef ve yön
+
+Parametre paneli üst cetvelin altında görünür ve cetveli örtmez.
+
+| Alan | Kısa ad | Aralık | Açıklama |
+| --- | --- | --- | --- |
+| Açı | `AÇI` / `ANG` | -180°…180°, 15° adımlar | Yeni doğrunun sabit açısı; negatif değer `0…360°` aralığına normalize edilir. |
+| İki nokta ile yön | — | düğme | Açıyı sıfırlar; yönü iki tıklama belirler. |
+
+Panel ayrıca `referans uzunluğu · N delik` hedefini ve kaynak bilgisini gösterir. Komut satırına yazılan sayı dikiş açısını ayarlar.
+
+## Kullanım akışı
+
+1. **Referansı seçin:** Önceden seçili nesne ya da ilk tıklama. Hedef `L · N delik` olarak gösterilir.
+2. **Formu belirleyin:**
+   - Farklı, mevcut bir eğriye tıklamak hedef uzunluğu ve delik sayısını doğrudan o forma uygular.
+   - Boşluğa tıklamak başlangıç noktasını koyar; ikinci tıklama yönü verir ve doğruyu oluşturur. `Enter` ile imleçte bitirilebilir.
+   - Sabit açı ayarlıysa tek tıklama, o açıda doğru oluşturur.
+3. **Sonuç:** Kesim katmanında doğru, üzerinde tam `N` delikli dikiş grubu oluşur; tüm nesneler tek geri alma adımına yazılır.
+
+Canlı önizleme doğru olarak görünür ve `L · N delik` etiketini taşır. Mevcut forma uygularken yay hedef yay uzunluğuna göre kırpılır/uzatılır, daire yay'a dönüşür, diğer eğriler örneklenmiş polyline olur; gerekirse uç teğet boyunca uzatılır. Delik açıları üretilen yolun teğetini izler.
+
+## Delik ve stil kuralları
+
+- Delik sayısı referanstan gelir; değişen `pitch` sayıyı değiştirmez.
+- Dikiş grubu `aligned: true`, `cornerOptimize: false` ve `parametric-length` etiketiyle yazılır.
+- Uç tipi, delik boyutu ve iplik rengi araç anındaki varsayılanlardan alınır.
+- Kaynak kilitliyse işlem reddedilir; üretim sonrası hedef temizlenir, açı ayarı korunur.
+
+İlgili araçlar: [Körük Açılımı (GU)](gusset-unroll.md) · [Parametrik Dikiş](parametric-stitch.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
 
 
 ---
@@ -832,7 +997,7 @@ Source: https://saraccad.com/docs/stitching/transfer-and-accessories/
 
 Kaynak olarak doğrudan seçilmiş dikiş dizileri, kaynak hattı seçiliyse o hata bağlı tüm diziler kullanılır. Yalnızca blok seçilmişse o bloğun `reference` katmanında olmayan dikiş dizileri kaynak kabul edilir.
 
-1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](./parametric-stitch.md).
+1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](./parametric-stitch.md). Körük şeridi için [Körük Açılımı (GU)](./gusset-unroll.md), eş uzunlukta dikiş için [Denk Dikiş (MD)](./match-stitch-length.md) kaynak delikleri hazırlar.
 2. Delik dizisini veya kaynak hattı seçin.
 3. Delikleri almasını istediğiniz alt parça bloklarını da seçime ekleyin.
 4. Üst menüde **Delikleri Alt Bloklara Transfer Et** komutunu çalıştırın, komut satırına `DT`, `TRF` veya `TRANSFER` yazın ya da **Delik Transferi (Alt Bloklara Aktar)** aracını kullanın. Klavye ile `D` ardından `T` (350 ms içinde) çalışır.
@@ -1193,7 +1358,7 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 
 ## BOM tablosunu düzenleme
 
-**Üretim Verisi Tablosu** kartı 2D verilerden otomatik doldurulur. Sütun başlıkları sabittir:
+**Üretim Verisi Tablosu** kartı, eklendiği anda 2D projeden alınan verilerle doldurulur; sonraki 2D değişiklikleri mevcut satırları kendiliğinden güncellemez. Sütun başlıkları sabittir:
 
 | Parça Adı | Adet | Kalınlık | Ölçü (G × Y) | Dikiş Uzunluğu |
 | --- | --- | --- | --- | --- |
@@ -1207,6 +1372,22 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 ::: tip
 BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasındaki yeniden üretme adımlarını uygulayın.
 :::
+
+### Otomatik donanım adetleri
+
+BOM bloğu projedeki tüm `accessory` nesnelerini (monteli olsun veya olmasın) sayar ve `kind | diameter | metalPreset` anahtarıyla gruplar; böylece aynı tür, çap ve kaplamaya sahip parçalar tek satırda toplanır.
+
+| Donanım | Otomatik satır kuralı | Adet birimi |
+| --- | --- | --- |
+| Perçin | Her çap ve kaplama kombinasyonu ayrı satır | `N adet` |
+| Mıknatıs çıtçıt | Erkek ve dişi adedinin küçüğü takım sayısı; fazlası ayrı erkek/dişi satırı | `N takım` / `N adet` |
+| Diğer türler | Bilinmeyen `kind` kendi satırını açar | `N adet` |
+
+- Kaplama seçenekleri: **Pirinç, Antrasit, Altın, Gümüş, Mat Siyah**.
+- Çap seçenekleri: **6, 8, 10, 12, 14, 18 mm**; satır adı `Perçin (Ø 8 mm, Pirinç)` biçimindedir.
+- Donanım satırları `Donanım & Aksesuarlar (Hardware)` başlığı altında listelenir; kalınlık ve dikiş uzunluğu hücreleri `—` olur.
+
+Bu gruplama PDF çıktısında da korunur: BOM başlığı, bölüm/donanım satır renkleri ve hücre sınırları aynı kalır; uzun satırlar sayfaya sığması için küçültülür. BOM'u güncel 2D verilerle yenilemek için mevcut bloğu silip kartı yeniden ekleyin.
 
 ## Araçlar, kılavuzları numaralandırma ve PDF
 
@@ -1704,8 +1885,12 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | Kes (Trim) | `TR` | Fazla çizgileri kırpar |
 | Uzat | `EX` | En yakın sınıra uzatır |
 | Birleştir | `J` | Seçili çizgileri tek polyline yapar |
-| Döndür | `RO` | Pencere ile seç, açı yaz |
+| Döndür | `RO` | Pivot noktasını sürükle veya snap ile seç, açı yaz |
 | Dikiş Deliği | `S` | Seçim varsa seçime uygular, yoksa aracı açar |
+| Körük Açılımı | `GU` | Kavis yolundan dikey/yatay körük şeridi üretir |
+| Denk Dikiş | `MD` | Referans uzunluk ve delik sayısına eş dikiş üretir |
+| Yatay Çevir (Flip H) | `Shift + H` | Yüzen seçim barından tekil/çoklu seçimi çevirir |
+| Dikey Çevir (Flip V) | `Shift + V` | Yüzen seçim barından tekil/çoklu seçimi çevirir |
 | Yak (Burn) | `YK` | `Y` tek harfli bekleme tuşu |
 | Baskı (Deboss) | `BS` | `B` tek harfli bekleme tuşu |
 | Spline | `SPL` | `SP` takma adı |
@@ -1720,7 +1905,6 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | `E` veya `Delete` / `Backspace` | Seçili nesneleri siler |
 | `G` | Izgarayı aç / kapat |
 | `K` | Nesne yakalamayı aç / kapat |
-| `Shift + H` / `Shift + V` | Yatay / dikey çevir |
 | Ok tuşları | Seçimi bir grid aralığı kadar taşır |
 | `0–9`, `.`, `,`, `@`, `-` | Aktif çizimde sayı girişini komut satırına yönlendirir |
 
@@ -2058,7 +2242,7 @@ The **Part Pool** is empty when there is no closed contour in the 2D drawing. Dr
 
 ## Editing the BOM table
 
-The **Production Data Table** is filled from the 2D data. Column headers are fixed:
+The **Production Data Table** is filled from the 2D project when the card is added; later 2D edits do not automatically refresh existing rows. Column headers are fixed:
 
 | Part Name | Qty | Thickness | Size (W × H) | Stitch Length |
 | --- | --- | --- | --- | --- |
@@ -2072,6 +2256,22 @@ The **Production Data Table** is filled from the 2D data. Column headers are fix
 ::: tip
 `Stitch Length` is a thread-consumption estimate. If you change a stitch group's pitch, regenerate it as described in [Parametric Stitch](/en/stitching/parametric-stitch).
 :::
+
+### Automatic hardware counts
+
+The BOM block counts every `accessory` entity in the project (mounted or not) and groups them by `kind | diameter | metalPreset`, so the same type, size and finish appear on one row.
+
+| Hardware | Automatic row rule | Quantity unit |
+| --- | --- | --- |
+| Rivet | One row per diameter and finish combination | `N pc(s)` |
+| Magnetic snap | Male/female counts form `sets`; leftovers become separate rows | `N set(s)` / `N pc(s)` |
+| Other kinds | Unknown `kind` opens its own row | `N pc(s)` |
+
+- Finish options: **Brass, Anthracite, Gold, Silver, Matte Black**.
+- Diameter options: **6, 8, 10, 12, 14, 18 mm**; a row looks like `Rivet (Ø 8 mm, Brass)`.
+- Hardware rows are listed under `Donanım & Aksesuarlar (Hardware)`; thickness and stitch-length cells show `—`.
+
+The same grouping is preserved in the PDF: BOM title, section/hardware row colours and cell borders remain, while long text shrinks to fit the page. To refresh the BOM with current 2D data, delete the block and add the card again.
 
 ## Tools, numbering and PDF
 
@@ -2353,8 +2553,12 @@ SaraçCAD uses AutoCAD-style single-letter tool shortcuts and two-letter chord c
 | Trim | `TR` | Remove excess lines |
 | Extend | `EX` | Extend to nearest boundary |
 | Join | `J` | Merge selected lines into one polyline |
-| Rotate | `RO` | Window-select, then drag or type an angle |
+| Rotate | `RO` | Drag or snap the pivot, then type an angle |
 | Stitch Hole | `S` | With a selection, applies stitching; otherwise opens the tool |
+| Gusset Unroll | `GU` | Creates a vertical/horizontal gusset strip from a curved path |
+| Match Stitch Length | `MD` | Creates a stitch matching a reference length and hole count |
+| Flip Horizontal (Flip H) | `Shift + H` | Flips a single or multi-selection from the floating selection bar |
+| Flip Vertical (Flip V) | `Shift + V` | Flips a single or multi-selection from the floating selection bar |
 | Burn | `YK` | Single-key waiting alias `Y` |
 | Deboss | `BS` | Single-key waiting alias `B` |
 | Spline | `SPL` | `SP` alias |
@@ -2369,7 +2573,6 @@ SaraçCAD uses AutoCAD-style single-letter tool shortcuts and two-letter chord c
 | `E` or `Delete` / `Backspace` | Delete selected objects |
 | `G` | Toggle the grid |
 | `K` | Toggle object snapping |
-| `Shift + H` / `Shift + V` | Flip horizontally / vertically |
 | Arrow keys | Nudge the selection by one grid step |
 | `0–9`, `.`, `,`, `@`, `-` | Route numeric input to the command line during a draw |
 
@@ -2550,14 +2753,18 @@ Editing commands turn drafted geometry into a manufacturable pattern. In SaraçC
 Hold `Shift` while choosing the target point to lock movement to 0°/45°/90° steps. If you then type `40`, the part moves exactly 40 mm horizontally, vertically or at 45°. The same lock works while dragging.
 :::
 
+### Direct Distance Entry
+
+After picking the base point, type only the distance (`40`, `12.5`) instead of clicking the target. SaraçCAD applies it **from the base point toward the current cursor direction**; move the cursor to change the direction. `Shift` locks it to 0°/45°/90° increments. With `CO`, the base stays fixed and each number is measured from the same origin; the loop remains open for the next copy until you press an empty `Enter` or `Esc`.
+
 ## Mirror
 
 `MI` creates symmetric parts quickly. The fastest method is to use an existing line or the edge of your own block as the mirror axis.
 
 1. Press `MI`.
 2. Click the objects to mirror or drag a selection window; confirm with `Enter` or the right mouse button.
-3. **One-click method:** Click an existing line, a block edge or a part boundary. SaraçCAD uses that edge as the axis and applies the reflection immediately.
-4. **Two-point method:** If no suitable edge exists, click the first and second points of the axis; the reflection completes at the second click.
+3. **One-click method:** Click an existing line, the selected object's/block's own edge or a part boundary. SaraçCAD uses that edge as the axis and applies the reflection immediately.
+4. **Two-point method:** If no suitable edge exists, click the first and second points of the axis; the reflection completes at the second click. The selected object's own corners are self-snap candidates too: snap the first point to a corner, then define the axis with the second point. With `K` enabled, endpoint, midpoint and centre snapping are available.
 5. **Check the source-delete option.** The command line shows *Delete source? No/Copy* or *Delete source? Yes/Delete*. The default is **No/Copy**, so the original is kept.
 
 ::: warning
@@ -2569,10 +2776,21 @@ With the delete-source option enabled, the original object is removed after mirr
 `RO` works in two modes: dragging the pivot gizmo or typing an angle and pressing `Enter`.
 
 1. Press `RO`. Select by clicking an object or by dragging a window with `Shift + drag`. The command line shows the selection count and angle.
-2. **Set the pivot.** By default it is the centre of the selection's bounding box. Drag the gizmo, or press the *Pick Pivot Point* button and click an object point. When the pivot moves, the rotation centre and gizmo follow it.
+2. **Set the pivot.** By default it is the centre of the selection's bounding box. Drag the gizmo, or press the *Pick Pivot Point* button and click an object point. The pivot supports 2D snapping to endpoints, intersections, centres, midpoints and grid points. When the pivot moves, the rotation centre and gizmo follow it.
 3. **Enter an angle.** Type `90`, `-45` or `12.5` and press `Enter`. Positive values follow the standard direction.
 4. **Or drag instead.** Drag in empty space around the pivot; the angle updates live. `Shift + drag` opens a selection window instead of rotating.
 5. **Exit.** `Esc` cancels the tool and resets the rotation angle and pivot.
+
+## Flip Horizontal / Vertical (Flip H / Flip V)
+
+Once something is selected, the floating selection bar at the bottom of the canvas shows **Flip horizontal · Shift+H** and **Flip vertical · Shift+V**. The shortcuts only fire when no text field has focus.
+
+| Command | Axis | Result |
+| --- | --- | --- |
+| `Shift + H` | Vertical axis through the centre of the selection bounding box | Selected objects mirror left-to-right. |
+| `Shift + V` | Horizontal axis through the centre of the selection bounding box | Selected objects mirror top-to-bottom. |
+
+A single object flips around its own centre. With multiple objects, everything flips together around the **shared selection-box centre**, so an assembly layout is mirrored in one step. Block members, attached stitch rows and mounted accessories are included in the same reflection group. Locked entities are skipped with a warning, and the result is written as one undo step.
 
 ## Trim, Extend and Join
 
@@ -2585,8 +2803,14 @@ With the delete-source option enabled, the original object is removed after mirr
 Trim and Extend depend on snapping: keep `K` enabled to approach intersection points accurately. Extending an arc keeps its centre and changes the end angle.
 
 ::: tip
-Before `J`, make sure the endpoints truly coincide. Visually close but numerically different endpoints will not join. Check the gap with `DI` (Measure) and move an endpoint onto the other with endpoint snapping if needed.
+Before `J`, make sure the endpoints truly coincide. Visually close but numerically different endpoints will not join. Check the gap with `DI` (Measure) and move an endpoint onto the other with endpoint snapping if needed. The join tolerance is `0.05 mm`; endpoints inside it are clustered into one corner node.
 :::
+
+### Adaptive Join and Offset
+
+`J` does more than connect endpoints: it turns selected `line`, `polyline`, `arc` and `spline` entities into chains using tolerant endpoint nodes, samples arcs adaptively to a `0.08 mm` chord error, and writes every connected component as **one polyline**. Closed loops stay `closed`; disconnected groups become separate polylines.
+
+With several adjoining pieces selected, `O` first builds the same chains, then offsets the **whole contour at once**. Intersections of neighbouring offset lines form miter corners; when the miter ratio exceeds `4`, the corner is closed with an arc centred on the original corner and with the offset distance as radius (*arc-trim*). On closed contours, overlapping tails at concave corners are trimmed at the intersection and redundant points are simplified. The result is a single offset polyline instead of hundreds of independent lines. A single entity keeps its original; with a multi-selection the source pieces are replaced by that polyline in one undo step.
 
 ## Fillet and Offset
 
@@ -2649,15 +2873,26 @@ While drawing, pressing a digit, dot, comma, minus sign or `@` moves focus to th
 | `GRID 5` | Sets grid spacing to 5 mm. | Type `GRID 5` |
 | Empty `Enter` | Finishes the active draw; closes a copy loop. | `P` → points → `Enter` |
 
-### Quadrant rules for rectangles and lines
+### Quadrant-aware numeric drawing
 
-When you type `90,55`, SaraçCAD takes the **signs from the cursor's quadrant**. If the cursor is to the right of the first corner, width is positive; if it is to the left, width is negative. Height works the same way for above/below. The rectangle is always stored with positive width and height, so you get the same result regardless of drawing direction.
+With `R`, click the first corner and type `50,50`. SaraçCAD takes the **signs from the cursor's quadrant**. If the cursor is to the right of the first corner, width is positive; if it is to the left, width is negative. Height works the same way for above/below. The rectangle is always stored with positive width and height, so the result is identical regardless of drawing direction.
 
-For lines and polylines, `dx,dy` is relative to the last point: `20,10` means 20 mm right and 10 mm up. The `@` prefix states this explicitly and improves readability in long polylines.
+| Cursor position | Direction of `50,50` |
+| --- | --- |
+| Upper right | 50 mm right, 50 mm up |
+| Lower right | 50 mm right, 50 mm down |
+| Upper left | 50 mm left, 50 mm up |
+| Lower left | 50 mm left, 50 mm down |
+
+For `L` (Line) and `P` / `PL` (Polyline), `dx,dy` is relative to the last point and uses the same quadrant rule for signs: `20,10` means 20 mm right and 10 mm up. The `@20,10` prefix states this explicitly and improves readability in long polylines. With `C` (Circle), the number typed after the centre is the radius; the live preview follows the direction from the centre to the cursor.
 
 ::: tip
 The `Tab` key switches between numeric fields. The first press inserts a `,` and moves to the second field; further presses alternate between the two. Typing `90`, pressing `Tab`, then typing `55` and `Enter` gives the same result as `90,55`.
 :::
+
+### Direct Distance Entry
+
+After picking the base point with `M` or `CO`, type a number instead of clicking the target. SaraçCAD applies it **from the base point toward the current cursor direction**; `40` with the cursor to the right moves the part exactly 40 mm right. Holding `Shift` locks the direction to 0°/45°/90° increments, so the typed distance lands exactly on an axis. In Copy the reference point stays fixed, distance is measured from the same base every time, and the loop remains open for the next copy.
 
 ## Snap types and priority
 
@@ -3417,6 +3652,22 @@ Always draw the cut outline on `cut` and stitch holes on `stitch`. This separati
 Locking a layer does not delete its objects; it only prevents editing. If an object will not move, check both the object's own lock and its layer's lock.
 :::
 
+## Reference images: opacity and lock protection
+
+Images imported as PNG, JPG or SVG scale and position like other entities, but also expose **Visibility / Opacity** control. Select the image and use the slider or percentage field in the properties panel:
+
+| Setting | Range | Default | Note |
+| --- | --- | --- | --- |
+| `opacity` | `5% – 100%` (1% steps) | `100%` | Lower values turn the image into a tracing underlay; old or invalid values are clamped into the safe range. |
+
+An image has its own lock button in the properties panel; when locked, the header shows **· LOCKED**. Lock protection covers:
+
+- the entity's own `locked` flag,
+- the lock on the image's layer,
+- the lock on its owning block or any locked member of that block.
+
+A locked image cannot be moved, rotated, resized, replaced or deleted. Images kept on the Reference layer are excluded from production output; opacity affects only the on-canvas view and never changes cut or stitch geometry.
+
 ## Layers and production output
 
 - **Laser DXF:** Laser cutting uses only the `cut` layer. The Reference layer is excluded from all output; stitch and crease layers do not enter the cut file.
@@ -3444,6 +3695,121 @@ A typical layer workflow:
 ::: tip
 To keep ready 1:1 reference templates out of production layers, use the reference options in the [Parametric Pattern Wizard](/en/stitching/wizard).
 :::
+
+
+---
+
+# Gusset Unroll (GU) (English)
+
+Source: https://saraccad.com/docs/en/stitching/gusset-unroll/
+
+# Gusset Unroll (GU)
+
+**Gusset Unroll** flattens the true arc length of a curve or chain into a straight strip. SaraçCAD writes the strip as one closed polyline on the cut layer, adds fold notches at bend points and, when requested, parallel stitch rails and holes along the long edges.
+
+## Opening the tool
+
+| Method | Use |
+| --- | --- |
+| Shortcut | Type `GU`, or press `G` and then `U` in the single-key chord |
+| Command line | `GU`, `GUSSET`, `KÖRÜK` or `KORUK`, then Space/Enter |
+
+The current selection becomes the source automatically. Without a selection, click an arc, stitch line or cut edge; chains are followed with a `0.05 mm` endpoint tolerance. If the source has an attached stitch group, its hole count is reused. Locked entities cannot be used as a source.
+
+## Parameters
+
+The parameter panel sits below the top ruler so the ruler remains visible.
+
+| Field | Short | Range / default | Description |
+| --- | --- | --- | --- |
+| Gusset width | `GEN` / `WID` | 5–2000 mm, default **40 mm** | Strip width in both orientations. |
+| Stitch margin / edge offset | `PAY` / `MRG` | 0.2–100 mm, default **3 mm** | Inset of each rail from the edge; `0` means no rails/holes. |
+| Orientation | — | **Vertical Strip** (default) / **Horizontal Strip** | Whether length runs along X or Y. |
+| Bend notches | — | on (default) | Adds crease marks at arc ends and sharp corners. |
+
+On the command line, `40` sets the width and `40,3` sets width plus margin. With imperial units the fields show inches and entered inches are converted to millimetres internally.
+
+## Orientation and geometry
+
+| Mode | X axis | Y axis | Long edges | Hole angle |
+| --- | --- | --- | --- | --- |
+| **Horizontal Strip** | Total arc length `L` | Gusset width | Top and bottom | `0°` |
+| **Vertical Strip** (default) | Gusset width | Total arc length `L` | Left and right | `90°` |
+
+Notches and parallel stitch rails are always placed on the **long edges**: top/bottom in horizontal mode, left/right in vertical mode. The strip starts at `(0,0)` along the relevant axis; a second click or `Enter` places it at the cursor. The preview uses the same settings.
+
+## Hole count
+
+1. If the source has an attached, unlocked stitch group, use **that group's hole count `N`**.
+2. For a plain cut/curve with no stitch and `stitchMargin > 0`, generate both rails using the active `defaultPitch`:
+
+   `N = max(2, round(L / max(0.5, pitch)) + 1)`
+
+   The default `pitch` is `3.85 mm`. Holes are spaced `L / (N - 1)` so both ends are covered.
+3. With `pay = 0`, only the cut strip and notches are produced; no rails or holes.
+
+`GU` resets its transient selection/placement state on every activation and every completion; an earlier source or hole count never leaks into the next run. Choosing a new source on a second run recomputes `N`.
+
+## Bend notches
+
+Path analysis finds arc starts/ends and turns greater than `22°`. Each mark creates two crease lines of length `clamp(width × 0.12, 1.5, 5) mm`. The strip body lives on the `cut` layer, rails on `reference`, and notches on `crease`.
+
+## Output and undo
+
+All entities are committed in one undo step and the first one is selected. The status bar reports `N objects created as gusset unroll · L mm`. Stitch styles (tip, hole size, thread colour) come from the current defaults at generation time.
+
+Related: [Parametric Stitch](parametric-stitch.md) · [Match Stitch Length (MD)](match-stitch-length.md) · [Transfer & Accessories](transfer-and-accessories.md)
+
+
+---
+
+# Match Stitch Length (MD) (English)
+
+Source: https://saraccad.com/docs/en/stitching/match-stitch-length/
+
+# Match Stitch Length (MD)
+
+**Match Stitch Length** takes a reference stitch/line's length and hole count and applies the same values to a new straight line or to an existing form. The hole count is not regenerated from pitch; the target keeps the reference `L` and `N` exactly.
+
+## Opening the tool
+
+| Method | Use |
+| --- | --- |
+| Shortcut | Type `MD` |
+| Command line | `MD`, `MATCH` or `DENK`, then Space/Enter |
+
+With an unlocked, valid selection the reference is captured immediately. Otherwise click a stitch or a line/curve. The reference is the source geometry length plus the attached stitch's hole count (or the same default-pitch fallback as GU when there is no stitch). Locked entities cannot be references.
+
+## Target and direction
+
+The parameter panel appears below the top ruler without covering it.
+
+| Field | Short | Range | Description |
+| --- | --- | --- | --- |
+| Angle | `AÇI` / `ANG` | -180°…180°, 15° steps | Fixed direction of the new line; negative values normalize to `0…360°`. |
+| Direction by two points | — | button | Clears the fixed angle; the next two clicks define direction. |
+
+The panel shows the target `reference length · N holes` and source information. A number typed on the command line sets the stitch angle.
+
+## Workflow
+
+1. **Pick the reference:** an existing selection or the first click. The target is shown as `L · N holes`.
+2. **Choose the form:**
+   - Clicking a different existing curve applies the target length and hole count directly to that form.
+   - Clicking empty space sets the start point; a second click sets direction and creates the line. `Enter` can finish at the cursor.
+   - With a fixed angle, one click creates the line in that direction.
+3. **Result:** a line on the cut layer with a stitch group containing exactly `N` holes, committed as one undo step.
+
+The live preview is a straight line labelled `L · N holes`. When applied to an existing form, an arc is trimmed/extended to the target arc length, a circle becomes an arc, and other curves become sampled polylines extended along the end tangent if needed. Hole angles follow the produced path tangent.
+
+## Hole and style rules
+
+- The hole count comes from the reference; changing `pitch` does not change it.
+- The stitch group is written with `aligned: true`, `cornerOptimize: false` and the `parametric-length` tag.
+- Tip, hole size and thread colour come from the current defaults at generation time.
+- Locked sources are rejected; after generation the target is cleared but the angle setting persists.
+
+Related: [Gusset Unroll (GU)](gusset-unroll.md) · [Parametric Stitch](parametric-stitch.md) · [Transfer & Accessories](transfer-and-accessories.md)
 
 
 ---
@@ -3541,7 +3907,9 @@ Stitch holes remain on the `stitch` layer and do not enter laser DXF; they are u
 1. Switch to the 3D view and verify that holes really pass through the part.
 2. Set thread colour and width per row; defaults are Ecru `#F4EFE6` and 0.5 mm.
 3. If the same holes are needed on a neighbouring part, follow [Stitch Transfer and Assets](/en/stitching/transfer-and-accessories).
-4. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](/en/stitching/wizard) instead of rebuilding stitches manually.
+4. To flatten a curve's true arc length into a strip with stitch rails, use [Gusset Unroll (GU)](/en/stitching/gusset-unroll).
+5. To copy a reference length and hole count exactly onto a new line or curve, use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
+6. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](/en/stitching/wizard) instead of rebuilding stitches manually.
 
 ::: warning
 Stitch rows on a locked layer or locked object cannot be edited or regenerated. Unlock them first.
@@ -3562,7 +3930,7 @@ When two leather pieces are sewn along a shared edge, the holes must exist on bo
 
 Sources are directly selected stitch rows, or all rows attached to a selected source line. If only a block is selected, its stitch rows outside the `reference` layer are used as sources.
 
-1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](/en/stitching/parametric-stitch).
+1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](/en/stitching/parametric-stitch). For gusset strips, [Gusset Unroll (GU)](/en/stitching/gusset-unroll) prepares source holes; for equal-length rows use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
 2. Select the hole row or its source line.
 3. Add the lower part blocks that should receive the holes to the selection.
 4. Run **Transfer Holes to Child Blocks** from the top menu, type `DT`, `TRF` or `TRANSFER` on the command line, or use the **Hole Transfer (Transfer to Child Blocks)** tool. The keyboard chord `D` then `T` also works within 350 ms.
