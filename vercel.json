@@ -4,6 +4,7 @@
   "outputDirectory": ".vitepress/dist",
   "cleanUrls": true,
   "rewrites": [
+    { "source": "/docs/:path(\\S+)/", "destination": "/:path" },
     { "source": "/docs", "destination": "/" },
     { "source": "/docs/", "destination": "/" },
     { "source": "/docs/:path*", "destination": "/:path*" }
