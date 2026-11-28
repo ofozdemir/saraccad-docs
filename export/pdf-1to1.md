@@ -29,7 +29,7 @@ PDF çıktısı, milimetrik 2D geometriyi `1 mm = 1 mm` ölçeğinde kağıda ak
 | Tabloid / Ledger | `279.4 × 431.8` |
 
 ::: tip
-A4/A3 dışındaki boyutlar ve filigransız PDF Pro özelliğidir. Misafir ve Ücretsiz plan çıktılarında filigran bulunur; üstte plan bilgisi gösterilir.
+A4/A3 dışındaki boyutlar ve filigransız PDF Pro/Pro Max özelliğidir. Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerinde `ÜCRETSİZ PLAN · SARACCAD` filigranı bulunur. Pro ve Pro Max çıktılarında profil ayarlarındaki marka adı ve logo üst/alt bilgi alanına otomatik basılır.
 :::
 
 ## Sayfa düzeni ve seçenekler

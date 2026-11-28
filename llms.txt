@@ -1,8 +1,9 @@
 # SaraçCAD
 
-> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, laser DXF, 3D printer STL, 3D assembly and BOM guide output.
+> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, member STL, Pro/Pro Max laser DXF and PNG, 3D assembly and BOM guide output.
 > Official docs: https://saraccad.com/docs/
 > Language: Turkish (root) and English (/en/).
+> Plans: Free $0/month, Pro $5/month, Pro Max $9/month; Admin is a backend role and is not a public plan.
 
 ## Core capabilities
 
@@ -11,9 +12,9 @@
 - Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.
 - Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.
 - Blocks with thickness, grain direction, stack level and per-part hole isolation.
-- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.
-- Outputs: true 1:1 PDF with 20 mm overlap and a 50 mm / 10 mm L-ruler on every page, DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), STL with 0.5 mm embedded text, .sarac local projects, .lcc and .dxf import.
-- Cloud save and read-only / edit share links.
+- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, Pro 2K / Pro Max 4K PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.
+- Outputs: true 1:1 PDF (guest A4 watermarked, Free A4/A3 watermarked, Pro/Pro Max all sizes watermark-free with user logo and brand name), Pro/Pro Max DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), member STL with a SaraçCAD stamp (unstamped and user-branded on Pro/Pro Max), .sarac local projects, .lcc and .dxf import.
+- Cloud quotas: Free 1 private + 10 public, Pro 50 private + unlimited public ($5/month), Pro Max unlimited private and public ($9/month); read-only / edit share links are available on all member plans.
 
 ## Tool and shortcut index
 
@@ -70,6 +71,7 @@
 - [Lazer Kesim DXF](https://saraccad.com/docs/export/dxf-laser/): SaraçCAD DXF çıktısının birimleri, katman eşlemesi, ARC/LWPOLYLINE geometrisi, ölçek karesi ve lazer kesim öncesi kontrol adımları.
 - [3D Yazıcı STL](https://saraccad.com/docs/export/stl-3dprint/): SaraçCAD 3D yazıcı şablonu: mm birimli binary STL, Z-up ve z=0 taban, kalınlık/delik çapı/pah ayarları, parça yerleşimi ve delik izolasyonu.
 - [İçe Aktarma ve Dosya Uyumluluğu](https://saraccad.com/docs/export/import-formats/): SaraçCAD'de PNG, JPG, SVG, DXF ve LeathercraftCAD .lcc dosyalarını içe aktarma; birim onayı, sınırlar, sanitize adımları ve .sarac proje uyumluluğu.
+- [Abonelik Planları ve Fiyatlandırma](https://saraccad.com/docs/cloud/pricing-and-plans/): SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF ve montaj kılavuzu karşılaştırması.
 - [Bulut Projeler ve Paylaşım](https://saraccad.com/docs/cloud/projects-and-sharing/): SaraçCAD bulut projeleri, hızlı kayıt, yerel .sarac yedek, herkese açık salt-okunur bağlantılar ve e-posta davetli view/edit paylaşımları.
 - [Klavye Kısayolları](https://saraccad.com/docs/cloud/shortcuts/): SaraçCAD araç, düzenleme, komut satırı, dosya, 3D görünüm ve montaj kılavuzu klavye kısayollarının tam listesi.
 - [Sıkça Sorulan Sorular](https://saraccad.com/docs/cloud/faq/): SaraçCAD hakkında sık sorulan sorular: ücretsiz plan, 1:1 ölçek, dosya biçimleri, 3D montaj, bulut paylaşımı ve sorun giderme.
@@ -96,6 +98,7 @@
 - [Laser Cutting DXF](https://saraccad.com/docs/en/export/dxf-laser/): SaraçCAD DXF output units, layer mapping, ARC/LWPOLYLINE geometry, scale square and pre-cut checks for laser cutting.
 - [3D Printer STL](https://saraccad.com/docs/en/export/stl-3dprint/): SaraçCAD 3D printer template: binary STL in millimetres, Z-up with base at z=0, thickness/hole/bevel settings, part layout and hole isolation.
 - [Import and File Compatibility](https://saraccad.com/docs/en/export/import-formats/): Importing PNG, JPG, SVG, DXF and LeathercraftCAD .lcc files into SaraçCAD, including unit confirmation, limits, cleanup steps and .sarac project compatibility.
+- [Subscription Plans and Pricing](https://saraccad.com/docs/en/cloud/pricing-and-plans/): Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF and assembly guide output.
 - [Cloud Projects and Sharing](https://saraccad.com/docs/en/cloud/projects-and-sharing/): SaraçCAD cloud projects, quick save, local .sarac backups, public read-only links and email-invited view/edit sharing.
 - [Keyboard Shortcuts](https://saraccad.com/docs/en/cloud/shortcuts/): Complete list of SaraçCAD tool, editing, command-line, file, 3D-view and assembly-guide keyboard shortcuts.
 - [Frequently Asked Questions](https://saraccad.com/docs/en/cloud/faq/): Frequently asked questions about SaraçCAD: free plan, 1:1 scale, file formats, 3D assembly, cloud sharing and troubleshooting.

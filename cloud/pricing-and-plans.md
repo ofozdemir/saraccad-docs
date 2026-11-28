@@ -1,0 +1,34 @@
+---
+title: Abonelik Planları ve Fiyatlandırma
+description: SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF ve montaj kılavuzu karşılaştırması.
+image: /images/wizard.png
+---
+
+# Abonelik Planları ve Fiyatlandırma
+
+SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Pro $5/ay**, **Pro Max $9/ay**.
+
+## Plan karşılaştırması
+
+| Özellik | Misafir | Ücretsiz | Pro ($5/ay) | Pro Max ($9/ay) |
+| --- | --- | --- | --- | --- |
+| Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
+| PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| STL çıktısı | Kapalı | Üyelere açık, SaraçCAD damgalı | Damgasız / kendi markanızla | Damgasız / kendi markanızla |
+| 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |
+| DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+| Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+
+`admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
+
+## PDF ve marka
+
+Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerinde `ÜCRETSİZ PLAN · SARACCAD` filigranı bulunur. Pro ve Pro Max kullanıcılarının A4, A3, A2, A1, A0, Letter ve Tabloid çıktıları filigransızdır; profil ayarlarında tanımlı marka adı ve logo PDF üst/alt bilgi alanına otomatik basılır.
+
+## STL damgası
+
+E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz planda model üzerine **SaraçCAD** yazısı gömülür. Pro ve Pro Max planlarında bu damga bulunmaz; profilde marka adı tanımlandıysa o ad, aksi halde sade şablon üretilir.
+
+## Abonelik talebi
+
+Ödeme altyapısı hazır olana kadar uygulama içindeki **Planlar ve Fiyatlandırma** penceresinden Pro veya Pro Max için abonelik talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Abonelik Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.

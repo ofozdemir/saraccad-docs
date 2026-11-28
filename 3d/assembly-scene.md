@@ -101,7 +101,7 @@ Kenar tutamaçları yaklaşık `4.5 mm` toleransla paralel kenarlara yapışır.
 
 ## PNG render ve üretim çıktıları
 
-1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın.
+1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render Pro planda **2K (2560 × 1440)**, Pro Max planda **4K (3840 × 2160)** ile sınırlıdır; Misafir ve Ücretsiz planlarda kapalıdır ve düğme plan penceresini açar.
 2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](./guide-and-bom.md) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
 3. Üretim için ölçeği [1:1 PDF](../export/pdf-1to1.md), lazer için [DXF](../export/dxf-laser.md), yazıcı şablonu için [STL](../export/stl-3dprint.md) çıktısını alın.
 4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasına dönün.

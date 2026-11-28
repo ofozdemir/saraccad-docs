@@ -6,7 +6,7 @@ image: /images/wizard.png
 
 # 3D Yazıcı STL
 
-**3D Yazıcı Şablonu** çıktısı, 2D parçaları yazıcıya hazır bir plaka olarak düzenler. Dosya **binary STL**, birim **mm**, eksen **Z-up** ve taban **`z = 0`**'dır. Çoklu parçalar `10 mm` aralıkla, en fazla `220 mm` satır genişliğiyle otomatik dizilir. STL indirmek Pro planı gerektirir.
+**3D Yazıcı Şablonu** çıktısı, 2D parçaları yazıcıya hazır bir plaka olarak düzenler. Dosya **binary STL**, birim **mm**, eksen **Z-up** ve taban **`z = 0`**'dır. Çoklu parçalar `10 mm` aralıkla, en fazla `220 mm` satır genişliğiyle otomatik dizilir. STL indirmek e-posta ile üye girişi yapmış tüm planlara açıktır; ücretsiz planda model üzerinde **SaraçCAD** damgası bulunur, Pro ve Pro Max çıktıları damgasızdır (profilde marka adı varsa o kullanılır).
 
 ## Şablonu oluşturma
 
@@ -14,7 +14,7 @@ image: /images/wizard.png
 2. Sağ panelde her bloğun gerçek deri kalınlığını ayarlayın; şablonda bu değer varsayılan olarak `3 mm`'dir ve `1.5–6 mm` aralığındadır.
 3. Üst menüden **Dışa Aktar → 3D Yazıcı Şablonu (.STL)** seçeneğini açın. Pencerede gerçek STL geometrisinin döndürülebilir önizlemesi gösterilir.
 4. **Çıktı Kapsamı** alanından **Tüm parçalar** veya **Seçili parça** seçin. Seçili parça seçeneği yalnızca 2D tuvalde nesne seçiliyse etkindir.
-5. **STL İndir** (planda yoksa **Pro ile İndir**) düğmesiyle dosyayı kaydedin.
+5. **STL İndir** düğmesiyle dosyayı kaydedin. Damgasız çıktı için Pro/Pro Max planı gereklidir.
 
 | Parametre | Varsayılan | Aralık / seçenek |
 | --- | --- | --- |

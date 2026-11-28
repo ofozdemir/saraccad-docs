@@ -1297,7 +1297,7 @@ Kenar tutamaçları yaklaşık `4.5 mm` toleransla paralel kenarlara yapışır.
 
 ## PNG render ve üretim çıktıları
 
-1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın.
+1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render Pro planda **2K (2560 × 1440)**, Pro Max planda **4K (3840 × 2160)** ile sınırlıdır; Misafir ve Ücretsiz planlarda kapalıdır ve düğme plan penceresini açar.
 2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](./guide-and-bom.md) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
 3. Üretim için ölçeği [1:1 PDF](../export/pdf-1to1.md), lazer için [DXF](../export/dxf-laser.md), yazıcı şablonu için [STL](../export/stl-3dprint.md) çıktısını alın.
 4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasına dönün.
@@ -1449,7 +1449,7 @@ PDF çıktısı, milimetrik 2D geometriyi `1 mm = 1 mm` ölçeğinde kağıda ak
 | Tabloid / Ledger | `279.4 × 431.8` |
 
 ::: tip
-A4/A3 dışındaki boyutlar ve filigransız PDF Pro özelliğidir. Misafir ve Ücretsiz plan çıktılarında filigran bulunur; üstte plan bilgisi gösterilir.
+A4/A3 dışındaki boyutlar ve filigransız PDF Pro/Pro Max özelliğidir. Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerinde `ÜCRETSİZ PLAN · SARACCAD` filigranı bulunur. Pro ve Pro Max çıktılarında profil ayarlarındaki marka adı ve logo üst/alt bilgi alanına otomatik basılır.
 :::
 
 ## Sayfa düzeni ve seçenekler
@@ -1580,7 +1580,7 @@ Source: https://saraccad.com/docs/export/stl-3dprint/
 
 # 3D Yazıcı STL
 
-**3D Yazıcı Şablonu** çıktısı, 2D parçaları yazıcıya hazır bir plaka olarak düzenler. Dosya **binary STL**, birim **mm**, eksen **Z-up** ve taban **`z = 0`**'dır. Çoklu parçalar `10 mm` aralıkla, en fazla `220 mm` satır genişliğiyle otomatik dizilir. STL indirmek Pro planı gerektirir.
+**3D Yazıcı Şablonu** çıktısı, 2D parçaları yazıcıya hazır bir plaka olarak düzenler. Dosya **binary STL**, birim **mm**, eksen **Z-up** ve taban **`z = 0`**'dır. Çoklu parçalar `10 mm` aralıkla, en fazla `220 mm` satır genişliğiyle otomatik dizilir. STL indirmek e-posta ile üye girişi yapmış tüm planlara açıktır; ücretsiz planda model üzerinde **SaraçCAD** damgası bulunur, Pro ve Pro Max çıktıları damgasızdır (profilde marka adı varsa o kullanılır).
 
 ## Şablonu oluşturma
 
@@ -1588,7 +1588,7 @@ Source: https://saraccad.com/docs/export/stl-3dprint/
 2. Sağ panelde her bloğun gerçek deri kalınlığını ayarlayın; şablonda bu değer varsayılan olarak `3 mm`'dir ve `1.5–6 mm` aralığındadır.
 3. Üst menüden **Dışa Aktar → 3D Yazıcı Şablonu (.STL)** seçeneğini açın. Pencerede gerçek STL geometrisinin döndürülebilir önizlemesi gösterilir.
 4. **Çıktı Kapsamı** alanından **Tüm parçalar** veya **Seçili parça** seçin. Seçili parça seçeneği yalnızca 2D tuvalde nesne seçiliyse etkindir.
-5. **STL İndir** (planda yoksa **Pro ile İndir**) düğmesiyle dosyayı kaydedin.
+5. **STL İndir** düğmesiyle dosyayı kaydedin. Damgasız çıktı için Pro/Pro Max planı gereklidir.
 
 | Parametre | Varsayılan | Aralık / seçenek |
 | --- | --- | --- |
@@ -1737,6 +1737,42 @@ Geçersiz JSON, hatalı `file_type`, eksik `shapes` dizisi, desteklenen geometri
 
 ---
 
+# Abonelik Planları ve Fiyatlandırma (Türkçe)
+
+Source: https://saraccad.com/docs/cloud/pricing-and-plans/
+
+# Abonelik Planları ve Fiyatlandırma
+
+SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Pro $5/ay**, **Pro Max $9/ay**.
+
+## Plan karşılaştırması
+
+| Özellik | Misafir | Ücretsiz | Pro ($5/ay) | Pro Max ($9/ay) |
+| --- | --- | --- | --- | --- |
+| Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
+| PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| STL çıktısı | Kapalı | Üyelere açık, SaraçCAD damgalı | Damgasız / kendi markanızla | Damgasız / kendi markanızla |
+| 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |
+| DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+| Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+
+`admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
+
+## PDF ve marka
+
+Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerinde `ÜCRETSİZ PLAN · SARACCAD` filigranı bulunur. Pro ve Pro Max kullanıcılarının A4, A3, A2, A1, A0, Letter ve Tabloid çıktıları filigransızdır; profil ayarlarında tanımlı marka adı ve logo PDF üst/alt bilgi alanına otomatik basılır.
+
+## STL damgası
+
+E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz planda model üzerine **SaraçCAD** yazısı gömülür. Pro ve Pro Max planlarında bu damga bulunmaz; profilde marka adı tanımlandıysa o ad, aksi halde sade şablon üretilir.
+
+## Abonelik talebi
+
+Ödeme altyapısı hazır olana kadar uygulama içindeki **Planlar ve Fiyatlandırma** penceresinden Pro veya Pro Max için abonelik talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Abonelik Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.
+
+
+---
+
 # Bulut Projeler ve Paylaşım (Türkçe)
 
 Source: https://saraccad.com/docs/cloud/projects-and-sharing/
@@ -1815,7 +1851,7 @@ Aynı proje/e-posta çifti yeniden eklendiğinde kayıt güncellenir (upsert); y
 
 ## Topluluk, kota ve yedekleme
 
-Ücretsiz plan kotası **1 özel + 10 herkese açık** projedir. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz.
+Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($5/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($9/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
 
 1. **Topluluk Projeleri** sekmesinde proje, açıklama, kategori veya üreticiye göre arama yapın.
 2. Sıralama ve kategori filtrelerini kullanın; kartlar küçük resim, başlık ve sahip bilgisi gösterir.
@@ -1978,7 +2014,7 @@ Bu sayfa SaraçCAD kullanıcılarının en sık sorduğu soruları özetler. Ayr
 
 ### SaraçCAD ücretsiz mi? Verilerim tarayıcıda mı kalıyor?
 
-SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 PDF ve bulut proje kotasını içerir; DXF, STL, PNG render, montaj kılavuzu PDF'i, diğer kağıt boyutları ve filigransız çıktı Pro özelliğidir.
+SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($5/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($9/ay)** 4K PNG ve tamamen sınırsız bulut kotası ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
 
 ### Çalışmamı nasıl yedeklerim?
 
@@ -1989,7 +2025,7 @@ SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Ge
 Ücretsiz plan **1 özel + 10 herkese açık** proje sınırına sahiptir. Kotaya ulaştığınızda çalışmanızı `.sarac` olarak indirebilirsiniz.
 
 ::: tip
-Misafir olarak çizim yapabilirsiniz; bulut kayıt ve DXF için giriş gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](./projects-and-sharing.md) sayfasındadır.
+Misafir olarak çizim yapabilirsiniz; bulut kayıt için üyelik, DXF için Pro planı gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](./projects-and-sharing.md) ve [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfalarındadır.
 :::
 
 ## Ölçek, çıktı ve dosyalar
@@ -2181,7 +2217,7 @@ Edge handles snap to parallel edges with roughly `4.5 mm` tolerance. Dragging a 
 
 ## PNG render and production output
 
-1. Set the camera to the angle you want and click **PNG Render** (camera icon).
+1. Set the camera to the angle you want and click **PNG Render** (camera icon). PNG rendering is limited to **2K (2560 × 1440)** on Pro and **4K (3840 × 2160)** on Pro Max; it is disabled for guests and Free users, who are taken to the plans dialog.
 2. To add a picture to the assembly guide, follow **Add 3D Assembly View** in [Assembly Guide and BOM](/en/3d/guide-and-bom); the guide snapshot is compressed to `1280 × 800` JPEG.
 3. Produce outputs with [True 1:1 PDF](/en/export/pdf-1to1), [Laser DXF](/en/export/dxf-laser) or [3D Printer STL](/en/export/stl-3dprint).
 4. For part definitions and hole ownership, see [Block Management](/en/layers/block-management).
@@ -2316,7 +2352,7 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. The Free plan includes A4/A3 PDFs and a cloud project quota; DXF, STL, PNG renders, assembly-guide PDFs, other paper sizes and watermark-free output are Pro features.
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG and fully unlimited cloud storage. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 ### How do I back up my work?
 
@@ -2327,7 +2363,7 @@ Save with `Ctrl/⌘ + S`. For offline backup and transfer, download a `.sarac` f
 The Free plan allows **1 private + 10 public** projects. At the limit, you can still download your work as `.sarac`.
 
 ::: tip
-You can draw as a guest; cloud saving and DXF require sign-in. See [Cloud Projects and Sharing](/en/cloud/projects-and-sharing) for plans and sharing.
+You can draw as a guest; cloud saving requires an account and DXF requires Pro. See [Cloud Projects and Sharing](/en/cloud/projects-and-sharing) and [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 :::
 
 ## Scale, output and files
@@ -2401,6 +2437,42 @@ Warnings report unsupported primitives that were skipped, broken `S_HOLE` chains
 ::: warning
 Stitch groups on locked layers or locked objects cannot be edited or regenerated. Unlock them first; copying and mirroring also exclude locked objects.
 :::
+
+
+---
+
+# Subscription Plans and Pricing (English)
+
+Source: https://saraccad.com/docs/en/cloud/pricing-and-plans/
+
+# Subscription Plans and Pricing
+
+SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
+
+## Plan comparison
+
+| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
+| --- | --- | --- | --- | --- |
+| Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
+| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
+| 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
+| DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
+| Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
+
+`admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
+
+## PDF and branding
+
+Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max output in A4, A3, A2, A1, A0, Letter and Tabloid is watermark-free; the brand name and logo saved in profile settings are printed automatically in the header/footer.
+
+## STL stamp
+
+Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
+
+## Subscription request
+
+Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
 
 
 ---
@@ -2483,7 +2555,7 @@ Adding the same project/email pair again updates the existing record (upsert); d
 
 ## Community, quota and backup
 
-The Free plan quota is **1 private + 10 public** projects. When you reach the limit, you can download your work as `.sarac`.
+Cloud quotas depend on the plan: **Free 1 private + 10 public**, **Pro ($5/month) 50 private + unlimited public**, **Pro Max ($9/month) unlimited private and public**. When you reach the limit, you can download your work as `.sarac`; see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 1. In the **Community Projects** tab, search by project, description, category or maker.
 2. Use sort and category filters; cards show a thumbnail, title and owner information.
@@ -3143,7 +3215,7 @@ The PDF output transfers millimetre geometry to paper at `1 mm = 1 mm`. When the
 | Tabloid / Ledger | `279.4 × 431.8` |
 
 ::: tip
-Sizes beyond A4/A3 and watermark-free PDFs are Pro features. Guest and Free exports contain a watermark; the dialog shows the current plan.
+Sizes beyond A4/A3 and watermark-free PDFs are Pro/Pro Max features. Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD`; Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max automatically print the brand name and logo from profile settings in the header/footer.
 :::
 
 ## Page layout and options
@@ -3198,7 +3270,7 @@ Source: https://saraccad.com/docs/en/export/stl-3dprint/
 
 # 3D Printer STL
 
-The **3D Printer Template** output arranges 2D parts on a print-ready plate. The file is **binary STL**, units are **mm**, the axis is **Z-up**, and the base is at **`z = 0`**. Multiple parts are placed with a `10 mm` gap and a maximum row width of `220 mm`. Downloading STL requires the Pro plan.
+The **3D Printer Template** output arranges 2D parts on a print-ready plate. The file is **binary STL**, units are **mm**, the axis is **Z-up**, and the base is at **`z = 0`**. Multiple parts are placed with a `10 mm` gap and a maximum row width of `220 mm`. STL download is available to every email-verified member. The Free plan embeds a **SaraçCAD** stamp in the model; Pro and Pro Max files are unstamped (using the profile brand name when configured).
 
 ## Creating the template
 
@@ -3206,7 +3278,7 @@ The **3D Printer Template** output arranges 2D parts on a print-ready plate. The
 2. Set each block's real leather thickness in the right panel; the template defaults to `3 mm` and accepts `1.5–6 mm`.
 3. Open **Export → 3D Printer Template (.STL)** from the top menu. The dialog shows a rotatable preview of the real STL geometry.
 4. In **Output scope**, choose **All parts** or **Selected part**. Selected part is available only when objects are selected on the 2D canvas.
-5. Click **Download STL** (or **Download with Pro**) to save the file.
+5. Click **Download STL** to save the file. An unstamped template requires Pro or Pro Max.
 
 | Parameter | Default | Range / options |
 | --- | --- | --- |

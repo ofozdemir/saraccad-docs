@@ -12,7 +12,7 @@ Bu sayfa SaraçCAD kullanıcılarının en sık sorduğu soruları özetler. Ayr
 
 ### SaraçCAD ücretsiz mi? Verilerim tarayıcıda mı kalıyor?
 
-SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 PDF ve bulut proje kotasını içerir; DXF, STL, PNG render, montaj kılavuzu PDF'i, diğer kağıt boyutları ve filigransız çıktı Pro özelliğidir.
+SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($5/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($9/ay)** 4K PNG ve tamamen sınırsız bulut kotası ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
 
 ### Çalışmamı nasıl yedeklerim?
 
@@ -23,7 +23,7 @@ SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Ge
 Ücretsiz plan **1 özel + 10 herkese açık** proje sınırına sahiptir. Kotaya ulaştığınızda çalışmanızı `.sarac` olarak indirebilirsiniz.
 
 ::: tip
-Misafir olarak çizim yapabilirsiniz; bulut kayıt ve DXF için giriş gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](./projects-and-sharing.md) sayfasındadır.
+Misafir olarak çizim yapabilirsiniz; bulut kayıt için üyelik, DXF için Pro planı gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](./projects-and-sharing.md) ve [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfalarındadır.
 :::
 
 ## Ölçek, çıktı ve dosyalar

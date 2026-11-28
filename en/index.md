@@ -6,7 +6,7 @@ image: /images/editor-2d.png
 hero:
   name: SaraçCAD
   text: Design leather patterns to millimetre precision
-  tagline: 2D CAD · Smart stitching · 3D assembly · 1:1 PDF, DXF and STL
+  tagline: 2D CAD · Smart stitching · 3D assembly · 1:1 PDF · Pro DXF/PNG · Member STL
   image:
     src: /images/editor-2d.png
     alt: SaraçCAD 2D editor
@@ -36,8 +36,8 @@ features:
     link: /en/3d/assembly-scene
   - icon: 🖨️
     title: Production-ready output
-    details: 1:1 PDF with 20 mm overlap, millimetre DXF and hole-isolated STL.
-    link: /en/export/pdf-1to1
+    details: 1:1 PDF with 20 mm overlap, stamped member STL, and Pro/Pro Max millimetre DXF and 2K/4K PNG.
+    link: /en/cloud/pricing-and-plans
 ---
 
 <VideoTutorial videoId="" title="Designing leather patterns with SaraçCAD" />

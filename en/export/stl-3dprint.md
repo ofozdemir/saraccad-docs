@@ -6,7 +6,7 @@ image: /images/wizard.png
 
 # 3D Printer STL
 
-The **3D Printer Template** output arranges 2D parts on a print-ready plate. The file is **binary STL**, units are **mm**, the axis is **Z-up**, and the base is at **`z = 0`**. Multiple parts are placed with a `10 mm` gap and a maximum row width of `220 mm`. Downloading STL requires the Pro plan.
+The **3D Printer Template** output arranges 2D parts on a print-ready plate. The file is **binary STL**, units are **mm**, the axis is **Z-up**, and the base is at **`z = 0`**. Multiple parts are placed with a `10 mm` gap and a maximum row width of `220 mm`. STL download is available to every email-verified member. The Free plan embeds a **SaraçCAD** stamp in the model; Pro and Pro Max files are unstamped (using the profile brand name when configured).
 
 ## Creating the template
 
@@ -14,7 +14,7 @@ The **3D Printer Template** output arranges 2D parts on a print-ready plate. The
 2. Set each block's real leather thickness in the right panel; the template defaults to `3 mm` and accepts `1.5–6 mm`.
 3. Open **Export → 3D Printer Template (.STL)** from the top menu. The dialog shows a rotatable preview of the real STL geometry.
 4. In **Output scope**, choose **All parts** or **Selected part**. Selected part is available only when objects are selected on the 2D canvas.
-5. Click **Download STL** (or **Download with Pro**) to save the file.
+5. Click **Download STL** to save the file. An unstamped template requires Pro or Pro Max.
 
 | Parameter | Default | Range / options |
 | --- | --- | --- |

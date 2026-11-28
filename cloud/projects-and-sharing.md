@@ -78,7 +78,7 @@ Aynı proje/e-posta çifti yeniden eklendiğinde kayıt güncellenir (upsert); y
 
 ## Topluluk, kota ve yedekleme
 
-Ücretsiz plan kotası **1 özel + 10 herkese açık** projedir. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz.
+Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($5/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($9/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
 
 1. **Topluluk Projeleri** sekmesinde proje, açıklama, kategori veya üreticiye göre arama yapın.
 2. Sıralama ve kategori filtrelerini kullanın; kartlar küçük resim, başlık ve sahip bilgisi gösterir.

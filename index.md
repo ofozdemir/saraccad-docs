@@ -6,7 +6,7 @@ image: /images/editor-2d.png
 hero:
   name: SaraçCAD
   text: Deri kalıbını milimetre hassasiyetinde tasarla
-  tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF, DXF ve STL
+  tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF · Pro DXF/PNG · Üye STL
   image:
     src: /images/editor-2d.png
     alt: SaraçCAD 2D editörü
@@ -36,8 +36,8 @@ features:
     link: /3d/assembly-scene
   - icon: 🖨️
     title: Üretime hazır çıktı
-    details: 20 mm bindirmeli 1:1 PDF, mm DXF ve delik izolasyonlu STL.
-    link: /export/pdf-1to1
+    details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF ve 2K/4K PNG.
+    link: /cloud/pricing-and-plans
 ---
 
 <VideoTutorial videoId="" title="SaraçCAD ile deri kalıbı tasarımı" />

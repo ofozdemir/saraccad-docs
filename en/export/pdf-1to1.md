@@ -29,7 +29,7 @@ The PDF output transfers millimetre geometry to paper at `1 mm = 1 mm`. When the
 | Tabloid / Ledger | `279.4 × 431.8` |
 
 ::: tip
-Sizes beyond A4/A3 and watermark-free PDFs are Pro features. Guest and Free exports contain a watermark; the dialog shows the current plan.
+Sizes beyond A4/A3 and watermark-free PDFs are Pro/Pro Max features. Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD`; Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max automatically print the brand name and logo from profile settings in the header/footer.
 :::
 
 ## Page layout and options

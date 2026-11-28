@@ -1,0 +1,34 @@
+---
+title: Subscription Plans and Pricing
+description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF and assembly guide output.
+image: /images/wizard.png
+---
+
+# Subscription Plans and Pricing
+
+SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
+
+## Plan comparison
+
+| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
+| --- | --- | --- | --- | --- |
+| Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
+| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
+| 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
+| DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
+| Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
+
+`admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
+
+## PDF and branding
+
+Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max output in A4, A3, A2, A1, A0, Letter and Tabloid is watermark-free; the brand name and logo saved in profile settings are printed automatically in the header/footer.
+
+## STL stamp
+
+Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
+
+## Subscription request
+
+Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.

@@ -12,7 +12,7 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. The Free plan includes A4/A3 PDFs and a cloud project quota; DXF, STL, PNG renders, assembly-guide PDFs, other paper sizes and watermark-free output are Pro features.
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG and fully unlimited cloud storage. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 ### How do I back up my work?
 
@@ -23,7 +23,7 @@ Save with `Ctrl/⌘ + S`. For offline backup and transfer, download a `.sarac` f
 The Free plan allows **1 private + 10 public** projects. At the limit, you can still download your work as `.sarac`.
 
 ::: tip
-You can draw as a guest; cloud saving and DXF require sign-in. See [Cloud Projects and Sharing](/en/cloud/projects-and-sharing) for plans and sharing.
+You can draw as a guest; cloud saving requires an account and DXF requires Pro. See [Cloud Projects and Sharing](/en/cloud/projects-and-sharing) and [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 :::
 
 ## Scale, output and files

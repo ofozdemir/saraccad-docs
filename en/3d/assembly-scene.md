@@ -101,7 +101,7 @@ Edge handles snap to parallel edges with roughly `4.5 mm` tolerance. Dragging a 
 
 ## PNG render and production output
 
-1. Set the camera to the angle you want and click **PNG Render** (camera icon).
+1. Set the camera to the angle you want and click **PNG Render** (camera icon). PNG rendering is limited to **2K (2560 × 1440)** on Pro and **4K (3840 × 2160)** on Pro Max; it is disabled for guests and Free users, who are taken to the plans dialog.
 2. To add a picture to the assembly guide, follow **Add 3D Assembly View** in [Assembly Guide and BOM](/en/3d/guide-and-bom); the guide snapshot is compressed to `1280 × 800` JPEG.
 3. Produce outputs with [True 1:1 PDF](/en/export/pdf-1to1), [Laser DXF](/en/export/dxf-laser) or [3D Printer STL](/en/export/stl-3dprint).
 4. For part definitions and hole ownership, see [Block Management](/en/layers/block-management).

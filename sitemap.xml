@@ -141,6 +141,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/export/import-formats/"/>
   </url>
   <url>
+    <loc>https://saraccad.com/docs/cloud/pricing-and-plans/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/cloud/pricing-and-plans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/cloud/pricing-and-plans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/cloud/pricing-and-plans/"/>
+  </url>
+  <url>
     <loc>https://saraccad.com/docs/cloud/projects-and-sharing/</loc>
     <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/cloud/projects-and-sharing/"/>
@@ -188,6 +195,13 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/cloud/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/cloud/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/cloud/faq/"/>
+  </url>
+  <url>
+    <loc>https://saraccad.com/docs/en/cloud/pricing-and-plans/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://saraccad.com/docs/cloud/pricing-and-plans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saraccad.com/docs/en/cloud/pricing-and-plans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saraccad.com/docs/cloud/pricing-and-plans/"/>
   </url>
   <url>
     <loc>https://saraccad.com/docs/en/cloud/projects-and-sharing/</loc>
