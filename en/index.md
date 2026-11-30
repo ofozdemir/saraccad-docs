@@ -2,14 +2,14 @@
 layout: home
 title: SaraçCAD Documentation
 description: Official English guides for precision leather-pattern CAD, parametric stitching, 3D assembly and 1:1 production outputs.
-image: /images/editor-2d.png
+image: /screenshots/saraccad-cardholder-3d.png
 hero:
   name: SaraçCAD
   text: Design leather patterns to millimetre precision
   tagline: 2D CAD · Smart stitching · 3D assembly · 1:1 PDF · Pro DXF/PNG · Member STL
   image:
-    src: /images/editor-2d.png
-    alt: SaraçCAD 2D editor
+    src: /screenshots/saraccad-editor-clean.png
+    alt: SaraçCAD browser-based 2D leather pattern drafting editor clean start interface
   actions:
     - theme: brand
       text: Get started
@@ -39,6 +39,16 @@ features:
     details: 1:1 PDF with 20 mm overlap, stamped member STL, and Pro/Pro Max millimetre DXF and 2K/4K PNG.
     link: /en/cloud/pricing-and-plans
 ---
+
+## SaraçCAD interface — real screenshots
+
+### Clean 2D editor start screen
+
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+
+### Cardholder pattern 3D assembly and stitching preview — SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı
+
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="Designing leather patterns with SaraçCAD" />
 

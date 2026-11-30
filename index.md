@@ -2,14 +2,14 @@
 layout: home
 title: SaraçCAD Dokümantasyon
 description: 2D deri kalıbı CAD, parametrik dikiş, 3D montaj ve 1:1 üretim çıktıları için resmî Türkçe rehber.
-image: /images/editor-2d.png
+image: /screenshots/saraccad-cardholder-3d.png
 hero:
   name: SaraçCAD
   text: Deri kalıbını milimetre hassasiyetinde tasarla
   tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF · Pro DXF/PNG · Üye STL
   image:
-    src: /images/editor-2d.png
-    alt: SaraçCAD 2D editörü
+    src: /screenshots/saraccad-editor-clean.png
+    alt: SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü
   actions:
     - theme: brand
       text: Başla
@@ -39,6 +39,16 @@ features:
     details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF ve 2K/4K PNG.
     link: /cloud/pricing-and-plans
 ---
+
+## SaraçCAD gerçek arayüzü
+
+### Temiz 2D editör başlangıç ekranı
+
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+
+### Kartlık kalıbı 3D montaj ve dikiş önizlemesi
+
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="SaraçCAD ile deri kalıbı tasarımı" />
 

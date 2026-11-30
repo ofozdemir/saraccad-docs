@@ -1,4 +1,17 @@
 User-agent: *
+Allow: /screenshots/
+Allow: /
+
+User-agent: GPTBot
+Allow: /screenshots/
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /screenshots/
+Allow: /
+
+User-agent: Bingbot
+Allow: /screenshots/
 Allow: /
 
 Sitemap: https://www.saraccad.com/docs/sitemap.xml

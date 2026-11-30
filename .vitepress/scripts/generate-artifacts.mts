@@ -280,6 +280,30 @@ async function createDirectoryIndexes(outDir: string): Promise<number> {
   return copies.length
 }
 
+export function robotsTxt(options: ArtifactOptions): string {
+  const sitemapUrl = new URL('sitemap.xml', options.docsUrl).toString()
+  return [
+    'User-agent: *',
+    'Allow: /screenshots/',
+    'Allow: /',
+    '',
+    'User-agent: GPTBot',
+    'Allow: /screenshots/',
+    'Allow: /',
+    '',
+    'User-agent: OAI-SearchBot',
+    'Allow: /screenshots/',
+    'Allow: /',
+    '',
+    'User-agent: Bingbot',
+    'Allow: /screenshots/',
+    'Allow: /',
+    '',
+    `Sitemap: ${sitemapUrl}`,
+    '',
+  ].join('\n')
+}
+
 export async function generateDocsArtifacts(site: BuildSiteConfig, options: ArtifactOptions): Promise<void> {
   const pages = await collectPages(site)
   await Promise.all(pages.map((page) => injectPageMetadata(page, site, options)))
@@ -289,7 +313,7 @@ export async function generateDocsArtifacts(site: BuildSiteConfig, options: Arti
     writeFile(path.join(site.outDir, 'llms.txt'), llmsIndex(pages, options)),
     writeFile(path.join(site.outDir, 'llms-full.txt'), llmsFull(pages, options)),
     writeFile(path.join(site.outDir, 'sitemap.xml'), sitemap(pages, options)),
-    writeFile(path.join(site.outDir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${new URL('sitemap.xml', options.docsUrl)}\n`),
+    writeFile(path.join(site.outDir, 'robots.txt'), robotsTxt(options)),
   ])
   const images = await countImages(site.outDir)
   site.logger?.info?.(`[docs] ${pages.length} pages · ${directoryPages} directory indexes · ${images} images · llms.txt, llms-full.txt, sitemap.xml, robots.txt generated`)
