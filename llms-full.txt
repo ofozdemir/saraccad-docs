@@ -1755,6 +1755,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |
 | DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+| MCP / API erişimi (Claude & Cursor) | Kapalı | Kapalı | Kapalı | Açık, API anahtarı ile |
 
 `admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
 
@@ -1766,9 +1767,82 @@ Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerind
 
 E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz planda model üzerine **SaraçCAD** yazısı gömülür. Pro ve Pro Max planlarında bu damga bulunmaz; profilde marka adı tanımlandıysa o ad, aksi halde sade şablon üretilir.
 
+## MCP entegrasyonu
+
+MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](/cloud/mcp) sayfasına bakın.
+
 ## Abonelik talebi
 
 Ödeme altyapısı hazır olana kadar uygulama içindeki **Planlar ve Fiyatlandırma** penceresinden Pro veya Pro Max için abonelik talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Abonelik Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.
+
+
+---
+
+# MCP Entegrasyonu (Claude ve Cursor) (Türkçe)
+
+Source: https://saraccad.com/docs/cloud/mcp/
+
+::: tip Yalnızca Pro Max
+MCP entegrasyonu yalnızca Pro Max abonelik paketinde kullanılabilir. Ücretsiz ve standart Pro hesapları MCP isteklerinde ve API anahtarı oluştururken `403 Forbidden` yanıtı alır. Planlar için [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasına bakın.
+:::
+
+# MCP Entegrasyonu (Claude ve Cursor)
+
+SaraçCAD MCP (Model Context Protocol) sunucusu, yapay zekâ istemcilerinin bulut projelerinizi okumasını, parametrik kalıp üretmesini ve sizin onayınızla yeni proje taslakları oluşturmasını sağlar. Desteklenen istemciler: **Claude Desktop**, **Claude Code**, **Cursor** ve **OpenCode**.
+
+## Ön koşullar
+
+- Aktif **Pro Max** aboneliği.
+- SaraçCAD hesabına giriş.
+- MCP istemcisi (örneğin Claude Desktop veya Cursor).
+
+Uygulama içinde **Hesap menüsü → MCP / API** penceresinden API anahtarınızı oluşturun. Pro Max dışındaki planlarda bu pencere kilitlenir ve **Pro Max'e Yükselt** bağlantısı gösterilir.
+
+## API anahtarı oluşturma
+
+1. **Hesap menüsü → MCP / API** öğesini açın.
+2. Anahtara bir ad verin ve **Oluştur** düğmesine basın.
+3. Ham anahtar yalnızca bir kez gösterilir; güvenli bir yere kopyalayın.
+4. İstemci ayarlarına aşağıdaki yapılandırmayı yapıştırın.
+
+Anahtarlar `scad_live_` ile başlar. Veritabanında yalnızca SHA-256 hash'i ve ilk 14 karakterlik önek saklanır. En fazla **5 aktif anahtar** oluşturabilirsiniz; anahtarlar iptal edildikten sonra tekrar etkinleştirilemez.
+
+## İstemci yapılandırması
+
+Claude Desktop / Cursor / OpenCode için `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "saraccad": {
+      "url": "https://www.saraccad.com/api/mcp",
+      "headers": { "Authorization": "Bearer <API_KEY>" }
+    }
+  }
+}
+```
+
+Claude Code için:
+
+```bash
+claude mcp add --transport http saraccad https://www.saraccad.com/api/mcp \
+  --header "Authorization: Bearer <API_KEY>"
+```
+
+`<API_KEY>` yerine MCP / API penceresinde oluşturduğunuz `scad_live_...` anahtarını yazın. Claude.ai web arayüzü bu API anahtarı akışını kullanmaz; web oturumu için ayrı bir OAuth bağlantısı gerekir.
+
+## Güvenlik ve sınırlar
+
+- Sunucu her istekte anahtarı hash ile doğrular ve hesabın planını yeniden kontrol eder.
+- Pro Max süresi dolmuşsa istekler `403 Forbidden` ile reddedilir.
+- Dakikada en fazla **60 istek** kabul edilir; aşım `429 Too Many Requests` döner.
+- AI yalnızca kendi projeniz üzerinde çalışabilir. Mevcut bir projeyi doğrudan değiştiremez; önce `clone_and_modify_project` ile kopya oluşturmalı, ardından `update_project` çağırmalıdır.
+
+## Kullanılabilir araçlar
+
+`list_projects`, `get_project`, `get_project_summary`, `validate_project`, `render_preview`, `create_wallet_pattern`, `create_bag_pattern`, `build_custom_pattern`, `get_leathercraft_standards`, `clone_and_modify_project`, `update_project`, `set_project_settings` ve `delete_project`.
+
+Ayrıntılar ve plan karşılaştırması için [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasına bakın.
 
 
 ---
@@ -2459,6 +2533,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
 | Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
+| MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
 
 `admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
 
@@ -2470,9 +2545,82 @@ Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETS�
 
 Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
 
+## MCP integration
+
+MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
+
 ## Subscription request
 
 Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
+
+
+---
+
+# MCP Integration (Claude and Cursor) (English)
+
+Source: https://saraccad.com/docs/en/cloud/mcp/
+
+::: tip Pro Max only
+MCP integration is only available with the Pro Max subscription plan. Free and standard Pro accounts receive `403 Forbidden` for MCP requests and API key creation. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans) for plan details.
+:::
+
+# MCP Integration (Claude and Cursor)
+
+The SaraçCAD MCP (Model Context Protocol) server lets AI clients read your cloud projects, generate parametric patterns and create new project drafts. Supported clients: **Claude Desktop**, **Claude Code**, **Cursor** and **OpenCode**.
+
+## Requirements
+
+- An active **Pro Max** subscription.
+- A signed-in SaraçCAD account.
+- An MCP client (for example Claude Desktop or Cursor).
+
+Open **Account menu → MCP / API** in the app to create your API key. On plans other than Pro Max, this dialog is locked and shows an **Upgrade to Pro Max** action.
+
+## Create an API key
+
+1. Open **Account menu → MCP / API**.
+2. Give the key a name and click **Create**.
+3. The raw key is shown only once; copy it to a safe place.
+4. Paste the configuration below into your client settings.
+
+Keys start with `scad_live_`. Only the SHA-256 hash and the first 14-character prefix are stored. You can create up to **5 active keys**; revoked keys cannot be reactivated.
+
+## Client configuration
+
+For Claude Desktop / Cursor / OpenCode, use `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "saraccad": {
+      "url": "https://www.saraccad.com/api/mcp",
+      "headers": { "Authorization": "Bearer <API_KEY>" }
+    }
+  }
+}
+```
+
+For Claude Code:
+
+```bash
+claude mcp add --transport http saraccad https://www.saraccad.com/api/mcp \
+  --header "Authorization: Bearer <API_KEY>"
+```
+
+Replace `<API_KEY>` with the `scad_live_...` key created in the MCP / API dialog. The Claude.ai web interface does not use this API key flow; web sessions require a separate OAuth connection.
+
+## Security and limits
+
+- The server hashes and verifies the key on every request and re-checks the account plan.
+- Requests are rejected with `403 Forbidden` when the Pro Max plan has expired.
+- At most **60 requests per minute** are accepted; exceeding the limit returns `429 Too Many Requests`.
+- AI can only work on your own projects. It cannot modify an existing project directly; it must first create a copy with `clone_and_modify_project` and then call `update_project`.
+
+## Available tools
+
+`list_projects`, `get_project`, `get_project_summary`, `validate_project`, `render_preview`, `create_wallet_pattern`, `create_bag_pattern`, `build_custom_pattern`, `get_leathercraft_standards`, `clone_and_modify_project`, `update_project`, `set_project_settings` and `delete_project`.
+
+For details and the plan comparison, see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 
 ---

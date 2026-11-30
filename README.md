@@ -52,6 +52,8 @@
 
 ### Bulut ve Referans
 
+- [Abonelik Planları ve Fiyatlandırma](https://saraccad.com/docs/cloud/pricing-and-plans/) · [Subscription Plans & Pricing](https://saraccad.com/docs/en/cloud/pricing-and-plans/)
+- [MCP Entegrasyonu](https://saraccad.com/docs/cloud/mcp/) · [MCP Integration](https://saraccad.com/docs/en/cloud/mcp/)
 - [Projeler ve Paylaşım](https://saraccad.com/docs/cloud/projects-and-sharing/) · [Projects & Sharing](https://saraccad.com/docs/en/cloud/projects-and-sharing/)
 - [Klavye Kısayolları](https://saraccad.com/docs/cloud/shortcuts/) · [Keyboard Shortcuts](https://saraccad.com/docs/en/cloud/shortcuts/)
 - [SSS](https://saraccad.com/docs/cloud/faq/) · [FAQ](https://saraccad.com/docs/en/cloud/faq/)

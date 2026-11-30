@@ -1,6 +1,6 @@
 ---
 title: Subscription Plans and Pricing
-description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF and assembly guide output.
+description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF, MCP and assembly guide output.
 image: /images/wizard.png
 ---
 
@@ -18,6 +18,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
 | Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
+| MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
 
 `admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
 
@@ -28,6 +29,10 @@ Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETS�
 ## STL stamp
 
 Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
+
+## MCP integration
+
+MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
 
 ## Subscription request
 

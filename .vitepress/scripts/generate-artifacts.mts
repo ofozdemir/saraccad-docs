@@ -48,6 +48,7 @@ const ORDER = [
   'export/stl-3dprint.md',
   'export/import-formats.md',
   'cloud/pricing-and-plans.md',
+  'cloud/mcp.md',
   'cloud/projects-and-sharing.md',
   'cloud/shortcuts.md',
   'cloud/faq.md',

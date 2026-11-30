@@ -71,7 +71,8 @@
 - [Lazer Kesim DXF](https://saraccad.com/docs/export/dxf-laser/): SaraçCAD DXF çıktısının birimleri, katman eşlemesi, ARC/LWPOLYLINE geometrisi, ölçek karesi ve lazer kesim öncesi kontrol adımları.
 - [3D Yazıcı STL](https://saraccad.com/docs/export/stl-3dprint/): SaraçCAD 3D yazıcı şablonu: mm birimli binary STL, Z-up ve z=0 taban, kalınlık/delik çapı/pah ayarları, parça yerleşimi ve delik izolasyonu.
 - [İçe Aktarma ve Dosya Uyumluluğu](https://saraccad.com/docs/export/import-formats/): SaraçCAD'de PNG, JPG, SVG, DXF ve LeathercraftCAD .lcc dosyalarını içe aktarma; birim onayı, sınırlar, sanitize adımları ve .sarac proje uyumluluğu.
-- [Abonelik Planları ve Fiyatlandırma](https://saraccad.com/docs/cloud/pricing-and-plans/): SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF ve montaj kılavuzu karşılaştırması.
+- [Abonelik Planları ve Fiyatlandırma](https://saraccad.com/docs/cloud/pricing-and-plans/): SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF, MCP ve montaj kılavuzu karşılaştırması.
+- [MCP Entegrasyonu (Claude ve Cursor)](https://saraccad.com/docs/cloud/mcp/): SaraçCAD MCP sunucusuna Pro Max aboneliğiyle Claude Desktop, Claude Code, Cursor ve OpenCode üzerinden bağlanma; API anahtarı oluşturma ve güvenlik kuralları.
 - [Bulut Projeler ve Paylaşım](https://saraccad.com/docs/cloud/projects-and-sharing/): SaraçCAD bulut projeleri, hızlı kayıt, yerel .sarac yedek, herkese açık salt-okunur bağlantılar ve e-posta davetli view/edit paylaşımları.
 - [Klavye Kısayolları](https://saraccad.com/docs/cloud/shortcuts/): SaraçCAD araç, düzenleme, komut satırı, dosya, 3D görünüm ve montaj kılavuzu klavye kısayollarının tam listesi.
 - [Sıkça Sorulan Sorular](https://saraccad.com/docs/cloud/faq/): SaraçCAD hakkında sık sorulan sorular: ücretsiz plan, 1:1 ölçek, dosya biçimleri, 3D montaj, bulut paylaşımı ve sorun giderme.
@@ -98,7 +99,8 @@
 - [Laser Cutting DXF](https://saraccad.com/docs/en/export/dxf-laser/): SaraçCAD DXF output units, layer mapping, ARC/LWPOLYLINE geometry, scale square and pre-cut checks for laser cutting.
 - [3D Printer STL](https://saraccad.com/docs/en/export/stl-3dprint/): SaraçCAD 3D printer template: binary STL in millimetres, Z-up with base at z=0, thickness/hole/bevel settings, part layout and hole isolation.
 - [Import and File Compatibility](https://saraccad.com/docs/en/export/import-formats/): Importing PNG, JPG, SVG, DXF and LeathercraftCAD .lcc files into SaraçCAD, including unit confirmation, limits, cleanup steps and .sarac project compatibility.
-- [Subscription Plans and Pricing](https://saraccad.com/docs/en/cloud/pricing-and-plans/): Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF and assembly guide output.
+- [Subscription Plans and Pricing](https://saraccad.com/docs/en/cloud/pricing-and-plans/): Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF, MCP and assembly guide output.
+- [MCP Integration (Claude and Cursor)](https://saraccad.com/docs/en/cloud/mcp/): Connect Claude Desktop, Claude Code, Cursor and OpenCode to the SaraçCAD MCP server with a Pro Max subscription; API key creation and security rules.
 - [Cloud Projects and Sharing](https://saraccad.com/docs/en/cloud/projects-and-sharing/): SaraçCAD cloud projects, quick save, local .sarac backups, public read-only links and email-invited view/edit sharing.
 - [Keyboard Shortcuts](https://saraccad.com/docs/en/cloud/shortcuts/): Complete list of SaraçCAD tool, editing, command-line, file, 3D-view and assembly-guide keyboard shortcuts.
 - [Frequently Asked Questions](https://saraccad.com/docs/en/cloud/faq/): Frequently asked questions about SaraçCAD: free plan, 1:1 scale, file formats, 3D assembly, cloud sharing and troubleshooting.

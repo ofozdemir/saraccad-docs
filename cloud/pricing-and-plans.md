@@ -1,6 +1,6 @@
 ---
 title: Abonelik Planları ve Fiyatlandırma
-description: SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF ve montaj kılavuzu karşılaştırması.
+description: SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, PDF, DXF, MCP ve montaj kılavuzu karşılaştırması.
 image: /images/wizard.png
 ---
 
@@ -18,6 +18,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |
 | DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
+| MCP / API erişimi (Claude & Cursor) | Kapalı | Kapalı | Kapalı | Açık, API anahtarı ile |
 
 `admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
 
@@ -28,6 +29,10 @@ Misafir PDF'lerinde `MISAFIR ERİŞİMİ · SARACCAD`, ücretsiz plan PDF'lerind
 ## STL damgası
 
 E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz planda model üzerine **SaraçCAD** yazısı gömülür. Pro ve Pro Max planlarında bu damga bulunmaz; profilde marka adı tanımlandıysa o ad, aksi halde sade şablon üretilir.
+
+## MCP entegrasyonu
+
+MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](/cloud/mcp) sayfasına bakın.
 
 ## Abonelik talebi
 

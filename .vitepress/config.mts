@@ -62,6 +62,7 @@ const groups = [
     enText: 'Cloud & Reference',
     items: [
       { text: 'Abonelik Planları ve Fiyatlandırma', enText: 'Subscription Plans & Pricing', link: '/cloud/pricing-and-plans' },
+      { text: 'MCP Entegrasyonu', enText: 'MCP Integration', link: '/cloud/mcp' },
       { text: 'Projeler ve Paylaşım', enText: 'Projects & Sharing', link: '/cloud/projects-and-sharing' },
       { text: 'Klavye Kısayolları', enText: 'Keyboard Shortcuts', link: '/cloud/shortcuts' },
       { text: 'SSS', enText: 'FAQ', link: '/cloud/faq' },
