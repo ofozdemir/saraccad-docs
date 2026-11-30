@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saraccad.com/docs/sitemap.xml
+Sitemap: https://www.saraccad.com/docs/sitemap.xml

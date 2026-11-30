@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { generateDocsArtifacts } from './scripts/generate-artifacts.mts'
 
-const SITE_URL = 'https://saraccad.com'
+const SITE_URL = 'https://www.saraccad.com'
 const DOCS_URL = `${SITE_URL}/docs/`
 // Docs are served under /docs/ on every deployment. Canonical URLs always use
 // the production origin, even when built on a separate Vercel project.

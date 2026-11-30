@@ -86,9 +86,12 @@ function routeFromFile(file: string): { route: string; lang: 'tr' | 'en' } {
   return { route: `/${normalized}`, lang: 'tr' }
 }
 
-function urlFor(route: string, docsUrl: string): string {
+export function urlFor(route: string, docsUrl: string): string {
   const clean = route.replace(/^\/+|\/+$/g, '')
-  return new URL(clean ? `${clean}/` : '', docsUrl).toString()
+  const url = new URL(clean, docsUrl)
+  url.search = ''
+  url.hash = ''
+  return url.toString().replace(/\/+$/, '')
 }
 
 function alternateRoutes(route: string): { tr: string; en: string } {
@@ -148,7 +151,7 @@ function htmlForRoute(outDir: string, route: string): string | null {
   return candidates.find((candidate) => existsSync(candidate)) ?? null
 }
 
-async function injectPageMetadata(page: DocPage, site: BuildSiteConfig, options: ArtifactOptions): Promise<void> {
+export async function injectPageMetadata(page: DocPage, site: BuildSiteConfig, options: ArtifactOptions): Promise<void> {
   const target = htmlForRoute(site.outDir, page.route)
   if (!target) return
   let html = await readFile(target, 'utf8')
@@ -231,7 +234,7 @@ function llmsFull(pages: DocPage[], options: ArtifactOptions): string {
   return `# SaraçCAD — complete documentation corpus (TR + EN)\n\nGenerated for ChatGPT, Claude, Cursor, Perplexity and other LLM agents. Canonical site: ${options.siteUrl}\n${sections.join('\n')}\n`
 }
 
-function sitemap(pages: DocPage[], options: ArtifactOptions): string {
+export function sitemap(pages: DocPage[], options: ArtifactOptions): string {
   const entries = pages.map((page) => {
     const canonical = urlFor(page.route, options.docsUrl)
     const alternates = alternateRoutes(page.route)
@@ -250,9 +253,9 @@ async function countImages(outDir: string): Promise<number> {
   }
 }
 
-// VitePress emits page.html, but canonical links (and in-app help links) use
-// /page/. Emitting page/index.html as well lets the host serve both spellings
-// of the URL from the same page.
+// VitePress emits page.html, but canonical links use /page. Emitting
+// page/index.html as well lets the host serve both spellings of the URL from
+// the same page.
 async function createDirectoryIndexes(outDir: string): Promise<number> {
   const copies: Array<[string, string]> = []
 
