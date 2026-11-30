@@ -42,7 +42,7 @@ The layer list in the right panel is not just a colour legend; it is a productio
 | Stitch Line | `#4d9fff` | Dashed | Parametric stitch allowance line. |
 | Glue Zone | `#f2c94c` | Hatched | Area to be skived and glued. |
 | Crease / Fold | `#5fd38a` | Dash-dot | Folding and bending axis. |
-| Laser Engrave | `#c084fc` | Dashed | Text and patterns to engrave. |
+| Laser & Deboss | `#c084fc` | Dashed | Text and patterns to engrave. |
 | Reference / Dimension | `#8b98a8` | Dashed | Helper lines excluded from output. |
 
 Each layer has an eye (visibility) and a lock icon. Entities on a locked layer can be selected but not moved or deleted. On small parts such as card holders, temporarily hiding the reference layer makes snapping faster.

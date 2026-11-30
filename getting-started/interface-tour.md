@@ -42,7 +42,7 @@ Sağ paneldeki katman listesi yalnızca renk göstergesi değil, üretim talimat
 | Dikiş Çizgisi | `#4d9fff` | Kesikli | Parametrik dikiş payı hattı. |
 | Yapıştırma Bölgesi | `#f2c94c` | Taralı | Tıraşlanıp yapıştırılacak alan. |
 | Katlama İzi | `#5fd38a` | Kesikli-noktalı | Katlanma ve büküm ekseni. |
-| Lazer Kazıma | `#c084fc` | Kesikli | Lazerle kazınacak yazı ve desenler. |
+| Lazer & Baskı | `#c084fc` | Kesikli | Lazerle kazınacak yazı ve desenler. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Çıktıya dahil edilmeyen yardımcı çizgi. |
 
 Her katmanın göz (görünürlük) ve kilit simgesi vardır. Kilitli katmandaki nesne seçilebilir ama taşınamaz; silinemez. Kartlık gibi küçük parçalarda referans katmanını geçici olarak gizlemek snap işlemini hızlandırır.

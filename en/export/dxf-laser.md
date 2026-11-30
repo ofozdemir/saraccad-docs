@@ -36,7 +36,7 @@ With the header option on, DXF contains `SARACCAD - 1:1 LEATHER PATTERN`, the pr
 | Glue Zone | `GLUE_AREA` | `3` | Areas to skive and glue |
 | Crease / Fold | `CREASE` | `4` | Fold / bend axes |
 | Reference | `REFERENCE` | `8` | Dimensions and helpers |
-| Laser Engrave | `LASER` | `7` | Engraving geometry |
+| Laser & Deboss | `LASER` | `7` | Engraving geometry |
 
 Line styles are written as `CONTINUOUS` or `DASHED`. Closed polylines become `LWPOLYLINE` with bulge support, arcs become `ARC` (start/end angle group codes `50` / `51`), circles `CIRCLE` and lines `LINE`. Block references are expanded through `INSERT` / `BLOCK` pairs.
 
@@ -70,5 +70,5 @@ You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests
 5. For part/hole ownership details, see [Block Management](/en/layers/block-management).
 
 ::: warning
-DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to DXF, and the command line reports how many images were skipped. Keep text and shapes on the **Laser Engrave** layer if you need vector engraving.
+DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to DXF, and the command line reports how many images were skipped. Keep text and shapes on the **Laser & Deboss** layer if you need vector engraving.
 :::

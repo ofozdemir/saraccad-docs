@@ -76,7 +76,7 @@ There are six default layers. Colour codes and line styles are fixed:
 | Stitch Line | `#4d9fff` | Dashed | Stitch allowance line and hole rows. |
 | Glue Zone | `#f2c94c` | Hatched | Skived and glued area; created with `H`. |
 | Crease / Fold | `#5fd38a` | Dash-dot | Folding and bending axis. |
-| Laser Engrave | `#c084fc` | Dashed | Text and patterns created with `T`, `YK`. |
+| Laser & Deboss | `#c084fc` | Dashed | Text and patterns created with `T`, `YK`. |
 | Reference / Dimension | `#8b98a8` | Dashed | Helper lines and dimensions; excluded from output. |
 
 Layer visibility is controlled with the eye icon and editability with the lock icon. Entities on hidden layers are not snap candidates either, which makes dense stitch rows easier to work with.

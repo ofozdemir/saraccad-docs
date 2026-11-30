@@ -18,7 +18,7 @@ Six layers are ready when a project opens. Each layer has its own visible (`visi
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line and parametric hole rows |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Areas to skive and glue |
 | `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | dashdot | Folding and bending axes |
-| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | dashed | Text and patterns to laser-engrave |
+| `laser` | Lazer & Baskı | Laser & Deboss | `#c084fc` | dashed | Text and patterns to laser-engrave |
 | `reference` | Referans / Ölçü | Reference | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
 
 The number next to a layer shows how many entities it contains. The active layer is highlighted on its left edge; newly drawn objects are written to the active layer.

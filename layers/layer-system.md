@@ -18,7 +18,7 @@ Proje açıldığında altı katman hazır gelir. Her katmanın görünürlük (
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | kesikli (`dashed`) | Dikiş payı hattı ve parametrik delik dizileri |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | taralı (`hatched`) | Tıraşlanıp yapıştırılacak alanlar |
 | `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | çizgi-nokta (`dashdot`) | Katlanma ve büküm eksenleri |
-| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | kesikli (`dashed`) | Lazerle kazınacak yazı ve desenler |
+| `laser` | Lazer & Baskı | Laser & Deboss | `#c084fc` | kesikli (`dashed`) | Lazerle kazınacak yazı ve desenler |
 | `reference` | Referans / Ölçü | Reference | `#8b98a8` | kesikli (`dashed`) | Ölçü ve yerleşim yardımcıları; **çıktıya dahil edilmez** |
 
 Katman listesindeki sayı, o katmandaki nesne sayısını gösterir. Aktif katmanın sol kenarı vurgulanır; yeni çizilen nesneler aktif katmana yazılır.

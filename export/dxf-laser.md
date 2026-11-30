@@ -36,7 +36,7 @@ Başlık seçeneği açıksa DXF içine `SARACCAD - 1:1 LEATHER PATTERN`, proje 
 | Yapıştırma Bölgesi | `GLUE_AREA` | `3` | Tıraşlanıp yapıştırılacak alan |
 | Katlama İzi | `CREASE` | `4` | Katlama / büküm ekseni |
 | Referans | `REFERENCE` | `8` | Ölçü ve yardımcı çizgiler |
-| Lazer Kazıma | `LASER` | `7` | Kazıma geometrisi |
+| Lazer & Baskı | `LASER` | `7` | Kazıma geometrisi |
 
 Çizgi stilleri DXF'te `CONTINUOUS` veya `DASHED` olarak yazılır. Kapalı çoklu çizgiler `LWPOLYLINE` (bulge destekli), yaylar `ARC` (başlangıç/bitiş açıları grup kodları `50` / `51`), daireler `CIRCLE`, doğrular `LINE` olarak aktarılır. Blok referansları `INSERT` / `BLOCK` çiftleriyle genişletilir.
 
@@ -70,5 +70,5 @@ DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `
 5. Detaylı parça/delik sahipliği için [Blok Yönetimi](../layers/block-management.md) sayfasına dönün.
 
 ::: warning
-DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e aktarılmaz; komut satırında kaç görselin aktarılmadığı bildirilir. Kazıma metinlerini vektör olarak kullanmak için **Lazer Kazıma** katmanındaki yazı ve şekilleri koruyun.
+DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e aktarılmaz; komut satırında kaç görselin aktarılmadığı bildirilir. Kazıma metinlerini vektör olarak kullanmak için **Lazer & Baskı** katmanındaki yazı ve şekilleri koruyun.
 :::

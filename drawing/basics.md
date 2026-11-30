@@ -76,7 +76,7 @@ Varsayılan altı katman vardır. Renk kodu ve çizgi stili sabittir:
 | Dikiş Çizgisi | `#4d9fff` | Kesikli | Dikiş payı ve delik dizileri. |
 | Yapıştırma Bölgesi | `#f2c94c` | Taralı | Tıraşlanıp yapıştırılacak alan; `H` ile taranır. |
 | Katlama İzi | `#5fd38a` | Kesikli-noktalı | Katlanma/büküm ekseni. |
-| Lazer Kazıma | `#c084fc` | Kesikli | Kazınacak yazı ve desen; `T`, `YK` ile üretilir. |
+| Lazer & Baskı | `#c084fc` | Kesikli | Kazınacak yazı ve desen; `T`, `YK` ile üretilir. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Yardımcı çizgi ve ölçüler; çıktılara girmez. |
 
 Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simgesiyle kontrol edersiniz. Gizli katmandaki nesneler snap adayı olarak da görünmez; bu, kalabalık dikiş dizilerinde çalışmayı kolaylaştırır.
