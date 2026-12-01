@@ -65,9 +65,9 @@ Kilitli görsel taşınamaz, döndürülemez, yeniden boyutlandırılamaz, deği
 
 ## Katmanlar ve üretim çıktısı
 
-- **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı hiçbir çıktıya dahil edilmez; dikiş ve katlama katmanları da kesim dosyasına girmez.
-- **1:1 PDF:** Kesim konturları, dikiş delikleri ve katlama çizgileri birlikte yerleştirilir. Referans/ölçü yardımcıları üretim sayfasında yer almaz.
-- **3D montaj:** Bloklar `thickness` değeri kadar extrude edilir; dikiş dizileri delik ve iplik olarak, aksesuarlar ise `cutsHole` ayarına göre delik olarak işlenir.
+- **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı varsayılan olarak hiçbir çıktıya dahil edilmez; dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusu işaretlendiğinde referans çizgi ve ölçü varlıkları PDF, SVG ve DXF dosyalarına eklenir. Dikiş ve katlama katmanları kesim dosyasına girmez.
+- **1:1 PDF:** Kesim konturları, dikiş delikleri ve katlama çizgileri birlikte yerleştirilir. Referans/ölçü yardımcıları varsayılan olarak üretim sayfasında yer almaz; **Referans katmanını dahil et** seçeneğiyle isteğe bağlı olarak çıktıya eklenebilir.
+- **3D montaj:** Bloklar `thickness` değeri kadar extrude edilir; dikiş dizileri delik ve iplik olarak, aksesuarlar ise `cutsHole` ayarına göre delik olarak işlenir. Her parça yalnızca kendine ait dikiş, `Lazer & Baskı` ve katlama izlerini taşır; alt katman izleri üst parça yüzeyine sızmaz.
 - **Üretim özeti:** Kesim uzunluğu ve alan yalnızca `cut` katmanından; parça sayısı bloklardan; delik ve ip uzunluğu dikiş dizilerinden hesaplanır.
 
 Katmanlarla ilgili tipik bir iş akışı:

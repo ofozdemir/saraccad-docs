@@ -38,6 +38,7 @@ Sizes beyond A4/A3 and watermark-free PDFs are Pro/Pro Max features. Guest PDFs 
 | --- | --- |
 | **Distribute parts** | Takes closed cut contours with stitch holes and fold lines and lays them out in a grid without overlapping. Off keeps the original arrangement. |
 | **Cut line only** | Removes stitch, fold and reference layers from the output. |
+| **Include reference layer** | Off by default: reference-layer lines and dimensions stay out of PDF, SVG and DXF output. When checked, reference guides such as card or banknote templates and dimension entities are added to the files; the 1:1 scale is preserved. |
 | **PDF header (single line)** | Adds `SaraçCAD | project name | Scale 1:1 | Page n/n`. The L-ruler stays independent. |
 | **Grayscale / black and white** | Converts layer colors to gray tones for clean, economical printing. |
 

@@ -65,9 +65,9 @@ A locked image cannot be moved, rotated, resized, replaced or deleted. Images ke
 
 ## Layers and production output
 
-- **Laser DXF:** Laser cutting uses only the `cut` layer. The Reference layer is excluded from all output; stitch and crease layers do not enter the cut file.
-- **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed on the production page.
-- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`.
+- **Laser DXF:** Laser cutting uses only the `cut` layer. By default the Reference layer is excluded from every output; tick **Include reference layer** in the export dialog to add reference lines and dimensions to PDF, SVG and DXF files. Stitch and crease layers do not enter the cut file.
+- **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed by default; the **Include reference layer** option adds them on request.
+- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`. Every part carries only its own stitch, `Laser & Deboss` and fold marks; lower-layer marks never bleed onto upper part surfaces.
 - **Production summary:** Cut length and area are calculated only from the `cut` layer, part count from blocks, and hole and thread length from stitch rows.
 
 A typical layer workflow:

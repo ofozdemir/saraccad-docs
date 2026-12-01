@@ -38,6 +38,7 @@ A4/A3 dışındaki boyutlar ve filigransız PDF Pro/Pro Max özelliğidir. Misaf
 | --- | --- |
 | **Parçaları Dağıt** | Kapalı kesim konturlarını dikiş delikleri ve katlama çizgileriyle birlikte alır, üst üste binmeden ızgaraya yerleştirir. Kapalı bırakılırsa özgün yerleşim korunur. |
 | **Yalnızca Kesim Çizgisi** | Dikiş, katlama ve referans katmanlarını çıktıdan çıkarır. |
+| **Referans katmanını dahil et** | Varsayılan olarak kapalıdır: referans katmanındaki çizgi ve ölçüler PDF, SVG ve DXF çıktısına girmez. İşaretlendiğinde kart/banknot şablonları gibi referans çizgileri ve ölçü varlıkları da dosyaya eklenir; 1:1 ölçek yine korunur. |
 | **PDF Anteti (tek satır)** | `SaraçCAD | proje adı | Ölçek 1:1 | Sayfa n/n` şeridini ekler. L-cetvel bağımsız kalır. |
 | **Gri Tonlamalı / Siyah-Beyaz** | Katman renklerini gri tonlarına çevirir; ekonomik ve net baskı sağlar. |
 

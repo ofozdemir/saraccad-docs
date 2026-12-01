@@ -69,6 +69,10 @@ You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests
 4. Re-measure with the PDF L-ruler in [True 1:1 Scale PDF](/en/export/pdf-1to1); both outputs must agree.
 5. For part/hole ownership details, see [Block Management](/en/layers/block-management).
 
+::: tip
+The Reference layer does not enter the DXF by default. If you also want reference guides such as card or banknote templates in the cutting file, tick **Include reference layer** in the export dialog: those entities are added on the `REFERENCE` layer as grey (color 8) lines.
+:::
+
 ::: warning
 DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to DXF, and the command line reports how many images were skipped. Keep text and shapes on the **Laser & Deboss** layer if you need vector engraving.
 :::

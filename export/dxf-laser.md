@@ -69,6 +69,10 @@ DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `
 4. [1:1 PDF](./pdf-1to1.md) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
 5. Detaylı parça/delik sahipliği için [Blok Yönetimi](../layers/block-management.md) sayfasına dönün.
 
+::: tip
+Referans katmanı varsayılan olarak DXF'e girmez. Kart/banknot şablonu gibi referans çizgilerini kesim dosyasına da isterseniz, dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusunu işaretleyin: bu varlıklar `REFERENCE` katmanında, gri (renk 8) çizgi olarak eklenir.
+:::
+
 ::: warning
 DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e aktarılmaz; komut satırında kaç görselin aktarılmadığı bildirilir. Kazıma metinlerini vektör olarak kullanmak için **Lazer & Baskı** katmanındaki yazı ve şekilleri koruyun.
 :::
