@@ -178,7 +178,9 @@ export default defineConfig({
         outline: { label: 'On this page', level: [2, 3] },
         docFooter: { prev: 'Previous page', next: 'Next page' },
         lastUpdatedText: 'Last updated',
-        editLink: { text: 'Edit this page', pattern: 'https://github.com/saraccad/saraccad-docs/edit/main/docs/en/:path' },
+        // `:path` already starts with `en/` for the English locale, so prefixing
+        // another `en/` produced duplicated `/docs/en/en/...` source links.
+        editLink: { text: 'Edit this page', pattern: 'https://github.com/saraccad/saraccad-docs/edit/main/docs/:path' },
       },
     },
   },

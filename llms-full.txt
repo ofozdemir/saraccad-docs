@@ -1,13 +1,23 @@
 # SaraçCAD — complete documentation corpus (TR + EN)
 
-Generated for ChatGPT, Claude, Cursor, Perplexity and other LLM agents. Canonical site: https://saraccad.com
+Generated for ChatGPT, Claude, Cursor, Perplexity and other LLM agents. Canonical site: https://www.saraccad.com
 
 
 ---
 
 # SaraçCAD Dokümantasyon (Türkçe)
 
-Source: https://saraccad.com/docs/
+Source: https://www.saraccad.com/docs
+
+## SaraçCAD gerçek arayüzü
+
+### Temiz 2D editör başlangıç ekranı
+
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+
+### Kartlık kalıbı 3D montaj ve dikiş önizlemesi
+
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="SaraçCAD ile deri kalıbı tasarımı" />
 
@@ -20,7 +30,7 @@ Source: https://saraccad.com/docs/
 
 # SaraçCAD Nedir? (Türkçe)
 
-Source: https://saraccad.com/docs/getting-started/what-is-saraccad/
+Source: https://www.saraccad.com/docs/getting-started/what-is-saraccad
 
 SaraçCAD; deri kalıplarını **milimetre hassasiyetinde** çizmenizi, aynı geometriyi dikiş deliklerine dönüştürmenizi ve tek bir proje dosyasından 1:1 PDF, lazer DXF, 3D yazıcı STL ve 3D montaj görünümü üretmenizi sağlayan tarayıcı tabanlı bir CAD çalışma alanıdır. Klasik çizim programlarının aksine araçlar deri işçiliğine özeldir: kesim hattı, dikiş payı, yapıştırma alanı, katlama izi ve lazer kazıma ayrı katmanlarda tutulur.
 
@@ -91,7 +101,7 @@ PDF'yi yazdırırken **Gerçek boyut / 100 %** seçeneğini koruyun ve sayfadaki
 
 # Arayüz Turu (Türkçe)
 
-Source: https://saraccad.com/docs/getting-started/interface-tour/
+Source: https://www.saraccad.com/docs/getting-started/interface-tour
 
 SaraçCAD açıldığında ekran beş ana bölgeye ayrılır: üst menü, sol panel, ortadaki 2D tuval, sağ panel ve alttaki komut satırı. Bu tur her bölgenin ne işe yaradığını ve bir çizim oturumunda hangi sırayla kullanıldığını anlatır. Uygulamanın genel amacı için [SaraçCAD Nedir?](./what-is-saraccad.md) sayfasını, hızlı başlangıç için [İlk Projeniz](./first-project.md) sayfasını okuyun.
 
@@ -131,7 +141,7 @@ Sağ paneldeki katman listesi yalnızca renk göstergesi değil, üretim talimat
 | Dikiş Çizgisi | `#4d9fff` | Kesikli | Parametrik dikiş payı hattı. |
 | Yapıştırma Bölgesi | `#f2c94c` | Taralı | Tıraşlanıp yapıştırılacak alan. |
 | Katlama İzi | `#5fd38a` | Kesikli-noktalı | Katlanma ve büküm ekseni. |
-| Lazer Kazıma | `#c084fc` | Kesikli | Lazerle kazınacak yazı ve desenler. |
+| Lazer & Baskı | `#c084fc` | Kesikli | Lazerle kazınacak yazı ve desenler. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Çıktıya dahil edilmeyen yardımcı çizgi. |
 
 Her katmanın göz (görünürlük) ve kilit simgesi vardır. Kilitli katmandaki nesne seçilebilir ama taşınamaz; silinemez. Kartlık gibi küçük parçalarda referans katmanını geçici olarak gizlemek snap işlemini hızlandırır.
@@ -183,7 +193,7 @@ Komut satırının alt satırı her an "şimdi ne yapmalısınız?" sorusunu yan
 
 # İlk Projeniz: 5 Dakikada Kartlık Kalıbı (Türkçe)
 
-Source: https://saraccad.com/docs/getting-started/first-project/
+Source: https://www.saraccad.com/docs/getting-started/first-project
 
 Bu kılavuzda 85,6 × 54 mm kredi kartı ölçüsüne göre bir kartlık kalıbı hazırlayacaksınız. İşlem yaklaşık beş dakika sürer; amaç sıfırdan karmaşık çizim yapmak değil, SaraçCAD'in **şablon → dikiş → kontrol → çıktı** akışını bir kez baştan sona görmektir.
 
@@ -268,7 +278,7 @@ Artık elinizde dikiş delikleri hazır, gerçek ölçülü bir kartlık kalıb�
 
 # Temel Çizim Araçları (Türkçe)
 
-Source: https://saraccad.com/docs/drawing/basics/
+Source: https://www.saraccad.com/docs/drawing/basics
 
 SaraçCAD'de çizim, sol paneldeki araç gruplarından veya komut satırından kısaltma yazılarak yapılır. Her aracın bir harf kodu vardır; iki harfli kodlar (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) 350 ms içinde art arda basılır. Bu sayfa araçları ve temel çizim akışını toplu olarak anlatır. Ölçü girişinin incelikleri için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md), nesneleri değiştirmek için [Düzenleme Komutları](./editing.md) sayfasına bakın.
 
@@ -342,7 +352,7 @@ Varsayılan altı katman vardır. Renk kodu ve çizgi stili sabittir:
 | Dikiş Çizgisi | `#4d9fff` | Kesikli | Dikiş payı ve delik dizileri. |
 | Yapıştırma Bölgesi | `#f2c94c` | Taralı | Tıraşlanıp yapıştırılacak alan; `H` ile taranır. |
 | Katlama İzi | `#5fd38a` | Kesikli-noktalı | Katlanma/büküm ekseni. |
-| Lazer Kazıma | `#c084fc` | Kesikli | Kazınacak yazı ve desen; `T`, `YK` ile üretilir. |
+| Lazer & Baskı | `#c084fc` | Kesikli | Kazınacak yazı ve desen; `T`, `YK` ile üretilir. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Yardımcı çizgi ve ölçüler; çıktılara girmez. |
 
 Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simgesiyle kontrol edersiniz. Gizli katmandaki nesneler snap adayı olarak da görünmez; bu, kalabalık dikiş dizilerinde çalışmayı kolaylaştırır.
@@ -358,7 +368,7 @@ Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simges
 
 # Hassas Ölçü ve Snap Sistemi (Türkçe)
 
-Source: https://saraccad.com/docs/drawing/precision-and-snaps/
+Source: https://www.saraccad.com/docs/drawing/precision-and-snaps
 
 SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığınız sayılar** ve **fare imlecinin yakalandığı geometrik noktalar**. İkisini birlikte kullanarak kalıbı milimetre hassasiyetinde çizersiniz. Bu sayfa sayısal giriş biçimlerini, snap türlerini ve klavye ile hassas yerleştirmeyi ayrıntılı olarak anlatır. Araç listesi için [Temel Çizim Araçları](./basics.md), nesne değiştirme için [Düzenleme Komutları](./editing.md) sayfasına bakın.
 
@@ -456,7 +466,7 @@ Snap toleransı ekran pikseli cinsindendir. Çok fazla yakınlaştırıp küçü
 
 # Düzenleme Komutları (Türkçe)
 
-Source: https://saraccad.com/docs/drawing/editing/
+Source: https://www.saraccad.com/docs/drawing/editing
 
 Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](./basics.md), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md) sayfasına bakın.
 
@@ -585,7 +595,7 @@ Kilitli katmandaki nesneler taşınamaz ve silinemez. Komut satırında *Katman 
 
 # Katman Sistemi (Türkçe)
 
-Source: https://saraccad.com/docs/layers/layer-system/
+Source: https://www.saraccad.com/docs/layers/layer-system
 
 # Katman Sistemi
 
@@ -601,7 +611,7 @@ Proje açıldığında altı katman hazır gelir. Her katmanın görünürlük (
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | kesikli (`dashed`) | Dikiş payı hattı ve parametrik delik dizileri |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | taralı (`hatched`) | Tıraşlanıp yapıştırılacak alanlar |
 | `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | çizgi-nokta (`dashdot`) | Katlanma ve büküm eksenleri |
-| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | kesikli (`dashed`) | Lazerle kazınacak yazı ve desenler |
+| `laser` | Lazer & Baskı | Laser & Deboss | `#c084fc` | kesikli (`dashed`) | Lazerle kazınacak yazı ve desenler |
 | `reference` | Referans / Ölçü | Reference | `#8b98a8` | kesikli (`dashed`) | Ölçü ve yerleşim yardımcıları; **çıktıya dahil edilmez** |
 
 Katman listesindeki sayı, o katmandaki nesne sayısını gösterir. Aktif katmanın sol kenarı vurgulanır; yeni çizilen nesneler aktif katmana yazılır.
@@ -648,9 +658,9 @@ Kilitli görsel taşınamaz, döndürülemez, yeniden boyutlandırılamaz, deği
 
 ## Katmanlar ve üretim çıktısı
 
-- **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı hiçbir çıktıya dahil edilmez; dikiş ve katlama katmanları da kesim dosyasına girmez.
-- **1:1 PDF:** Kesim konturları, dikiş delikleri ve katlama çizgileri birlikte yerleştirilir. Referans/ölçü yardımcıları üretim sayfasında yer almaz.
-- **3D montaj:** Bloklar `thickness` değeri kadar extrude edilir; dikiş dizileri delik ve iplik olarak, aksesuarlar ise `cutsHole` ayarına göre delik olarak işlenir.
+- **Lazer DXF:** Lazer kesim yalnızca `cut` katmanını kullanır. Referans katmanı varsayılan olarak hiçbir çıktıya dahil edilmez; dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusu işaretlendiğinde referans çizgi ve ölçü varlıkları PDF, SVG ve DXF dosyalarına eklenir. Dikiş ve katlama katmanları kesim dosyasına girmez.
+- **1:1 PDF:** Kesim konturları, dikiş delikleri ve katlama çizgileri birlikte yerleştirilir. Referans/ölçü yardımcıları varsayılan olarak üretim sayfasında yer almaz; **Referans katmanını dahil et** seçeneğiyle isteğe bağlı olarak çıktıya eklenebilir.
+- **3D montaj:** Bloklar `thickness` değeri kadar extrude edilir; dikiş dizileri delik ve iplik olarak, aksesuarlar ise `cutsHole` ayarına göre delik olarak işlenir. Her parça yalnızca kendine ait dikiş, `Lazer & Baskı` ve katlama izlerini taşır; alt katman izleri üst parça yüzeyine sızmaz.
 - **Üretim özeti:** Kesim uzunluğu ve alan yalnızca `cut` katmanından; parça sayısı bloklardan; delik ve ip uzunluğu dikiş dizilerinden hesaplanır.
 
 Katmanlarla ilgili tipik bir iş akışı:
@@ -679,7 +689,7 @@ Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [P
 
 # Blok ve Parça Yönetimi (Türkçe)
 
-Source: https://saraccad.com/docs/layers/block-management/
+Source: https://www.saraccad.com/docs/layers/block-management
 
 # Blok ve Parça Yönetimi
 
@@ -768,7 +778,7 @@ Detaylı aktarım kuralları için [Delik Aktarımı ve Varlıklar](../stitching
 
 # Parametrik Dikiş Motoru (Türkçe)
 
-Source: https://saraccad.com/docs/stitching/parametric-stitch/
+Source: https://www.saraccad.com/docs/stitching/parametric-stitch
 
 # Parametrik Dikiş Motoru
 
@@ -872,7 +882,7 @@ Kilitli katman veya kilitli nesne üzerindeki dikiş dizileri düzenlenemez ve y
 
 # Körük Açılımı (GU) (Türkçe)
 
-Source: https://saraccad.com/docs/stitching/gusset-unroll/
+Source: https://www.saraccad.com/docs/stitching/gusset-unroll
 
 # Körük Açılımı (GU)
 
@@ -936,7 +946,7 @@ Tüm nesneler tek geri alma adımına yazılır ve ilk nesne seçilir. Durum çu
 
 # Denk Dikiş (MD) (Türkçe)
 
-Source: https://saraccad.com/docs/stitching/match-stitch-length/
+Source: https://www.saraccad.com/docs/stitching/match-stitch-length
 
 # Denk Dikiş (MD)
 
@@ -987,7 +997,7 @@ Canlı önizleme doğru olarak görünür ve `L · N delik` etiketini taşır. M
 
 # Delik Aktarımı ve Varlıklar (Türkçe)
 
-Source: https://saraccad.com/docs/stitching/transfer-and-accessories/
+Source: https://www.saraccad.com/docs/stitching/transfer-and-accessories
 
 # Delik Aktarımı ve Varlıklar
 
@@ -1099,7 +1109,7 @@ Aynı delikleri üçüncü bir parçaya da aktarmak için kaynak diziyi seçip y
 
 # Parametrik Kalıp Sihirbazı (Türkçe)
 
-Source: https://saraccad.com/docs/stitching/wizard/
+Source: https://www.saraccad.com/docs/stitching/wizard
 
 # Parametrik Kalıp Sihirbazı
 
@@ -1198,7 +1208,7 @@ Varlık Kütüphanesindeki referans şablonları gerçek ölçülerde CAD nesnel
 
 # 3D Montaj Sahnesi (Türkçe)
 
-Source: https://saraccad.com/docs/3d/assembly-scene/
+Source: https://www.saraccad.com/docs/3d/assembly-scene
 
 # 3D Montaj Sahnesi
 
@@ -1220,7 +1230,7 @@ Source: https://saraccad.com/docs/3d/assembly-scene/
 | `stackLevel` | Kat taban yüksekliği / yığın sırası |
 | Dikiş dizisi (`stitch`) | Delikler + mumlu iplik görünümü |
 | `cutsHole` nesneleri | İçinde kaldığı parçada açılan kesikler |
-| Lazer Kazıma / baskı | Üst yüzeyde kazıma ve baskı izi |
+| Lazer & Baskı | Üst yüzeyde kazıma ve baskı izi |
 | Referans objeleri ve aksesuarlar | Sahnedeki sabit ölçülü yardımcı cisimler / donanım |
 
 ::: tip
@@ -1311,7 +1321,7 @@ PNG render yalnızca görsel çıktıdır; kesim veya yazdırma ölçüsü yerin
 
 # Montaj Kılavuzu ve BOM (Türkçe)
 
-Source: https://saraccad.com/docs/3d/guide-and-bom/
+Source: https://www.saraccad.com/docs/3d/guide-and-bom
 
 # Montaj Kılavuzu ve BOM
 
@@ -1422,7 +1432,7 @@ Parça blokları 1:1 kilitlidir; sayfada küçültüp büyütmek ölçüyü değ
 
 # 1:1 Gerçek Ölçekli PDF (Türkçe)
 
-Source: https://saraccad.com/docs/export/pdf-1to1/
+Source: https://www.saraccad.com/docs/export/pdf-1to1
 
 # 1:1 Gerçek Ölçekli PDF
 
@@ -1458,6 +1468,7 @@ A4/A3 dışındaki boyutlar ve filigransız PDF Pro/Pro Max özelliğidir. Misaf
 | --- | --- |
 | **Parçaları Dağıt** | Kapalı kesim konturlarını dikiş delikleri ve katlama çizgileriyle birlikte alır, üst üste binmeden ızgaraya yerleştirir. Kapalı bırakılırsa özgün yerleşim korunur. |
 | **Yalnızca Kesim Çizgisi** | Dikiş, katlama ve referans katmanlarını çıktıdan çıkarır. |
+| **Referans katmanını dahil et** | Varsayılan olarak kapalıdır: referans katmanındaki çizgi ve ölçüler PDF, SVG ve DXF çıktısına girmez. İşaretlendiğinde kart/banknot şablonları gibi referans çizgileri ve ölçü varlıkları da dosyaya eklenir; 1:1 ölçek yine korunur. |
 | **PDF Anteti (tek satır)** | `SaraçCAD | proje adı | Ölçek 1:1 | Sayfa n/n` şeridini ekler. L-cetvel bağımsız kalır. |
 | **Gri Tonlamalı / Siyah-Beyaz** | Katman renklerini gri tonlarına çevirir; ekonomik ve net baskı sağlar. |
 
@@ -1500,7 +1511,7 @@ Görseller SVG/PDF çıktısına gerçek konum ve mm ölçüsüyle aktarılır; 
 
 # Lazer Kesim DXF (Türkçe)
 
-Source: https://saraccad.com/docs/export/dxf-laser/
+Source: https://www.saraccad.com/docs/export/dxf-laser
 
 # Lazer Kesim DXF
 
@@ -1534,7 +1545,7 @@ Başlık seçeneği açıksa DXF içine `SARACCAD - 1:1 LEATHER PATTERN`, proje 
 | Yapıştırma Bölgesi | `GLUE_AREA` | `3` | Tıraşlanıp yapıştırılacak alan |
 | Katlama İzi | `CREASE` | `4` | Katlama / büküm ekseni |
 | Referans | `REFERENCE` | `8` | Ölçü ve yardımcı çizgiler |
-| Lazer Kazıma | `LASER` | `7` | Kazıma geometrisi |
+| Lazer & Baskı | `LASER` | `7` | Kazıma geometrisi |
 
 Çizgi stilleri DXF'te `CONTINUOUS` veya `DASHED` olarak yazılır. Kapalı çoklu çizgiler `LWPOLYLINE` (bulge destekli), yaylar `ARC` (başlangıç/bitiş açıları grup kodları `50` / `51`), daireler `CIRCLE`, doğrular `LINE` olarak aktarılır. Blok referansları `INSERT` / `BLOCK` çiftleriyle genişletilir.
 
@@ -1567,8 +1578,12 @@ DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `
 4. [1:1 PDF](./pdf-1to1.md) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
 5. Detaylı parça/delik sahipliği için [Blok Yönetimi](../layers/block-management.md) sayfasına dönün.
 
+::: tip
+Referans katmanı varsayılan olarak DXF'e girmez. Kart/banknot şablonu gibi referans çizgilerini kesim dosyasına da isterseniz, dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusunu işaretleyin: bu varlıklar `REFERENCE` katmanında, gri (renk 8) çizgi olarak eklenir.
+:::
+
 ::: warning
-DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e aktarılmaz; komut satırında kaç görselin aktarılmadığı bildirilir. Kazıma metinlerini vektör olarak kullanmak için **Lazer Kazıma** katmanındaki yazı ve şekilleri koruyun.
+DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e aktarılmaz; komut satırında kaç görselin aktarılmadığı bildirilir. Kazıma metinlerini vektör olarak kullanmak için **Lazer & Baskı** katmanındaki yazı ve şekilleri koruyun.
 :::
 
 
@@ -1576,7 +1591,7 @@ DXF raster görsel taşımaz. SVG/PDF'te görünen referans görseller DXF'e akt
 
 # 3D Yazıcı STL (Türkçe)
 
-Source: https://saraccad.com/docs/export/stl-3dprint/
+Source: https://www.saraccad.com/docs/export/stl-3dprint
 
 # 3D Yazıcı STL
 
@@ -1652,7 +1667,7 @@ STL, deri kesim dosyası yerine geçmez. Şablonu yazdırıp kenarlarını ölç
 
 # İçe Aktarma ve Dosya Uyumluluğu (Türkçe)
 
-Source: https://saraccad.com/docs/export/import-formats/
+Source: https://www.saraccad.com/docs/export/import-formats
 
 # İçe Aktarma ve Dosya Uyumluluğu
 
@@ -1739,7 +1754,7 @@ Geçersiz JSON, hatalı `file_type`, eksik `shapes` dizisi, desteklenen geometri
 
 # Abonelik Planları ve Fiyatlandırma (Türkçe)
 
-Source: https://saraccad.com/docs/cloud/pricing-and-plans/
+Source: https://www.saraccad.com/docs/cloud/pricing-and-plans
 
 # Abonelik Planları ve Fiyatlandırma
 
@@ -1780,7 +1795,7 @@ MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max
 
 # MCP Entegrasyonu (Claude ve Cursor) (Türkçe)
 
-Source: https://saraccad.com/docs/cloud/mcp/
+Source: https://www.saraccad.com/docs/cloud/mcp
 
 ::: tip Yalnızca Pro Max
 MCP entegrasyonu yalnızca Pro Max abonelik paketinde kullanılabilir. Ücretsiz ve standart Pro hesapları MCP isteklerinde ve API anahtarı oluştururken `403 Forbidden` yanıtı alır. Planlar için [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasına bakın.
@@ -1849,7 +1864,7 @@ Ayrıntılar ve plan karşılaştırması için [Abonelik Planları ve Fiyatland
 
 # Bulut Projeler ve Paylaşım (Türkçe)
 
-Source: https://saraccad.com/docs/cloud/projects-and-sharing/
+Source: https://www.saraccad.com/docs/cloud/projects-and-sharing
 
 # Bulut Projeler ve Paylaşım
 
@@ -1948,7 +1963,7 @@ Paylaşım işlemleri giriş ve Supabase yapılandırması gerektirir. Yapıland
 
 # Klavye Kısayolları (Türkçe)
 
-Source: https://saraccad.com/docs/cloud/shortcuts/
+Source: https://www.saraccad.com/docs/cloud/shortcuts
 
 # Klavye Kısayolları
 
@@ -2078,7 +2093,7 @@ Kısayollar input, textarea veya düzenlenebilir alan odaktayken çalışmaz. Ko
 
 # Sıkça Sorulan Sorular (Türkçe)
 
-Source: https://saraccad.com/docs/cloud/faq/
+Source: https://www.saraccad.com/docs/cloud/faq
 
 # Sıkça Sorulan Sorular
 
@@ -2088,7 +2103,11 @@ Bu sayfa SaraçCAD kullanıcılarının en sık sorduğu soruları özetler. Ayr
 
 ### SaraçCAD ücretsiz mi? Verilerim tarayıcıda mı kalıyor?
 
-SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($5/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($9/ay)** 4K PNG ve tamamen sınırsız bulut kotası ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
+SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($5/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($9/ay)** 4K PNG, tamamen sınırsız bulut kotası ve MCP entegrasyonunu ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
+
+### MCP'yi hangi planlarda kullanabilirim?
+
+MCP entegrasyonu **yalnızca Pro Max** planında kullanılabilir. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; MCP istekleri `403 Forbidden` ile reddedilir. Kurulum için [MCP Entegrasyonu](./mcp.md) sayfasına bakın.
 
 ### Çalışmamı nasıl yedeklerim?
 
@@ -2179,7 +2198,17 @@ Kilitli katman veya kilitli nesne üzerindeki dikiş dizileri düzenlenemez ve y
 
 # SaraçCAD Documentation (English)
 
-Source: https://saraccad.com/docs/en/
+Source: https://www.saraccad.com/docs/en
+
+## SaraçCAD interface — real screenshots
+
+### Clean 2D editor start screen
+
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+
+### Cardholder pattern 3D assembly and stitching preview — SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı
+
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="Designing leather patterns with SaraçCAD" />
 
@@ -2192,7 +2221,7 @@ Start with [What Is SaraçCAD?](/en/getting-started/what-is-saraccad), then buil
 
 # 3D Assembly Scene (English)
 
-Source: https://saraccad.com/docs/en/3d/assembly-scene/
+Source: https://www.saraccad.com/docs/en/3d/assembly-scene
 
 # 3D Assembly Scene
 
@@ -2305,7 +2334,7 @@ A PNG render is a visual output only; it is not a cutting or print scale referen
 
 # Assembly Guide and BOM (English)
 
-Source: https://saraccad.com/docs/en/3d/guide-and-bom/
+Source: https://www.saraccad.com/docs/en/3d/guide-and-bom
 
 # Assembly Guide and BOM
 
@@ -2416,7 +2445,7 @@ Part blocks are locked at 1:1; resizing on the page does not change measurements
 
 # Frequently Asked Questions (English)
 
-Source: https://saraccad.com/docs/en/cloud/faq/
+Source: https://www.saraccad.com/docs/en/cloud/faq
 
 # Frequently Asked Questions
 
@@ -2426,7 +2455,11 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG and fully unlimited cloud storage. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+
+### Which plans include MCP?
+
+MCP integration is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and MCP requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup.
 
 ### How do I back up my work?
 
@@ -2515,50 +2548,9 @@ Stitch groups on locked layers or locked objects cannot be edited or regenerated
 
 ---
 
-# Subscription Plans and Pricing (English)
-
-Source: https://saraccad.com/docs/en/cloud/pricing-and-plans/
-
-# Subscription Plans and Pricing
-
-SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
-
-## Plan comparison
-
-| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
-| --- | --- | --- | --- | --- |
-| Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
-| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
-| STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
-| 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
-| DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
-| Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
-| MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
-
-`admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
-
-## PDF and branding
-
-Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max output in A4, A3, A2, A1, A0, Letter and Tabloid is watermark-free; the brand name and logo saved in profile settings are printed automatically in the header/footer.
-
-## STL stamp
-
-Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
-
-## MCP integration
-
-MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
-
-## Subscription request
-
-Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
-
-
----
-
 # MCP Integration (Claude and Cursor) (English)
 
-Source: https://saraccad.com/docs/en/cloud/mcp/
+Source: https://www.saraccad.com/docs/en/cloud/mcp
 
 ::: tip Pro Max only
 MCP integration is only available with the Pro Max subscription plan. Free and standard Pro accounts receive `403 Forbidden` for MCP requests and API key creation. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans) for plan details.
@@ -2625,9 +2617,50 @@ For details and the plan comparison, see [Subscription Plans and Pricing](/en/cl
 
 ---
 
+# Subscription Plans and Pricing (English)
+
+Source: https://www.saraccad.com/docs/en/cloud/pricing-and-plans
+
+# Subscription Plans and Pricing
+
+SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
+
+## Plan comparison
+
+| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
+| --- | --- | --- | --- | --- |
+| Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
+| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
+| 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
+| DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
+| Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
+| MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
+
+`admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
+
+## PDF and branding
+
+Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETSİZ PLAN · SARACCAD`. Pro and Pro Max output in A4, A3, A2, A1, A0, Letter and Tabloid is watermark-free; the brand name and logo saved in profile settings are printed automatically in the header/footer.
+
+## STL stamp
+
+Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
+
+## MCP integration
+
+MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
+
+## Subscription request
+
+Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
+
+
+---
+
 # Cloud Projects and Sharing (English)
 
-Source: https://saraccad.com/docs/en/cloud/projects-and-sharing/
+Source: https://www.saraccad.com/docs/en/cloud/projects-and-sharing
 
 # Cloud Projects and Sharing
 
@@ -2726,7 +2759,7 @@ Sharing requires sign-in and a Supabase configuration. If configuration is missi
 
 # Keyboard Shortcuts (English)
 
-Source: https://saraccad.com/docs/en/cloud/shortcuts/
+Source: https://www.saraccad.com/docs/en/cloud/shortcuts
 
 # Keyboard Shortcuts
 
@@ -2856,7 +2889,7 @@ Shortcuts are disabled while an input, textarea or editable element has focus. W
 
 # Basic Drawing Tools (English)
 
-Source: https://saraccad.com/docs/en/drawing/basics/
+Source: https://www.saraccad.com/docs/en/drawing/basics
 
 In SaraçCAD you draw either from the tool groups in the left panel or by typing a shortcut in the command line. Every tool has a letter code; two-letter codes (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) must be typed within 350 ms. This page collects the tools and the basic drawing flow. For numeric entry details see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md); for modifying objects see [Editing Commands](../../en/drawing/editing.md).
 
@@ -2930,7 +2963,7 @@ There are six default layers. Colour codes and line styles are fixed:
 | Stitch Line | `#4d9fff` | Dashed | Stitch allowance line and hole rows. |
 | Glue Zone | `#f2c94c` | Hatched | Skived and glued area; created with `H`. |
 | Crease / Fold | `#5fd38a` | Dash-dot | Folding and bending axis. |
-| Laser Engrave | `#c084fc` | Dashed | Text and patterns created with `T`, `YK`. |
+| Laser & Deboss | `#c084fc` | Dashed | Text and patterns created with `T`, `YK`. |
 | Reference / Dimension | `#8b98a8` | Dashed | Helper lines and dimensions; excluded from output. |
 
 Layer visibility is controlled with the eye icon and editability with the lock icon. Entities on hidden layers are not snap candidates either, which makes dense stitch rows easier to work with.
@@ -2946,7 +2979,7 @@ Layer visibility is controlled with the eye icon and editability with the lock i
 
 # Editing Commands (English)
 
-Source: https://saraccad.com/docs/en/drawing/editing/
+Source: https://www.saraccad.com/docs/en/drawing/editing
 
 Editing commands turn drafted geometry into a manufacturable pattern. In SaraçCAD, Move and Copy follow a **selection → base point → target** sequence, Mirror can use an existing edge as its axis, and Rotate offers a draggable pivot gizmo. This page gives the exact order and shortcut for each command. For drawing tools see [Basic Drawing Tools](../../en/drawing/basics.md); for numeric entry see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md).
 
@@ -3075,7 +3108,7 @@ Entities on a locked layer cannot be moved or deleted. If the command line repor
 
 # Precision Entry and Snapping (English)
 
-Source: https://saraccad.com/docs/en/drawing/precision-and-snaps/
+Source: https://www.saraccad.com/docs/en/drawing/precision-and-snaps
 
 Accurate dimensions in SaraçCAD come from two sources: **numbers you type into the command line** and **geometric points the cursor snaps to**. Used together, they let you draft a pattern to the millimetre. This page explains numeric formats, snap types and precise mouse/keyboard placement. See [Basic Drawing Tools](../../en/drawing/basics.md) for the tool list and [Editing Commands](../../en/drawing/editing.md) for modifying objects.
 
@@ -3173,7 +3206,7 @@ Snap tolerance is measured in screen pixels. When you zoom far in to edit tiny h
 
 # Laser Cutting DXF (English)
 
-Source: https://saraccad.com/docs/en/export/dxf-laser/
+Source: https://www.saraccad.com/docs/en/export/dxf-laser
 
 # Laser Cutting DXF
 
@@ -3207,7 +3240,7 @@ With the header option on, DXF contains `SARACCAD - 1:1 LEATHER PATTERN`, the pr
 | Glue Zone | `GLUE_AREA` | `3` | Areas to skive and glue |
 | Crease / Fold | `CREASE` | `4` | Fold / bend axes |
 | Reference | `REFERENCE` | `8` | Dimensions and helpers |
-| Laser Engrave | `LASER` | `7` | Engraving geometry |
+| Laser & Deboss | `LASER` | `7` | Engraving geometry |
 
 Line styles are written as `CONTINUOUS` or `DASHED`. Closed polylines become `LWPOLYLINE` with bulge support, arcs become `ARC` (start/end angle group codes `50` / `51`), circles `CIRCLE` and lines `LINE`. Block references are expanded through `INSERT` / `BLOCK` pairs.
 
@@ -3240,8 +3273,12 @@ You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests
 4. Re-measure with the PDF L-ruler in [True 1:1 Scale PDF](/en/export/pdf-1to1); both outputs must agree.
 5. For part/hole ownership details, see [Block Management](/en/layers/block-management).
 
+::: tip
+The Reference layer does not enter the DXF by default. If you also want reference guides such as card or banknote templates in the cutting file, tick **Include reference layer** in the export dialog: those entities are added on the `REFERENCE` layer as grey (color 8) lines.
+:::
+
 ::: warning
-DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to DXF, and the command line reports how many images were skipped. Keep text and shapes on the **Laser Engrave** layer if you need vector engraving.
+DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to DXF, and the command line reports how many images were skipped. Keep text and shapes on the **Laser & Deboss** layer if you need vector engraving.
 :::
 
 
@@ -3249,7 +3286,7 @@ DXF cannot carry raster images. Pictures visible in SVG/PDF are not exported to 
 
 # Import and File Compatibility (English)
 
-Source: https://saraccad.com/docs/en/export/import-formats/
+Source: https://www.saraccad.com/docs/en/export/import-formats
 
 # Import and File Compatibility
 
@@ -3336,7 +3373,7 @@ If imported holes show up on the wrong parts, review ownership rules in [Block M
 
 # True 1:1 Scale PDF (English)
 
-Source: https://saraccad.com/docs/en/export/pdf-1to1/
+Source: https://www.saraccad.com/docs/en/export/pdf-1to1
 
 # True 1:1 Scale PDF
 
@@ -3372,6 +3409,7 @@ Sizes beyond A4/A3 and watermark-free PDFs are Pro/Pro Max features. Guest PDFs 
 | --- | --- |
 | **Distribute parts** | Takes closed cut contours with stitch holes and fold lines and lays them out in a grid without overlapping. Off keeps the original arrangement. |
 | **Cut line only** | Removes stitch, fold and reference layers from the output. |
+| **Include reference layer** | Off by default: reference-layer lines and dimensions stay out of PDF, SVG and DXF output. When checked, reference guides such as card or banknote templates and dimension entities are added to the files; the 1:1 scale is preserved. |
 | **PDF header (single line)** | Adds `SaraçCAD | project name | Scale 1:1 | Page n/n`. The L-ruler stays independent. |
 | **Grayscale / black and white** | Converts layer colors to gray tones for clean, economical printing. |
 
@@ -3414,7 +3452,7 @@ Images are exported to SVG/PDF at their real position and millimetre size. DXF c
 
 # 3D Printer STL (English)
 
-Source: https://saraccad.com/docs/en/export/stl-3dprint/
+Source: https://www.saraccad.com/docs/en/export/stl-3dprint
 
 # 3D Printer STL
 
@@ -3490,7 +3528,7 @@ STL is not a leather cutting file. Print the template, measure its edges, then p
 
 # Your First Project: Card Holder Pattern in 5 Minutes (English)
 
-Source: https://saraccad.com/docs/en/getting-started/first-project/
+Source: https://www.saraccad.com/docs/en/getting-started/first-project
 
 In this guide you will create a card holder pattern for a standard 85.6 × 54 mm credit card. The whole flow takes about five minutes. The goal is not to draw a complex pattern from scratch, but to see the **template → stitch → check → export** pipeline once from start to finish.
 
@@ -3575,7 +3613,7 @@ You now have a real-size card holder pattern with ready stitch holes. As a next 
 
 # Interface Tour (English)
 
-Source: https://saraccad.com/docs/en/getting-started/interface-tour/
+Source: https://www.saraccad.com/docs/en/getting-started/interface-tour
 
 When SaraçCAD opens, the screen is divided into five regions: the top menu, left panel, central 2D canvas, right panel and the command line at the bottom. This tour explains what each region does and in what order you use it during a drawing session. For the product overview, see [What Is SaraçCAD?](../../en/getting-started/what-is-saraccad.md); for a quick start, see [Your First Project](../../en/getting-started/first-project.md).
 
@@ -3615,7 +3653,7 @@ The layer list in the right panel is not just a colour legend; it is a productio
 | Stitch Line | `#4d9fff` | Dashed | Parametric stitch allowance line. |
 | Glue Zone | `#f2c94c` | Hatched | Area to be skived and glued. |
 | Crease / Fold | `#5fd38a` | Dash-dot | Folding and bending axis. |
-| Laser Engrave | `#c084fc` | Dashed | Text and patterns to engrave. |
+| Laser & Deboss | `#c084fc` | Dashed | Text and patterns to engrave. |
 | Reference / Dimension | `#8b98a8` | Dashed | Helper lines excluded from output. |
 
 Each layer has an eye (visibility) and a lock icon. Entities on a locked layer can be selected but not moved or deleted. On small parts such as card holders, temporarily hiding the reference layer makes snapping faster.
@@ -3667,7 +3705,7 @@ History lines prefixed with `>` are your input, `✓` marks success and `!` mark
 
 # What Is SaraçCAD? (English)
 
-Source: https://saraccad.com/docs/en/getting-started/what-is-saraccad/
+Source: https://www.saraccad.com/docs/en/getting-started/what-is-saraccad
 
 SaraçCAD is a browser-based CAD workspace for drafting leather patterns with **millimetre precision**, turning the same geometry into stitch holes, and reusing it for 1:1 PDF, laser DXF, 3D-printable STL and 3D assembly output. Unlike a general drawing program, its tools are built for leatherwork: cut lines, stitch allowances, glue zones, crease folds and laser engraving live on separate layers.
 
@@ -3738,7 +3776,7 @@ When printing the PDF, keep **Actual size / 100 %** selected and check the print
 
 # Block and Part Management (English)
 
-Source: https://saraccad.com/docs/en/layers/block-management/
+Source: https://www.saraccad.com/docs/en/layers/block-management
 
 # Block and Part Management
 
@@ -3827,7 +3865,7 @@ Patterns generated by the [Parametric Pattern Wizard](/en/stitching/wizard) alre
 
 # Layer System (English)
 
-Source: https://saraccad.com/docs/en/layers/layer-system/
+Source: https://www.saraccad.com/docs/en/layers/layer-system
 
 # Layer System
 
@@ -3843,7 +3881,7 @@ Six layers are ready when a project opens. Each layer has its own visible (`visi
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line and parametric hole rows |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Areas to skive and glue |
 | `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | dashdot | Folding and bending axes |
-| `laser` | Lazer Kazıma | Laser Engrave | `#c084fc` | dashed | Text and patterns to laser-engrave |
+| `laser` | Lazer & Baskı | Laser & Deboss | `#c084fc` | dashed | Text and patterns to laser-engrave |
 | `reference` | Referans / Ölçü | Reference | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
 
 The number next to a layer shows how many entities it contains. The active layer is highlighted on its left edge; newly drawn objects are written to the active layer.
@@ -3890,9 +3928,9 @@ A locked image cannot be moved, rotated, resized, replaced or deleted. Images ke
 
 ## Layers and production output
 
-- **Laser DXF:** Laser cutting uses only the `cut` layer. The Reference layer is excluded from all output; stitch and crease layers do not enter the cut file.
-- **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed on the production page.
-- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`.
+- **Laser DXF:** Laser cutting uses only the `cut` layer. By default the Reference layer is excluded from every output; tick **Include reference layer** in the export dialog to add reference lines and dimensions to PDF, SVG and DXF files. Stitch and crease layers do not enter the cut file.
+- **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed by default; the **Include reference layer** option adds them on request.
+- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`. Every part carries only its own stitch, `Laser & Deboss` and fold marks; lower-layer marks never bleed onto upper part surfaces.
 - **Production summary:** Cut length and area are calculated only from the `cut` layer, part count from blocks, and hole and thread length from stitch rows.
 
 A typical layer workflow:
@@ -3921,7 +3959,7 @@ To keep ready 1:1 reference templates out of production layers, use the referenc
 
 # Gusset Unroll (GU) (English)
 
-Source: https://saraccad.com/docs/en/stitching/gusset-unroll/
+Source: https://www.saraccad.com/docs/en/stitching/gusset-unroll
 
 # Gusset Unroll (GU)
 
@@ -3985,7 +4023,7 @@ Related: [Parametric Stitch](parametric-stitch.md) · [Match Stitch Length (MD)]
 
 # Match Stitch Length (MD) (English)
 
-Source: https://saraccad.com/docs/en/stitching/match-stitch-length/
+Source: https://www.saraccad.com/docs/en/stitching/match-stitch-length
 
 # Match Stitch Length (MD)
 
@@ -4036,7 +4074,7 @@ Related: [Gusset Unroll (GU)](gusset-unroll.md) · [Parametric Stitch](parametri
 
 # Parametric Stitch Engine (English)
 
-Source: https://saraccad.com/docs/en/stitching/parametric-stitch/
+Source: https://www.saraccad.com/docs/en/stitching/parametric-stitch
 
 # Parametric Stitch Engine
 
@@ -4140,7 +4178,7 @@ Stitch rows on a locked layer or locked object cannot be edited or regenerated. 
 
 # Stitch Transfer and Assets (English)
 
-Source: https://saraccad.com/docs/en/stitching/transfer-and-accessories/
+Source: https://www.saraccad.com/docs/en/stitching/transfer-and-accessories
 
 # Stitch Transfer and Assets
 
@@ -4252,7 +4290,7 @@ To copy the same holes to a third part, select the source row and add the new ta
 
 # Parametric Pattern Wizard (English)
 
-Source: https://saraccad.com/docs/en/stitching/wizard/
+Source: https://www.saraccad.com/docs/en/stitching/wizard
 
 # Parametric Pattern Wizard
 

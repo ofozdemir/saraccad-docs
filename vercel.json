@@ -3,10 +3,40 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".vitepress/dist",
   "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/docs/en/docs",
+      "destination": "/docs/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en",
+      "destination": "/docs/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/:path*",
+      "destination": "/docs/en/:path*",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
-    { "source": "/docs/:path(\\S+)/", "destination": "/:path" },
-    { "source": "/docs", "destination": "/" },
-    { "source": "/docs/", "destination": "/" },
-    { "source": "/docs/:path*", "destination": "/:path*" }
+    {
+      "source": "/docs/:path(\\S+)/",
+      "destination": "/:path"
+    },
+    {
+      "source": "/docs",
+      "destination": "/"
+    },
+    {
+      "source": "/docs/",
+      "destination": "/"
+    },
+    {
+      "source": "/docs/:path*",
+      "destination": "/:path*"
+    }
   ]
 }
