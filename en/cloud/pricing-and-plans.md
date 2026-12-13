@@ -1,6 +1,6 @@
 ---
 title: Subscription Plans and Pricing
-description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, PDF, DXF, MCP and assembly guide output.
+description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, 3D GLB, PDF, DXF, MCP and assembly guide output.
 image: /images/wizard.png
 ---
 
@@ -15,6 +15,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
 | PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
 | STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
+| 3D model (.glb) | Off | Off | Available, for Blender / CAD | Available, for Blender / CAD |
 | 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
 | Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
@@ -29,6 +30,10 @@ Guest PDFs carry `MISAFIR ERİŞİMİ · SARACCAD` and Free PDFs carry `ÜCRETS�
 ## STL stamp
 
 Any email-verified member can download STL files. The Free plan embeds **SaraçCAD** in the model. Pro and Pro Max models are unstamped; if a brand name is configured in the profile it is used instead, otherwise a plain template is produced.
+
+## 3D model (.glb) export
+
+Pro and Pro Max plans can download the complete 3D assembly — leather parts, stitch threads, burn/deboss details and hardware — as a single binary `.glb` file. The export runs from the **GLB** button in the 3D view and from the top **File → 3D Model (.glb)** menu through the same command; from the 2D view the menu opens the 3D assembly and prepares the file automatically. Parts, stitch groups and surface details carry descriptive names, so the Blender Outliner stays organized. The scale is **1 mm = 0.001 m**, so Blender and CAD applications open the model at real size in metres. The export is disabled on Free and Guest plans.
 
 ## MCP integration
 
