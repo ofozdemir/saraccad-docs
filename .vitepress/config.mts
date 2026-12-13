@@ -140,7 +140,7 @@ export default defineConfig({
   srcExclude: ['README.md'],
   outDir: '.vitepress/dist',
   cleanUrls: true,
-  ignoreDeadLinks: true,
+  ignoreDeadLinks: false,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${BASE}favicon.svg` }],

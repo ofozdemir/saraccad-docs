@@ -19,6 +19,56 @@
       "source": "/docs/en/en/:path*",
       "destination": "/docs/en/:path*",
       "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/editing",
+      "destination": "/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/editing/",
+      "destination": "/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/drawing/getting-started/interface-tour",
+      "destination": "/docs/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/drawing/getting-started/interface-tour/",
+      "destination": "/docs/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/transfer-and-accessories",
+      "destination": "/docs/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/transfer-and-accessories/",
+      "destination": "/docs/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/gusset-unroll",
+      "destination": "/docs/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/gusset-unroll/",
+      "destination": "/docs/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/wizard",
+      "destination": "/docs/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/parametric-stitch/wizard/",
+      "destination": "/docs/stitching/wizard",
+      "statusCode": 301
     }
   ],
   "rewrites": [
