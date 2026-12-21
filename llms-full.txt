@@ -1771,6 +1771,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | MCP / API erişimi (Claude & Cursor) | Kapalı | Kapalı | Kapalı | Açık, API anahtarı ile |
+| Öncelikli özellik talebi | Kapalı | Kapalı | Kapalı | Açık, doğrudan yol haritası önceliği |
 
 `admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
 
@@ -1786,9 +1787,9 @@ E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz
 
 MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](https://www.saraccad.com/docs/cloud/mcp) sayfasına bakın.
 
-## Abonelik talebi
+## Bekleme listesi
 
-Ödeme altyapısı hazır olana kadar uygulama içindeki **Planlar ve Fiyatlandırma** penceresinden Pro veya Pro Max için abonelik talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Abonelik Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.
+Ödeme altyapısı hazırlanana kadar Pro veya Pro Max için uygulama içindeki **Planlar ve Fiyatlandırma** penceresindeki **Bekleme Listesine Katıl** düğmesiyle bekleme listesi talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Bekleme Listesi Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.
 
 
 ---
@@ -2103,7 +2104,7 @@ Bu sayfa SaraçCAD kullanıcılarının en sık sorduğu soruları özetler. Ayr
 
 ### SaraçCAD ücretsiz mi? Verilerim tarayıcıda mı kalıyor?
 
-SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($9/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($19/ay)** 4K PNG, tamamen sınırsız bulut kotası ve MCP entegrasyonunu ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasındadır.
+SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($9/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($19/ay)** 4K PNG, tamamen sınırsız bulut kotası, MCP entegrasyonu ve öncelikli özellik talebini ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasındadır.
 
 ### MCP'yi hangi planlarda kullanabilirim?
 
@@ -2455,7 +2456,7 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($9/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($19/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($9/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($19/month)** adds 4K PNG, fully unlimited cloud storage, MCP integration and Priority Feature Requests. See [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
 
 ### Which plans include MCP?
 
@@ -2636,6 +2637,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
 | Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
 | MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
+| Priority feature requests | Off | Off | Off | Available, direct roadmap priority |
 
 `admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
 
@@ -2651,9 +2653,9 @@ Any email-verified member can download STL files. The Free plan embeds **SaraçC
 
 MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](https://www.saraccad.com/docs/en/cloud/mcp) for setup and security rules.
 
-## Subscription request
+## Waitlist
 
-Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
+Until payment infrastructure is available, join the Pro or Pro Max waitlist from the in-app **Plans and Pricing** dialog with **Join Waitlist**. The waitlist request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Waitlist Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
 
 
 ---

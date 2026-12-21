@@ -1,6 +1,6 @@
 ---
 title: Subscription Plans and Pricing
-description: Comparison of SaraçCAD Guest, Free, Pro ($9/month) and Pro Max ($19/month) cloud quotas, PNG render, STL, 3D GLB, PDF, DXF, MCP and assembly guide output.
+description: Comparison of SaraçCAD Guest, Free, Pro ($9/month) and Pro Max ($19/month) cloud quotas, PNG render, STL, 3D GLB, PDF, DXF, MCP, priority feature requests and assembly guide output.
 image: /images/wizard.png
 ---
 
@@ -20,6 +20,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |
 | Assembly guide PDF | Preview only | Preview only, download locked | Available, logo & brand name | Available, logo & brand name |
 | MCP / API access (Claude & Cursor) | Off | Off | Off | Available, API key required |
+| Priority feature requests | Off | Off | Off | Available, direct roadmap priority |
 
 `admin` is a user role with full backend permissions; it is intentionally absent from the public pricing table.
 
@@ -39,6 +40,6 @@ Pro and Pro Max plans can download the complete 3D assembly — leather parts, s
 
 MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
 
-## Subscription request
+## Waitlist
 
-Until payment infrastructure is available, send a Pro or Pro Max request from the in-app **Plans and Pricing** dialog. The request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Subscription Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.
+Until payment infrastructure is available, join the Pro or Pro Max waitlist from the in-app **Plans and Pricing** dialog with **Join Waitlist**. The waitlist request includes the selected plan, full name, email, optional phone number, a "call me" checkbox and an optional note. Administrators review requests in the **Waitlist Requests** tab; "Approve and Activate Plan" calls the existing license RPC and marks the request approved.

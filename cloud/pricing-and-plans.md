@@ -1,6 +1,6 @@
 ---
 title: Abonelik Planları ve Fiyatlandırma
-description: SaraçCAD Misafir, Ücretsiz, Pro ($9/ay) ve Pro Max ($19/ay) planlarının bulut kotası, PNG render, STL, 3D GLB, PDF, DXF, MCP ve montaj kılavuzu karşılaştırması.
+description: SaraçCAD Misafir, Ücretsiz, Pro ($9/ay) ve Pro Max ($19/ay) planlarının bulut kotası, PNG render, STL, 3D GLB, PDF, DXF, MCP, öncelikli özellik talebi ve montaj kılavuzu karşılaştırması.
 image: /images/wizard.png
 ---
 
@@ -20,6 +20,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | Montaj kılavuzu PDF | Önizleme açık | Önizleme açık, indirme kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
 | MCP / API erişimi (Claude & Cursor) | Kapalı | Kapalı | Kapalı | Açık, API anahtarı ile |
+| Öncelikli özellik talebi | Kapalı | Kapalı | Kapalı | Açık, doğrudan yol haritası önceliği |
 
 `admin` bir kullanıcı rolüdür; arka planda tam yetkilidir ve fiyatlandırma tablosunda yer almaz.
 
@@ -39,6 +40,6 @@ Pro ve Pro Max planlarında 3D montaj sahnesindeki deri parçaları, dikiş ipli
 
 MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](/cloud/mcp) sayfasına bakın.
 
-## Abonelik talebi
+## Bekleme listesi
 
-Ödeme altyapısı hazır olana kadar uygulama içindeki **Planlar ve Fiyatlandırma** penceresinden Pro veya Pro Max için abonelik talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Abonelik Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.
+Ödeme altyapısı hazırlanana kadar Pro veya Pro Max için uygulama içindeki **Planlar ve Fiyatlandırma** penceresindeki **Bekleme Listesine Katıl** düğmesiyle bekleme listesi talebi gönderilir. Talep; seçilen plan, kullanıcı adı, e-posta, isteğe bağlı telefon numarası, "Aranmak istiyorum" onayı ve isteğe bağlı not içerir. Yönetici panelindeki **Bekleme Listesi Talepleri** sekmesinden talepler onaylanır, iletişime geçildi veya reddedildi olarak işaretlenir. "Onayla ve Planı Aktifleştir" mevcut lisans RPC'sini çağırır.

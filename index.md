@@ -36,7 +36,7 @@ features:
     link: /3d/assembly-scene
   - icon: 🖨️
     title: Üretime hazır çıktı
-    details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF ve 2K/4K PNG.
+    details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF ve 2K/4K PNG; Pro Max ile öncelikli özellik talebi.
     link: /cloud/pricing-and-plans
 ---
 

@@ -36,7 +36,7 @@ features:
     link: /en/3d/assembly-scene
   - icon: 🖨️
     title: Production-ready output
-    details: 1:1 PDF with 20 mm overlap, stamped member STL, and Pro/Pro Max millimetre DXF and 2K/4K PNG.
+    details: 1:1 PDF with 20 mm overlap, stamped member STL, Pro/Pro Max millimetre DXF and 2K/4K PNG, plus Priority Feature Requests on Pro Max.
     link: /en/cloud/pricing-and-plans
 ---
 
