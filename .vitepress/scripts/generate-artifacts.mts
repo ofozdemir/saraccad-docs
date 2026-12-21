@@ -224,12 +224,42 @@ function llmsIndex(pages: DocPage[], options: ArtifactOptions): string {
   const trRoutes = ORDER.map((file) => routeFromFile(file).route)
   const enRoutes = ORDER.map((file) => routeFromFile(`en/${file}`).route)
   const toolRows = TOOL_INDEX.map(([name, key]) => `  - ${name}: \`${key}\``).join('\n')
-  return `# SaraçCAD\n\n> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, member STL, Pro/Pro Max laser DXF and PNG, 3D assembly and BOM guide output.\n> Official docs: ${options.docsUrl.replace(/\/$/, '')}\n> Language: Turkish (root) and English (/en/).\n> Plans: Free $0/month, Pro $5/month, Pro Max $9/month; Admin is a backend role and is not a public plan.\n\n## Core capabilities\n\n- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry, direct distance entry from the cursor direction, draggable/2D-snapped rotate pivot, edge and corner mirror, Shift+H / Shift+V flips, adaptive join and arc-trimmed offset, and command line.\n- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension, plus 5–100% reference-image opacity and per-image lock protection.\n- Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.\n- Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.\n- Blocks with thickness, grain direction, stack level and per-part hole isolation.\n- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, Pro 2K / Pro Max 4K PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.\n- Outputs: true 1:1 PDF (guest A4 watermarked, Free A4/A3 watermarked, Pro/Pro Max all sizes watermark-free with user logo and brand name), Pro/Pro Max DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), member STL with a SaraçCAD stamp (unstamped and user-branded on Pro/Pro Max), .sarac local projects, .lcc and .dxf import.\n- Cloud quotas: Free 1 private + 10 public, Pro 50 private + unlimited public ($5/month), Pro Max unlimited private and public ($9/month); read-only / edit share links are available on all member plans.\n\n## Tool and shortcut index\n\n${toolRows}\n\n## Turkish documentation\n\n${trRoutes.map(line).filter(Boolean).join('\n')}\n\n## English documentation\n\n${enRoutes.map(line).filter(Boolean).join('\n')}\n\n## Machine-readable full text\n\n- [llms-full.txt (all pages, TR + EN)](${new URL('llms-full.txt', options.docsUrl)})\n- [sitemap.xml](${new URL('sitemap.xml', options.docsUrl)})\n- [YouTube channel](https://www.youtube.com/@SaracCAD)\n`
+  return `# SaraçCAD\n\n> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, member STL, Pro/Pro Max laser DXF and PNG, 3D assembly and BOM guide output.\n> Official docs: ${options.docsUrl.replace(/\/$/, '')}\n> Language: Turkish (root) and English (/en/).\n> Plans: Free $0/month, Pro $9/month, Pro Max $19/month; Admin is a backend role and is not a public plan.\n\n## Core capabilities\n\n- 2D drawing and editing with millimetre precision, snapping, quadrant-aware numeric entry, direct distance entry from the cursor direction, draggable/2D-snapped rotate pivot, edge and corner mirror, Shift+H / Shift+V flips, adaptive join and arc-trimmed offset, and command line.\n- Layer system: cut, stitch, glue zone, crease/fold, laser engrave, reference/dimension, plus 5–100% reference-image opacity and per-image lock protection.\n- Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.\n- Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.\n- Blocks with thickness, grain direction, stack level and per-part hole isolation.\n- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, Pro 2K / Pro Max 4K PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.\n- Outputs: true 1:1 PDF (guest A4 watermarked, Free A4/A3 watermarked, Pro/Pro Max all sizes watermark-free with user logo and brand name), Pro/Pro Max DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), member STL with a SaraçCAD stamp (unstamped and user-branded on Pro/Pro Max), .sarac local projects, .lcc and .dxf import.\n- Cloud quotas: Free 1 private + 10 public, Pro 50 private + unlimited public ($9/month), Pro Max unlimited private and public ($19/month); read-only / edit share links are available on all member plans.\n\n## Tool and shortcut index\n\n${toolRows}\n\n## Turkish documentation\n\n${trRoutes.map(line).filter(Boolean).join('\n')}\n\n## English documentation\n\n${enRoutes.map(line).filter(Boolean).join('\n')}\n\n## Machine-readable full text\n\n- [llms-full.txt (all pages, TR + EN)](${new URL('llms-full.txt', options.docsUrl)})\n- [sitemap.xml](${new URL('sitemap.xml', options.docsUrl)})\n- [YouTube channel](https://www.youtube.com/@SaracCAD)\n`
+}
+
+/**
+ * llms-full.txt is served from the site root, so source-relative Markdown links
+ * (`../drawing/basics.md`, `/cloud/mcp`, `/images/wizard.png`) would point at
+ * non-existent root URLs. Rewrite every internal link to its canonical
+ * `https://www.saraccad.com/docs/...` URL before embedding the page.
+ */
+function absoluteDocsLinks(markdown: string, pageUrl: string, options: ArtifactOptions): string {
+  return markdown.replace(/\]\(([^)\s]+)([^)]*)\)/g, (match, target: string, suffix: string) => {
+    if (/^(https?:|mailto:|tel:|#)/i.test(target)) return match
+    let resolved: string
+    try {
+      if (target === '/docs' || target.startsWith('/docs/')) {
+        resolved = new URL(target.replace(/^\/+/, ''), `${options.siteUrl}/`).toString()
+      } else if (target.startsWith('/')) {
+        resolved = new URL(target.replace(/^\/+/, ''), options.docsUrl).toString()
+      } else {
+        resolved = new URL(target, pageUrl).toString()
+      }
+    } catch {
+      return match
+    }
+    resolved = resolved.replace(/\.md(?=$|[#?])/, '')
+    return `](${resolved}${suffix})`
+  })
 }
 
 function llmsFull(pages: DocPage[], options: ArtifactOptions): string {
   const sections = pages.map((page) => {
-    const clean = page.markdown.replace(/^---[\s\S]*?---\s*/, '')
+    const clean = absoluteDocsLinks(
+      page.markdown.replace(/^---[\s\S]*?---\s*/, ''),
+      urlFor(page.route, options.docsUrl),
+      options,
+    )
     return `\n\n---\n\n# ${page.title} (${page.lang === 'tr' ? 'Türkçe' : 'English'})\n\nSource: ${urlFor(page.route, options.docsUrl)}\n\n${clean.trim()}`
   })
   return `# SaraçCAD — complete documentation corpus (TR + EN)\n\nGenerated for ChatGPT, Claude, Cursor, Perplexity and other LLM agents. Canonical site: ${options.siteUrl}\n${sections.join('\n')}\n`
@@ -282,25 +312,20 @@ async function createDirectoryIndexes(outDir: string): Promise<number> {
 }
 
 export function robotsTxt(options: ArtifactOptions): string {
-  const sitemapUrl = new URL('sitemap.xml', options.docsUrl).toString()
+  const rootSitemapUrl = new URL('sitemap.xml', options.siteUrl).toString()
+  const docsSitemapUrl = new URL('sitemap.xml', options.docsUrl).toString()
+  const agents = ['*', 'GPTBot', 'OAI-SearchBot', 'Bingbot']
+  const groups = agents.flatMap((agent) => [
+    `User-agent: ${agent}`,
+    'Allow: /screenshots/',
+    'Allow: /',
+    'Disallow: /*?project=',
+    '',
+  ])
   return [
-    'User-agent: *',
-    'Allow: /screenshots/',
-    'Allow: /',
-    '',
-    'User-agent: GPTBot',
-    'Allow: /screenshots/',
-    'Allow: /',
-    '',
-    'User-agent: OAI-SearchBot',
-    'Allow: /screenshots/',
-    'Allow: /',
-    '',
-    'User-agent: Bingbot',
-    'Allow: /screenshots/',
-    'Allow: /',
-    '',
-    `Sitemap: ${sitemapUrl}`,
+    ...groups,
+    `Sitemap: ${rootSitemapUrl}`,
+    `Sitemap: ${docsSitemapUrl}`,
     '',
   ].join('\n')
 }

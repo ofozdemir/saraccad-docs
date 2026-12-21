@@ -13,16 +13,16 @@ Source: https://www.saraccad.com/docs
 
 ### Temiz 2D editör başlangıç ekranı
 
-![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](https://www.saraccad.com/docs/screenshots/saraccad-editor-clean.png)
 
 ### Kartlık kalıbı 3D montaj ve dikiş önizlemesi
 
-![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](https://www.saraccad.com/docs/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="SaraçCAD ile deri kalıbı tasarımı" />
 
 ::: tip Yeni misiniz?
-[SaraçCAD Nedir?](/getting-started/what-is-saraccad) sayfasından başlayın, ardından [5 dakikada ilk projenizi](/getting-started/first-project) oluşturun.
+[SaraçCAD Nedir?](https://www.saraccad.com/docs/getting-started/what-is-saraccad) sayfasından başlayın, ardından [5 dakikada ilk projenizi](https://www.saraccad.com/docs/getting-started/first-project) oluşturun.
 :::
 
 
@@ -34,7 +34,7 @@ Source: https://www.saraccad.com/docs/getting-started/what-is-saraccad
 
 SaraçCAD; deri kalıplarını **milimetre hassasiyetinde** çizmenizi, aynı geometriyi dikiş deliklerine dönüştürmenizi ve tek bir proje dosyasından 1:1 PDF, lazer DXF, 3D yazıcı STL ve 3D montaj görünümü üretmenizi sağlayan tarayıcı tabanlı bir CAD çalışma alanıdır. Klasik çizim programlarının aksine araçlar deri işçiliğine özeldir: kesim hattı, dikiş payı, yapıştırma alanı, katlama izi ve lazer kazıma ayrı katmanlarda tutulur.
 
-Bu sayfa ürünün ne yaptığını ve bir kalıbın fikirden üretime kadar hangi adımlardan geçtiğini anlatır. Uygulamayı ilk kez açıyorsanız önce [Arayüz Turu](./interface-tour.md) sayfasını, ilk kalıbınızı hemen çizmek istiyorsanız [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](./first-project.md) sayfasını okuyun.
+Bu sayfa ürünün ne yaptığını ve bir kalıbın fikirden üretime kadar hangi adımlardan geçtiğini anlatır. Uygulamayı ilk kez açıyorsanız önce [Arayüz Turu](https://www.saraccad.com/docs/getting-started/interface-tour) sayfasını, ilk kalıbınızı hemen çizmek istiyorsanız [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](https://www.saraccad.com/docs/getting-started/first-project) sayfasını okuyun.
 
 ## SaraçCAD tam olarak nedir?
 
@@ -68,13 +68,13 @@ SaraçCAD'de her şey milimetre cinsindendir. Komut satırına `90,55` yazdığ�
 Bir proje aşağıdaki sırayla ilerler. Bu sıra zorunlu değildir; dilediğiniz aşamaya geri dönüp düzenleme yapabilirsiniz.
 
 1. **Yeni proje açın.** `Ctrl/⌘ + N` ile boş çizim başlatın. Varlık kütüphanesinden gerçek ölçülü bir referans ekleyebilir veya sıfırdan çizebilirsiniz.
-2. **Konturu çizin.** Aktif katmanı *Kesim Çizgisi* yapın; `R` ile dikdörtgen, `P` ile kapalı polyline veya `A` ile yaylı kenarlar oluşturun. Sayısal ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./../drawing/precision-and-snaps.md) sayfasına bakın.
+2. **Konturu çizin.** Aktif katmanı *Kesim Çizgisi* yapın; `R` ile dikdörtgen, `P` ile kapalı polyline veya `A` ile yaylı kenarlar oluşturun. Sayısal ölçü girişi için [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps) sayfasına bakın.
 3. **Dikişi tanımlayın.** `S` (Dikiş Deliği) aracını seçip hattı tıklayın; adım aralığı ve delik tipini sağ paneldeki *Dikiş Deliği Ayarları* bölümünden düzenleyin.
 4. **Katmanları ayırın.** Yapıştırma alanını sarı *Yapıştırma Bölgesi* katmanına, katlama eksenini yeşil *Katlama İzi* katmanına, ölçüleri gri *Referans* katmanına koyun.
 5. **Kontrol edip çıktı alın.** *3D Montaj* sekmesinde parçayı inceleyin, ardından `Ctrl/⌘ + S` ile kaydedip *Dışa Aktar* menüsünden PDF/DXF/STL seçin.
 
 ::: warning
-*Referans / Ölçü* katmanı çıktılara dahil edilmez. Ölçü çizgilerini kesim katmanında bırakırsanız lazer dosyası istenmeyen kesimler içerir. Katmanları ayırmak için [Temel Çizim Araçları](./../drawing/basics.md) sayfasındaki katman tablosunu kullanın.
+*Referans / Ölçü* katmanı çıktılara dahil edilmez. Ölçü çizgilerini kesim katmanında bırakırsanız lazer dosyası istenmeyen kesimler içerir. Katmanları ayırmak için [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics) sayfasındaki katman tablosunu kullanın.
 :::
 
 ## Çıktılar ve kullanım amaçları
@@ -92,9 +92,9 @@ PDF'yi yazdırırken **Gerçek boyut / 100 %** seçeneğini koruyun ve sayfadaki
 
 ## Sonraki adımlar
 
-- Uygulamanın bölümlerini tanımak için [Arayüz Turu](./interface-tour.md).
-- Tıklamalarla kalıp çizmeyi öğrenmek için [Temel Çizim Araçları](../drawing/basics.md).
-- Parçaları taşımak, çoğaltmak ve simetrilemek için [Düzenleme Komutları](./../drawing/editing.md).
+- Uygulamanın bölümlerini tanımak için [Arayüz Turu](https://www.saraccad.com/docs/getting-started/interface-tour).
+- Tıklamalarla kalıp çizmeyi öğrenmek için [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics).
+- Parçaları taşımak, çoğaltmak ve simetrilemek için [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing).
 
 
 ---
@@ -103,7 +103,7 @@ PDF'yi yazdırırken **Gerçek boyut / 100 %** seçeneğini koruyun ve sayfadaki
 
 Source: https://www.saraccad.com/docs/getting-started/interface-tour
 
-SaraçCAD açıldığında ekran beş ana bölgeye ayrılır: üst menü, sol panel, ortadaki 2D tuval, sağ panel ve alttaki komut satırı. Bu tur her bölgenin ne işe yaradığını ve bir çizim oturumunda hangi sırayla kullanıldığını anlatır. Uygulamanın genel amacı için [SaraçCAD Nedir?](./what-is-saraccad.md) sayfasını, hızlı başlangıç için [İlk Projeniz](./first-project.md) sayfasını okuyun.
+SaraçCAD açıldığında ekran beş ana bölgeye ayrılır: üst menü, sol panel, ortadaki 2D tuval, sağ panel ve alttaki komut satırı. Bu tur her bölgenin ne işe yaradığını ve bir çizim oturumunda hangi sırayla kullanıldığını anlatır. Uygulamanın genel amacı için [SaraçCAD Nedir?](https://www.saraccad.com/docs/getting-started/what-is-saraccad) sayfasını, hızlı başlangıç için [İlk Projeniz](https://www.saraccad.com/docs/getting-started/first-project) sayfasını okuyun.
 
 ## Ekranın beş bölgesi
 
@@ -126,7 +126,7 @@ Komut satırına odaklanmak için `Ctrl/⌘ + K` kullanın. Argument almayan kom
 1. **Yeni bir çizim açın.** Üst menüde *Dosya → Yeni Proje* veya `Ctrl/⌘ + N`.
 2. **Izgarayı ve snap'i gözlemleyin.** Tuvaldeki noktalar grid aralığına karşılık gelir. `G` ızgarayı, `K` nesne yakalamayı açıp kapatır. Varsayılan yakalama toleransı yaklaşık **8 ekran pikselidir**; yakınlaştırdığınızda mm cinsinden tolerans küçülür, ekrandaki his aynı kalır.
 3. **Bir araç seçin.** Sol panelde *Çizim* grubundan *Dikdörtgen*'i (`R`) tıklayın veya komut satırına `R` yazıp `Enter`'a basın.
-4. **Tuvalde çizin.** İlk köşeyi tıklayın, ikinci köşeyi tıklayın ya da komut satırına `90,55` yazın. Ayrıntılar için [Hassas Ölçü ve Snap Sistemi](../drawing/precision-and-snaps.md).
+4. **Tuvalde çizin.** İlk köşeyi tıklayın, ikinci köşeyi tıklayın ya da komut satırına `90,55` yazın. Ayrıntılar için [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps).
 5. **Sağ panelden katmanı değiştirin.** *Katman Yöneticisi*'nde aktif katmanı *Kesim Çizgisi* olarak bırakın; dikiş ve referans çizgilerini ayrı katmanlara taşıyın.
 6. **Görünümü kaydırın.** Fare tekerleği yakınlaştırır; orta tuş, sağ tuş veya `PAN` aracıyla görünüm kaydırılır. Boş tuvalde `Alt + sürükleme` de kaydırma yapar.
 7. **Kaydedin.** `Ctrl/⌘ + S` buluta öncelikli kaydeder; `Ctrl/⌘ + Shift + S` yerel `.sarac` dosyası olarak farklı kaydeder.
@@ -152,7 +152,7 @@ Bir katmanı kilitlediyseniz ve nesne "taşınamadı" uyarısı alıyorsanız ö
 
 ## Klavye kısayolları
 
-Aşağıdaki kısayollar çizim araçları dışındaki genel işlemleri kapsar. Araç kısayollarının tam listesi [Temel Çizim Araçları](../drawing/basics.md) sayfasındadır.
+Aşağıdaki kısayollar çizim araçları dışındaki genel işlemleri kapsar. Araç kısayollarının tam listesi [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics) sayfasındadır.
 
 | Kısayol | İşlev |
 | --- | --- |
@@ -199,7 +199,7 @@ Bu kılavuzda 85,6 × 54 mm kredi kartı ölçüsüne göre bir kartlık kalıb�
 
 <VideoTutorial videoId="" title="İlk proje: 5 dakikada kartlık kalıbı" />
 
-Ön koşul yoktur: uygulamayı açın ve boş bir çalışma alanıyla başlayın. Araçların ne işe yaradığını merak ediyorsanız [Arayüz Turu](./interface-tour.md) ve [Temel Çizim Araçları](../drawing/basics.md) sayfalarını takip edebilirsiniz.
+Ön koşul yoktur: uygulamayı açın ve boş bir çalışma alanıyla başlayın. Araçların ne işe yaradığını merak ediyorsanız [Arayüz Turu](https://www.saraccad.com/docs/getting-started/interface-tour) ve [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics) sayfalarını takip edebilirsiniz.
 
 ## Beş dakikalık çalışma planı
 
@@ -250,14 +250,14 @@ Varlık kütüphanesindeki ölçüler gerçek ürün ölçüleridir. Kredi kart�
 
 4. Değerleri değiştirdikten sonra tuvaldeki deliklerin yeniden dağıldığını gözlemleyin. Yumuşak yaylarda delikler **yay uzunluğuna göre**, sert köşelerde ise köşe optimizasyonuna göre yerleştirilir.
 
-Dikiş sisteminin ayrıntıları için [Temel Çizim Araçları](../drawing/basics.md) ve [Düzenleme Komutları](../drawing/editing.md) sayfalarına dönün.
+Dikiş sisteminin ayrıntıları için [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics) ve [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing) sayfalarına dönün.
 
 ## Adım 4 — 3D montajda kontrol
 
 1. Üst menüden **3D Montaj Görünümü**'ne geçin.
 2. Parçayı fare ile sürükleyerek döndürün; deri dokusu ve iplik rengi gerçek zamanlı güncellenir.
 3. Sağ panelden deri kalınlığını ve kat sırasını kontrol edin. Kartlık için ince vaketa (veg-tan) dokusu ve 1–1,2 mm kalınlık makul bir başlangıçtır.
-4. Gerekirse kapağı `MI` ile aynalayın veya `RO` ile döndürün; düzenleme adımları için [Düzenleme Komutları](../drawing/editing.md) sayfasına bakın.
+4. Gerekirse kapağı `MI` ile aynalayın veya `RO` ile döndürün; düzenleme adımları için [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing) sayfasına bakın.
 
 ::: tip
 3D görünümde parçalar 1:1 kilitlidir. Görseli sürükleyerek döndürmek geometriyi değiştirmez; ölçüleri daima 2D tuvaldeki komut satırıyla doğrulayın.
@@ -280,7 +280,7 @@ Artık elinizde dikiş delikleri hazır, gerçek ölçülü bir kartlık kalıb�
 
 Source: https://www.saraccad.com/docs/drawing/basics
 
-SaraçCAD'de çizim, sol paneldeki araç gruplarından veya komut satırından kısaltma yazılarak yapılır. Her aracın bir harf kodu vardır; iki harfli kodlar (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) 350 ms içinde art arda basılır. Bu sayfa araçları ve temel çizim akışını toplu olarak anlatır. Ölçü girişinin incelikleri için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md), nesneleri değiştirmek için [Düzenleme Komutları](./editing.md) sayfasına bakın.
+SaraçCAD'de çizim, sol paneldeki araç gruplarından veya komut satırından kısaltma yazılarak yapılır. Her aracın bir harf kodu vardır; iki harfli kodlar (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) 350 ms içinde art arda basılır. Bu sayfa araçları ve temel çizim akışını toplu olarak anlatır. Ölçü girişinin incelikleri için [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps), nesneleri değiştirmek için [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing) sayfasına bakın.
 
 ## Araç kümesi ve kısayollar
 
@@ -359,9 +359,9 @@ Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simges
 
 ## Sonraki adımlar
 
-- Sayısal giriş, `Tab` ile alan değiştirme ve snap öncelikleri: [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md).
-- Taşıma, çoğaltma, aynalama ve döndürme: [Düzenleme Komutları](./editing.md).
-- Uygulamayı ilk kez kullanıyorsanız: [Arayüz Turu](../getting-started/interface-tour.md).
+- Sayısal giriş, `Tab` ile alan değiştirme ve snap öncelikleri: [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps).
+- Taşıma, çoğaltma, aynalama ve döndürme: [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing).
+- Uygulamayı ilk kez kullanıyorsanız: [Arayüz Turu](https://www.saraccad.com/docs/getting-started/interface-tour).
 
 
 ---
@@ -370,7 +370,7 @@ Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simges
 
 Source: https://www.saraccad.com/docs/drawing/precision-and-snaps
 
-SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığınız sayılar** ve **fare imlecinin yakalandığı geometrik noktalar**. İkisini birlikte kullanarak kalıbı milimetre hassasiyetinde çizersiniz. Bu sayfa sayısal giriş biçimlerini, snap türlerini ve klavye ile hassas yerleştirmeyi ayrıntılı olarak anlatır. Araç listesi için [Temel Çizim Araçları](./basics.md), nesne değiştirme için [Düzenleme Komutları](./editing.md) sayfasına bakın.
+SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığınız sayılar** ve **fare imlecinin yakalandığı geometrik noktalar**. İkisini birlikte kullanarak kalıbı milimetre hassasiyetinde çizersiniz. Bu sayfa sayısal giriş biçimlerini, snap türlerini ve klavye ile hassas yerleştirmeyi ayrıntılı olarak anlatır. Araç listesi için [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics), nesne değiştirme için [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing) sayfasına bakın.
 
 ## Komut satırı ile sayısal giriş
 
@@ -457,9 +457,9 @@ Snap toleransı ekran pikseli cinsindendir. Çok fazla yakınlaştırıp küçü
 
 ## İlgili sayfalar
 
-- Tüm araçlar ve katmanlar: [Temel Çizim Araçları](./basics.md)
-- Taşıma, kopyalama ve aynalama: [Düzenleme Komutları](./editing.md)
-- Arayüzdeki snap ve grid düğmeleri: [Arayüz Turu](../getting-started/interface-tour.md)
+- Tüm araçlar ve katmanlar: [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics)
+- Taşıma, kopyalama ve aynalama: [Düzenleme Komutları](https://www.saraccad.com/docs/drawing/editing)
+- Arayüzdeki snap ve grid düğmeleri: [Arayüz Turu](https://www.saraccad.com/docs/getting-started/interface-tour)
 
 
 ---
@@ -468,7 +468,7 @@ Snap toleransı ekran pikseli cinsindendir. Çok fazla yakınlaştırıp küçü
 
 Source: https://www.saraccad.com/docs/drawing/editing
 
-Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](./basics.md), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md) sayfasına bakın.
+Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps) sayfasına bakın.
 
 <VideoTutorial videoId="" title="Düzenleme komutları: taşı, kopyala, aynala, döndür" />
 
@@ -586,9 +586,9 @@ Kilitli katmandaki nesneler taşınamaz ve silinemez. Komut satırında *Katman 
 
 ## İlgili sayfalar
 
-- Araç kısayollarının tamamı: [Temel Çizim Araçları](./basics.md)
-- Shift/Alt ve sayısal giriş ayrıntıları: [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md)
-- İlk kalıbınızı oluşturma: [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](../getting-started/first-project.md)
+- Araç kısayollarının tamamı: [Temel Çizim Araçları](https://www.saraccad.com/docs/drawing/basics)
+- Shift/Alt ve sayısal giriş ayrıntıları: [Hassas Ölçü ve Snap Sistemi](https://www.saraccad.com/docs/drawing/precision-and-snaps)
+- İlk kalıbınızı oluşturma: [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](https://www.saraccad.com/docs/getting-started/first-project)
 
 
 ---
@@ -668,8 +668,8 @@ Katmanlarla ilgili tipik bir iş akışı:
 1. `cut` katmanını etkinleştirin ve kapalı parça konturunu çizin.
 2. `crease` katmanına katlama eksenini, `glue` katmanına yapıştırma alanını ekleyin.
 3. `reference` katmanına 1:1 kart veya banknot şablonu yerleştirin; bu nesne kesilmez.
-4. `stitch` katmanında dikiş hattını çizin ve delikleri üretin; ayrıntı için [Parametrik Dikiş Motoru](../stitching/parametric-stitch.md) sayfasına bakın.
-5. Nesneleri [Blok ve Parça Yönetimi](./block-management.md) ile parçalara bağlayıp 3D montajda kat sırasını doğrulayın.
+4. `stitch` katmanında dikiş hattını çizin ve delikleri üretin; ayrıntı için [Parametrik Dikiş Motoru](https://www.saraccad.com/docs/stitching/parametric-stitch) sayfasına bakın.
+5. Nesneleri [Blok ve Parça Yönetimi](https://www.saraccad.com/docs/layers/block-management) ile parçalara bağlayıp 3D montajda kat sırasını doğrulayın.
 
 ## Sık yapılan hatalar
 
@@ -681,7 +681,7 @@ Katmanlarla ilgili tipik bir iş akışı:
 | Nesne taşınmıyor | Katman veya nesne kilitli | Kilit simgesine tıklayın |
 
 ::: tip
-Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) içindeki referans seçeneklerini kullanın.
+Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [Parametrik Kalıp Sihirbazı](https://www.saraccad.com/docs/stitching/wizard) içindeki referans seçeneklerini kullanın.
 :::
 
 
@@ -759,18 +759,18 @@ Delik sahipliği açık `parentId` üzerinden izlenir. Bir dikiş dizisinin sahi
 - Ortak kenarda kalan delikler dahil, komşu parçaya transfer edilmiş delikler eski parçada görünmez.
 - Parça taşınırken yalnızca kendi delikleri birlikte ötelenir.
 
-Detaylı aktarım kuralları için [Delik Aktarımı ve Varlıklar](../stitching/transfer-and-accessories.md) sayfasına bakın.
+Detaylı aktarım kuralları için [Delik Aktarımı ve Varlıklar](https://www.saraccad.com/docs/stitching/transfer-and-accessories) sayfasına bakın.
 
 ## Parçayı üretime hazırlama
 
 1. Konturun `cut` katmanında kapalı olduğunu doğrulayın.
 2. Blok kalınlığını gerçek deri kalınlığına (örneğin 1.2 mm veya 1.5 mm) ayarlayın.
 3. Sırça yönünü ve kat seviyesini 3D görünümde kontrol edin; gerekirse `+`/`-` ile kademeyi değiştirin.
-4. Dikiş dizilerini seçip adım aralığını ve uç tipini [Dikiş sekmesinde](../stitching/parametric-stitch.md) düzenleyin.
+4. Dikiş dizilerini seçip adım aralığını ve uç tipini [Dikiş sekmesinde](https://www.saraccad.com/docs/stitching/parametric-stitch) düzenleyin.
 5. 1:1 PDF, lazer DXF veya STL çıktısında parçaya özel delik izolasyonunu doğrulayın.
 
 ::: tip
-[Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile üretilen kartlık ve cüzdan kalıplarında blok adları, kat sırası ve sırça yönleri zaten otomatik ayarlanır; yine de kalınlıkları kendi derinizle eşleştirmeniz gerekir.
+[Parametrik Kalıp Sihirbazı](https://www.saraccad.com/docs/stitching/wizard) ile üretilen kartlık ve cüzdan kalıplarında blok adları, kat sırası ve sırça yönleri zaten otomatik ayarlanır; yine de kalınlıkları kendi derinizle eşleştirmeniz gerekir.
 :::
 
 
@@ -868,10 +868,10 @@ Dikiş delikleri `stitch` katmanında tutulur ve lazer kesim DXF'ine girmez; 1:1
 
 1. 3D görünüme geçin ve deliklerin parçayı gerçekten deldiğini kontrol edin.
 2. İplik rengini/kalınlığını dizi bazında ayarlayın; varsayılanlar Ekru `#F4EFE6` ve 0.5 mm'dir.
-3. Komşu parçada aynı delikleri kullanmanız gerekiyorsa [Delik Aktarımı ve Varlıklar](./transfer-and-accessories.md) adımlarını izleyin.
-4. Bir kavisin gerçek yay uzunluğunu düz şeride açıp kenarlara dikiş rayı eklemek için [Körük Açılımı (GU)](./gusset-unroll.md) araçlarını kullanın.
-5. Referans uzunluk ve delik sayısını yeni bir çizgiye/eğriye birebir kopyalamak için [Denk Dikiş (MD)](./match-stitch-length.md) aracını kullanın.
-6. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](./wizard.md) ile adım aralığını belirleyebilirsiniz.
+3. Komşu parçada aynı delikleri kullanmanız gerekiyorsa [Delik Aktarımı ve Varlıklar](https://www.saraccad.com/docs/stitching/transfer-and-accessories) adımlarını izleyin.
+4. Bir kavisin gerçek yay uzunluğunu düz şeride açıp kenarlara dikiş rayı eklemek için [Körük Açılımı (GU)](https://www.saraccad.com/docs/stitching/gusset-unroll) araçlarını kullanın.
+5. Referans uzunluk ve delik sayısını yeni bir çizgiye/eğriye birebir kopyalamak için [Denk Dikiş (MD)](https://www.saraccad.com/docs/stitching/match-stitch-length) aracını kullanın.
+6. Hazır bir cüzdan/kartlık kalıbında dikişleri baştan üretmek yerine [Parametrik Kalıp Sihirbazı](https://www.saraccad.com/docs/stitching/wizard) ile adım aralığını belirleyebilirsiniz.
 
 ::: warning
 Kilitli katman veya kilitli nesne üzerindeki dikiş dizileri düzenlenemez ve yeniden üretilemez. Önce kilidi açın.
@@ -939,7 +939,7 @@ Komut satırından `40` genişliği, `40,3` genişlik ve payı birlikte ayarlar.
 
 Tüm nesneler tek geri alma adımına yazılır ve ilk nesne seçilir. Durum çubuğu `N nesne körük açılımı olarak oluşturuldu · L mm` mesajını gösterir. Dikiş stilleri (uç tipi, delik boyutu, iplik rengi) araç anındaki varsayılanlardan alınır.
 
-İlgili araçlar: [Parametrik Dikiş](parametric-stitch.md) · [Denk Dikiş (MD)](match-stitch-length.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
+İlgili araçlar: [Parametrik Dikiş](https://www.saraccad.com/docs/stitching/parametric-stitch) · [Denk Dikiş (MD)](https://www.saraccad.com/docs/stitching/match-stitch-length) · [Aktarım ve Varlıklar](https://www.saraccad.com/docs/stitching/transfer-and-accessories)
 
 
 ---
@@ -990,7 +990,7 @@ Canlı önizleme doğru olarak görünür ve `L · N delik` etiketini taşır. M
 - Uç tipi, delik boyutu ve iplik rengi araç anındaki varsayılanlardan alınır.
 - Kaynak kilitliyse işlem reddedilir; üretim sonrası hedef temizlenir, açı ayarı korunur.
 
-İlgili araçlar: [Körük Açılımı (GU)](gusset-unroll.md) · [Parametrik Dikiş](parametric-stitch.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
+İlgili araçlar: [Körük Açılımı (GU)](https://www.saraccad.com/docs/stitching/gusset-unroll) · [Parametrik Dikiş](https://www.saraccad.com/docs/stitching/parametric-stitch) · [Aktarım ve Varlıklar](https://www.saraccad.com/docs/stitching/transfer-and-accessories)
 
 
 ---
@@ -1007,7 +1007,7 @@ Source: https://www.saraccad.com/docs/stitching/transfer-and-accessories
 
 Kaynak olarak doğrudan seçilmiş dikiş dizileri, kaynak hattı seçiliyse o hata bağlı tüm diziler kullanılır. Yalnızca blok seçilmişse o bloğun `reference` katmanında olmayan dikiş dizileri kaynak kabul edilir.
 
-1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](./parametric-stitch.md). Körük şeridi için [Körük Açılımı (GU)](./gusset-unroll.md), eş uzunlukta dikiş için [Denk Dikiş (MD)](./match-stitch-length.md) kaynak delikleri hazırlar.
+1. Üst parçada dikiş hattını çizin ve delik dizisini üretin; bkz. [Parametrik Dikiş Motoru](https://www.saraccad.com/docs/stitching/parametric-stitch). Körük şeridi için [Körük Açılımı (GU)](https://www.saraccad.com/docs/stitching/gusset-unroll), eş uzunlukta dikiş için [Denk Dikiş (MD)](https://www.saraccad.com/docs/stitching/match-stitch-length) kaynak delikleri hazırlar.
 2. Delik dizisini veya kaynak hattı seçin.
 3. Delikleri almasını istediğiniz alt parça bloklarını da seçime ekleyin.
 4. Üst menüde **Delikleri Alt Bloklara Transfer Et** komutunu çalıştırın, komut satırına `DT`, `TRF` veya `TRANSFER` yazın ya da **Delik Transferi (Alt Bloklara Aktar)** aracını kullanın. Klavye ile `D` ardından `T` (350 ms içinde) çalışır.
@@ -1164,12 +1164,12 @@ Dikiş yolları `stitch` katmanındaki polyline nesneleridir; her delik dizisi b
 
 ## Ürettikten sonra kontrol ve düzenleme
 
-1. [Katman Sistemi](../layers/layer-system.md) sayfasındaki yöntemle katman yöneticisini açın: kesim konturları `cut`, dikiş yolları ve delikler `stitch`, katlama izi varsa `crease` katmanındadır.
+1. [Katman Sistemi](https://www.saraccad.com/docs/layers/layer-system) sayfasındaki yöntemle katman yöneticisini açın: kesim konturları `cut`, dikiş yolları ve delikler `stitch`, katlama izi varsa `crease` katmanındadır.
 2. Dikiş deliklerini görmüyorsanız **Görünüm Ayarları** > **Dikiş deliklerini göster** seçeneğini açın.
-3. Bir bloğu veya deliğe tıklayın; [Parametrik Dikiş Motoru](./parametric-stitch.md) sayfasındaki adımlarla adım aralığını, uç tipini ve iplik görünümünü değiştirin.
+3. Bir bloğu veya deliğe tıklayın; [Parametrik Dikiş Motoru](https://www.saraccad.com/docs/stitching/parametric-stitch) sayfasındaki adımlarla adım aralığını, uç tipini ve iplik görünümünü değiştirin.
 4. Ortak dikiş hatlarındaki delikler zaten her parçada kendi kopyasıyla ve aynı koordinatta bulunur. Yeni bir parça eklemediyseniz ayrıca aktarım çalıştırmayın.
-5. Blok kalınlıklarını kullandığınız derinin gerçek kalınlığına ayarlayın; 3D görünümde kat sırasını ve sırça yönünü kontrol edin. Ayrıntılar [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasındadır.
-6. Yalnızca yeni bir parçaya aynı delikleri kopyalamanız gerekiyorsa [Delik Aktarımı ve Varlıklar](./transfer-and-accessories.md) adımlarını izleyin.
+5. Blok kalınlıklarını kullandığınız derinin gerçek kalınlığına ayarlayın; 3D görünümde kat sırasını ve sırça yönünü kontrol edin. Ayrıntılar [Blok ve Parça Yönetimi](https://www.saraccad.com/docs/layers/block-management) sayfasındadır.
+6. Yalnızca yeni bir parçaya aynı delikleri kopyalamanız gerekiyorsa [Delik Aktarımı ve Varlıklar](https://www.saraccad.com/docs/stitching/transfer-and-accessories) adımlarını izleyin.
 
 ::: tip
 Sihirbazın dikiş delikleri normal dizilerdir; `delik-transferi:` etiketi veya `aligned` işareti taşımaz. Kaynak hattı değişirse `S` ile yeniden üretilebilirler.
@@ -1272,7 +1272,7 @@ Sol üstteki yardımcı şeritte **Yatay / Dik Vitrin** duruşu, **Patlatılmı�
 3. **mm / oz** etiketli düğmeyle her katın taban yüksekliğini mm (veya arayüz birimi) olarak gösterin.
 4. **Dik Vitrin** seçeneğiyle parçayı vitrin duruşunda, **Yatay** seçeneğiyle normal çalışma düzleminde görüntüleyin.
 
-![Patlatılmış montaj görünümü](/images/exploded-view.png)
+![Patlatılmış montaj görünümü](https://www.saraccad.com/docs/images/exploded-view.png)
 
 | Görünüm | Neyi denetler |
 | --- | --- |
@@ -1282,7 +1282,7 @@ Sol üstteki yardımcı şeritte **Yatay / Dik Vitrin** duruşu, **Patlatılmı�
 | Dik Vitrin | Dikey sunum / kompozisyon |
 
 ::: warning
-X-Ray bir denetim görünümüdür; geometriyi değiştirmez. Deliklerin farklı renkte görünmesi hizalama sorununa işaret edebilir; delikleri [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfasındaki kurallarla yeniden hizalayın.
+X-Ray bir denetim görünümüdür; geometriyi değiştirmez. Deliklerin farklı renkte görünmesi hizalama sorununa işaret edebilir; delikleri [Delik Aktarımı](https://www.saraccad.com/docs/stitching/transfer-and-accessories) sayfasındaki kurallarla yeniden hizalayın.
 :::
 
 ## Dokular, iplik ve kat sırası
@@ -1308,9 +1308,9 @@ Kenar tutamaçları yaklaşık `4.5 mm` toleransla paralel kenarlara yapışır.
 ## PNG render ve üretim çıktıları
 
 1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render Pro planda **2K (2560 × 1440)**, Pro Max planda **4K (3840 × 2160)** ile sınırlıdır; Misafir ve Ücretsiz planlarda kapalıdır ve düğme plan penceresini açar.
-2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](./guide-and-bom.md) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
-3. Üretim için ölçeği [1:1 PDF](../export/pdf-1to1.md), lazer için [DXF](../export/dxf-laser.md), yazıcı şablonu için [STL](../export/stl-3dprint.md) çıktısını alın.
-4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasına dönün.
+2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](https://www.saraccad.com/docs/3d/guide-and-bom) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
+3. Üretim için ölçeği [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1), lazer için [DXF](https://www.saraccad.com/docs/export/dxf-laser), yazıcı şablonu için [STL](https://www.saraccad.com/docs/export/stl-3dprint) çıktısını alın.
+4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](https://www.saraccad.com/docs/layers/block-management) sayfasına dönün.
 
 ::: warning
 PNG render yalnızca görsel çıktıdır; kesim veya yazdırma ölçüsü yerine geçmez. Baskı ölçeğini her zaman PDF'teki L-cetvel ile doğrulayın.
@@ -1363,7 +1363,7 @@ Parça kartının üstündeki **Parça görünüm ayarları** menüsünden **Dik
 Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kendi konturları içinde (kenar toleransı dahil) filtrelenir; komşu parçaya transfer edilmiş delikler kaynak parçanın şablonunda görünmez. Bu sayede karşılıklı dikişlerde delikler iki parçada tekrar çizilmez.
 
 ::: warning
-2D çizimde kapalı kontur yoksa **Parça Havuzu** boş kalır. Önce kesim katmanında kapalı bir şekil çizin ve `Ctrl/⌘ + G` ile blok oluşturun. Ayrıntılar için [Blok Yönetimi](../layers/block-management.md) sayfasına bakın.
+2D çizimde kapalı kontur yoksa **Parça Havuzu** boş kalır. Önce kesim katmanında kapalı bir şekil çizin ve `Ctrl/⌘ + G` ile blok oluşturun. Ayrıntılar için [Blok Yönetimi](https://www.saraccad.com/docs/layers/block-management) sayfasına bakın.
 :::
 
 ## BOM tablosunu düzenleme
@@ -1380,7 +1380,7 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 4. Kutuyu yeniden boyutlandırdığınızda yazı boyutu, satır aralığı ve kenarlıklar birlikte ölçeklenir; içerik kırpılmaz.
 
 ::: tip
-BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasındaki yeniden üretme adımlarını uygulayın.
+BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](https://www.saraccad.com/docs/stitching/parametric-stitch) sayfasındaki yeniden üretme adımlarını uygulayın.
 :::
 
 ### Otomatik donanım adetleri
@@ -1414,7 +1414,7 @@ Sol üstteki araç paleti **Seç / Taşı**, **Metin**, **Adım numarası**, **O
 3. **Metin** aracıyla açıklama ekleyin.
 4. **Kılavuzu PDF Olarak İndir** düğmesiyle tüm sayfaları PDF'e aktarın. Kılavuzu ücretsiz hazırlayıp önizleyebilirsiniz; PDF indirmek Pro planı gerektirir.
 
-![Montaj kılavuzu ve BOM görünümü](/images/guide-bom.png)
+![Montaj kılavuzu ve BOM görünümü](https://www.saraccad.com/docs/images/guide-bom.png)
 
 ::: warning
 Parça blokları 1:1 kilitlidir; sayfada küçültüp büyütmek ölçüyü değiştirmez. Baskıda **Gerçek boyut / 100%** seçin ve sayfadaki ölçek kutusunu cetvelle doğrulayın.
@@ -1425,7 +1425,7 @@ Parça blokları 1:1 kilitlidir; sayfada küçültüp büyütmek ölçüyü değ
 1. Her parçanın doğru sayfada ve sayfa sınırları içinde olduğunu kontrol edin.
 2. Dikiş deliklerinin yalnızca ilgili parçada göründüğünü doğrulayın.
 3. BOM satırlarının ad, adet ve kalınlık değerlerini gerçek malzemeyle karşılaştırın.
-4. Kılavuz PDF'ini yazdırıp `50 mm` ölçek kutusunu ölçün; ardından [1:1 PDF](../export/pdf-1to1.md) çıktısıyla aynı ölçek kontrolünü tekrarlayın.
+4. Kılavuz PDF'ini yazdırıp `50 mm` ölçek kutusunu ölçün; ardından [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1) çıktısıyla aynı ölçek kontrolünü tekrarlayın.
 
 
 ---
@@ -1487,7 +1487,7 @@ L-cetvel sayfanın sağ alt marjinine oturur; kollar soldan ve yukarıdan köşe
 3. İnç arayüzünde aynı cetvel `2"` uzunluğunda ve `0.5"` aralıklıdır.
 4. Ölçüm `50 mm` (veya `2"`) değilse yazdırma ayarını değiştirip yeniden yazdırın; PDF dosyasını ölçeklemeyin.
 
-![PDF dışa aktarma iletişim kutusu](/images/export-dialog.png)
+![PDF dışa aktarma iletişim kutusu](https://www.saraccad.com/docs/images/export-dialog.png)
 
 ::: tip
 Her sayfada L-cetvel bulunur. Çok sayfalı bir kalıpta yalnızca ilk sayfayı değil, birleştiğiniz her sayfayı ayrı ayrı ölçün.
@@ -1498,9 +1498,9 @@ Her sayfada L-cetvel bulunur. Çok sayfalı bir kalıpta yalnızca ilk sayfayı 
 | Çıktı | Birim / ölçek | Kullanım |
 | --- | --- | --- |
 | PDF | `1 mm = 1 mm`, sayfa L-cetveli | Yazdırıp elle kesim / şablon kontrolü |
-| [Lazer Kesim DXF](./dxf-laser.md) | `$INSUNITS = 4` (mm) veya `1` (inç) | Lazer/CNC kesim |
-| [3D Yazıcı STL](./stl-3dprint.md) | mm, Z-up, taban `z=0` | Baskı şablonu / delik testi |
-| [Montaj Kılavuzu](../3d/guide-and-bom.md) | A4 / Letter, parçalar 1:1 | Adım adım montaj ve BOM |
+| [Lazer Kesim DXF](https://www.saraccad.com/docs/export/dxf-laser) | `$INSUNITS = 4` (mm) veya `1` (inç) | Lazer/CNC kesim |
+| [3D Yazıcı STL](https://www.saraccad.com/docs/export/stl-3dprint) | mm, Z-up, taban `z=0` | Baskı şablonu / delik testi |
+| [Montaj Kılavuzu](https://www.saraccad.com/docs/3d/guide-and-bom) | A4 / Letter, parçalar 1:1 | Adım adım montaj ve BOM |
 
 ::: warning
 Görseller SVG/PDF çıktısına gerçek konum ve mm ölçüsüyle aktarılır; DXF raster tutmadığından görseller DXF'e girmez. Referans katmanındaki görseller üretim çıktılarına dahil edilmez.
@@ -1567,7 +1567,7 @@ Dikiş delikleri kesim lazeri için değildir. Üretici yazılımınızda yalnı
 | Kesim hattı yok | Yanlış katman görünürlüğü | `CUT` katmanını açın |
 
 ::: tip
-DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `$INSUNITS` değeri önerilen birim olarak gelir, siz yine de onaylayabilirsiniz. Ayrıntılar için [İçe Aktarma ve Dosya Uyumluluğu](./import-formats.md) sayfasına bakın.
+DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `$INSUNITS` değeri önerilen birim olarak gelir, siz yine de onaylayabilirsiniz. Ayrıntılar için [İçe Aktarma ve Dosya Uyumluluğu](https://www.saraccad.com/docs/export/import-formats) sayfasına bakın.
 :::
 
 ## Üretim öncesi son kontrol
@@ -1575,8 +1575,8 @@ DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `
 1. `CUT` katmanının kapalı ve tek parça konturlar içerdiğini doğrulayın.
 2. Dikiş deliklerinin `STITCH_HOLES` katmanında ayrı olduğunu kontrol edin.
 3. İç içe kesiklerin (`cutsHole`) doğru parçada açıldığını 3D montajda görün.
-4. [1:1 PDF](./pdf-1to1.md) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
-5. Detaylı parça/delik sahipliği için [Blok Yönetimi](../layers/block-management.md) sayfasına dönün.
+4. [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
+5. Detaylı parça/delik sahipliği için [Blok Yönetimi](https://www.saraccad.com/docs/layers/block-management) sayfasına dönün.
 
 ::: tip
 Referans katmanı varsayılan olarak DXF'e girmez. Kart/banknot şablonu gibi referans çizgilerini kesim dosyasına da isterseniz, dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusunu işaretleyin: bu varlıklar `REFERENCE` katmanında, gri (renk 8) çizgi olarak eklenir.
@@ -1637,7 +1637,7 @@ Source: https://www.saraccad.com/docs/export/stl-3dprint
 Delik çapını yazıcınızın çözünürlüğüne göre ayarlayın. `1 mm` altı delikler çoğu nozzle/filament kombinasyonunda kapanır; şablonu önce küçük bir test parçasıyla yazdırın.
 :::
 
-![Parametrik kalıp sihirbazı ile hazırlanan parçalar](/images/wizard.png)
+![Parametrik kalıp sihirbazı ile hazırlanan parçalar](https://www.saraccad.com/docs/images/wizard.png)
 
 ## Parça izolasyonu ve yerleşim
 
@@ -1647,7 +1647,7 @@ Delik çapını yazıcınızın çözünürlüğüne göre ayarlayın. `1 mm` al
 4. Parçalar satır genişliği `220 mm`'yi aşacak şekilde dizilmez; yeni satıra geçilir ve satırlar arası `10 mm` boşluk bırakılır.
 
 ::: tip
-Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geçerlidir. Kuralların arka planı için [Blok ve Parça Yönetimi](../layers/block-management.md) ve [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfalarına bakın.
+Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geçerlidir. Kuralların arka planı için [Blok ve Parça Yönetimi](https://www.saraccad.com/docs/layers/block-management) ve [Delik Aktarımı](https://www.saraccad.com/docs/stitching/transfer-and-accessories) sayfalarına bakın.
 :::
 
 ## Slicer kontrol listesi
@@ -1655,8 +1655,8 @@ Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geç
 1. STL dosyasını slicer'da açın; birim **mm**, taban **`z = 0`**, yön **Z-up** olmalı.
 2. Toplam boyutları önizlemedeki `G × Y × K` bilgisiyle karşılaştırın.
 3. Delik sayısını ve çapını kontrol edin; delikler kapanmışsa çapı artırın veya duvar kalınlığını değiştirin.
-4. Gerekirse [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile kartlık/cüzdan şablonu üretip aynı STL ayarlarını uygulayın.
-5. Gerçek kesim şablonu için [1:1 PDF](./pdf-1to1.md) veya [Lazer DXF](./dxf-laser.md) çıktısını kullanın; STL yalnızca yazıcı şablonudur.
+4. Gerekirse [Parametrik Kalıp Sihirbazı](https://www.saraccad.com/docs/stitching/wizard) ile kartlık/cüzdan şablonu üretip aynı STL ayarlarını uygulayın.
+5. Gerçek kesim şablonu için [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1) veya [Lazer DXF](https://www.saraccad.com/docs/export/dxf-laser) çıktısını kullanın; STL yalnızca yazıcı şablonudur.
 
 ::: warning
 STL, deri kesim dosyası yerine geçmez. Şablonu yazdırıp kenarlarını ölçtükten sonra nihai kalıbı PDF/DXF'den üretin.
@@ -1735,18 +1735,18 @@ DXF raster görsel taşımaz. PNG/JPG/SVG görseller DXF'e aktarılmaz; referans
 Geçersiz JSON, hatalı `file_type`, eksik `shapes` dizisi, desteklenen geometri bulunmaması veya `20 MB` üstü dosya açıkça hata verir. Uyarıları okuyun; özellikle kopuk `S_HOLE` zincirleri bağımsız delik olarak korunur ve elle hizalanması gerekebilir.
 :::
 
-![Parametrik şablon önizlemesi](/images/wizard.png)
+![Parametrik şablon önizlemesi](https://www.saraccad.com/docs/images/wizard.png)
 
 ## Uyumluluk ve sonraki adımlar
 
 1. İçe aktarılan geometriyi 2D tuvalde ölçün; mm esaslı çalışma alanında `1 mm = 1 mm` korunur.
-2. Parçaları bloklayıp kalınlık/kat sırasını ayarlayın; ardından [3D Montaj](../3d/assembly-scene.md) sahnesinde kontrol edin.
-3. Lazer için [DXF](./dxf-laser.md), baskı için [PDF](./pdf-1to1.md), yazıcı şablonu için [STL](./stl-3dprint.md) çıktısını alın.
-4. Sık kullanılan ölçüler için [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile şablon üretebilirsiniz.
-5. Proje dosyasını `.sarac` olarak indirip yedekleyin; bulut tarafı için [Bulut Projeler ve Paylaşım](../cloud/projects-and-sharing.md) sayfasına bakın.
+2. Parçaları bloklayıp kalınlık/kat sırasını ayarlayın; ardından [3D Montaj](https://www.saraccad.com/docs/3d/assembly-scene) sahnesinde kontrol edin.
+3. Lazer için [DXF](https://www.saraccad.com/docs/export/dxf-laser), baskı için [PDF](https://www.saraccad.com/docs/export/pdf-1to1), yazıcı şablonu için [STL](https://www.saraccad.com/docs/export/stl-3dprint) çıktısını alın.
+4. Sık kullanılan ölçüler için [Parametrik Kalıp Sihirbazı](https://www.saraccad.com/docs/stitching/wizard) ile şablon üretebilirsiniz.
+5. Proje dosyasını `.sarac` olarak indirip yedekleyin; bulut tarafı için [Bulut Projeler ve Paylaşım](https://www.saraccad.com/docs/cloud/projects-and-sharing) sayfasına bakın.
 
 ::: tip
-İçe aktarma sonrası delikler farklı parçalarda görünüyorsa delik sahipliği kurallarını [Blok Yönetimi](../layers/block-management.md) ve [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfalarından kontrol edin.
+İçe aktarma sonrası delikler farklı parçalarda görünüyorsa delik sahipliği kurallarını [Blok Yönetimi](https://www.saraccad.com/docs/layers/block-management) ve [Delik Aktarımı](https://www.saraccad.com/docs/stitching/transfer-and-accessories) sayfalarından kontrol edin.
 :::
 
 
@@ -1758,11 +1758,11 @@ Source: https://www.saraccad.com/docs/cloud/pricing-and-plans
 
 # Abonelik Planları ve Fiyatlandırma
 
-SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Pro $5/ay**, **Pro Max $9/ay**.
+SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Pro $9/ay**, **Pro Max $19/ay**.
 
 ## Plan karşılaştırması
 
-| Özellik | Misafir | Ücretsiz | Pro ($5/ay) | Pro Max ($9/ay) |
+| Özellik | Misafir | Ücretsiz | Pro ($9/ay) | Pro Max ($19/ay) |
 | --- | --- | --- | --- | --- |
 | Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
 | PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |
@@ -1784,7 +1784,7 @@ E-posta ile üye girişi yapmış tüm kullanıcılar STL indirebilir. Ücretsiz
 
 ## MCP entegrasyonu
 
-MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](/cloud/mcp) sayfasına bakın.
+MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max** planında açıktır. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; endpoint istekleri `403 Forbidden` ile reddedilir. Kurulum ve güvenlik kuralları için [MCP Entegrasyonu](https://www.saraccad.com/docs/cloud/mcp) sayfasına bakın.
 
 ## Abonelik talebi
 
@@ -1798,7 +1798,7 @@ MCP (Claude Desktop, Claude Code, Cursor, OpenCode) erişimi **yalnızca Pro Max
 Source: https://www.saraccad.com/docs/cloud/mcp
 
 ::: tip Yalnızca Pro Max
-MCP entegrasyonu yalnızca Pro Max abonelik paketinde kullanılabilir. Ücretsiz ve standart Pro hesapları MCP isteklerinde ve API anahtarı oluştururken `403 Forbidden` yanıtı alır. Planlar için [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasına bakın.
+MCP entegrasyonu yalnızca Pro Max abonelik paketinde kullanılabilir. Ücretsiz ve standart Pro hesapları MCP isteklerinde ve API anahtarı oluştururken `403 Forbidden` yanıtı alır. Planlar için [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasına bakın.
 :::
 
 # MCP Entegrasyonu (Claude ve Cursor)
@@ -1857,7 +1857,7 @@ claude mcp add --transport http saraccad https://www.saraccad.com/api/mcp \
 
 `list_projects`, `get_project`, `get_project_summary`, `validate_project`, `render_preview`, `create_wallet_pattern`, `create_bag_pattern`, `build_custom_pattern`, `get_leathercraft_standards`, `clone_and_modify_project`, `update_project`, `set_project_settings` ve `delete_project`.
 
-Ayrıntılar ve plan karşılaştırması için [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasına bakın.
+Ayrıntılar ve plan karşılaştırması için [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasına bakın.
 
 
 ---
@@ -1940,7 +1940,7 @@ Aynı proje/e-posta çifti yeniden eklendiğinde kayıt güncellenir (upsert); y
 
 ## Topluluk, kota ve yedekleme
 
-Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($5/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($9/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
+Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($9/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($19/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasındadır.
 
 1. **Topluluk Projeleri** sekmesinde proje, açıklama, kategori veya üreticiye göre arama yapın.
 2. Sıralama ve kategori filtrelerini kullanın; kartlar küçük resim, başlık ve sahip bilgisi gösterir.
@@ -1954,9 +1954,9 @@ Paylaşım işlemleri giriş ve Supabase yapılandırması gerektirir. Yapıland
 
 ## İlgili sayfalar
 
-- [Klavye Kısayolları](./shortcuts.md) — dosya ve paylaşım kısayollarının tam listesi.
-- [Sıkça Sorulan Sorular](./faq.md) — ücretsiz plan, salt-okunur kopya ve biçim soruları.
-- [İçe Aktarma ve Dosya Uyumluluğu](../export/import-formats.md) — `.sarac` ve diğer dosya biçimleri.
+- [Klavye Kısayolları](https://www.saraccad.com/docs/cloud/shortcuts) — dosya ve paylaşım kısayollarının tam listesi.
+- [Sıkça Sorulan Sorular](https://www.saraccad.com/docs/cloud/faq) — ücretsiz plan, salt-okunur kopya ve biçim soruları.
+- [İçe Aktarma ve Dosya Uyumluluğu](https://www.saraccad.com/docs/export/import-formats) — `.sarac` ve diğer dosya biçimleri.
 
 
 ---
@@ -1989,7 +1989,7 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | `Enter` | Aktif çizimi tamamla |
 
 ::: tip
-`Ctrl/⌘ + S` kayıtlı bulut projesini anında günceller; proje yoksa veya giriş yapılmadıysa ilgili pencere açılır. Ayrıntılar için [Bulut Projeler](./projects-and-sharing.md) sayfasına bakın.
+`Ctrl/⌘ + S` kayıtlı bulut projesini anında günceller; proje yoksa veya giriş yapılmadıysa ilgili pencere açılır. Ayrıntılar için [Bulut Projeler](https://www.saraccad.com/docs/cloud/projects-and-sharing) sayfasına bakın.
 :::
 
 ## Araç kısayolları
@@ -2049,7 +2049,7 @@ Komut satırı (`Ctrl/⌘ + K`) çizim sırasında ölçü girişi için de kull
 | `DT` | Dikişleri hedef parçaya transfer et |
 | `S` (seçili dizi) | Dikiş dizisini yeniden üret |
 
-Dikiş parametreleri, köşe algılama ve yeniden üretme kuralları için [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasına bakın.
+Dikiş parametreleri, köşe algılama ve yeniden üretme kuralları için [Parametrik Dikiş](https://www.saraccad.com/docs/stitching/parametric-stitch) sayfasına bakın.
 
 ::: tip
 `Alt` ile snap atlama, `Shift` ile eksende kilitli taşıma teknik çizim ölçüsünde kullanılır. Yakalama toleransı sabit mm değil, yaklaşık `8 ekran pikselidir`.
@@ -2073,7 +2073,7 @@ Bu kısayollar yalnızca **3D Montaj** çalışma alanında, metin alanı odakl�
 | `-` / `_` | Seçili parçaları bir kat aşağı al |
 | `Shift` + sürükleme | Eksen kilitli 3D taşıma |
 
-Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sahnesi](../3d/assembly-scene.md) sayfasına bakın.
+Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sahnesi](https://www.saraccad.com/docs/3d/assembly-scene) sayfasına bakın.
 
 ## Montaj kılavuzu kısayolları
 
@@ -2082,7 +2082,7 @@ Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sa
 | `V` / `Esc` | Seç / Taşı aracına döner |
 | `#` veya `Shift + 3` | Adım numarası aracını açar |
 
-Kılavuzda parçalar 1:1 kilitlidir; araçlar ve BOM düzeni için [Montaj Kılavuzu ve BOM](../3d/guide-and-bom.md) sayfasını izleyin.
+Kılavuzda parçalar 1:1 kilitlidir; araçlar ve BOM düzeni için [Montaj Kılavuzu ve BOM](https://www.saraccad.com/docs/3d/guide-and-bom) sayfasını izleyin.
 
 ::: warning
 Kısayollar input, textarea veya düzenlenebilir alan odaktayken çalışmaz. Komut satırına yazarken `Esc` düzenlemeyi bırakır ve seçim aracına döner.
@@ -2103,11 +2103,11 @@ Bu sayfa SaraçCAD kullanıcılarının en sık sorduğu soruları özetler. Ayr
 
 ### SaraçCAD ücretsiz mi? Verilerim tarayıcıda mı kalıyor?
 
-SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($5/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($9/ay)** 4K PNG, tamamen sınırsız bulut kotası ve MCP entegrasyonunu ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
+SaraçCAD tarayıcıda çalışan, **local-first** bir çalışma alanıdır. Geometri mm cinsinden yerel olarak tutulur; bulut kaydı isteğe bağlıdır. Ücretsiz plan A4/A3 filigranlı PDF, SaraçCAD damgalı STL ve **1 özel + 10 açık** proje kotasını içerir. **Pro ($9/ay)** 2K PNG, DXF, montaj kılavuzu PDF'i, filigransız markalı PDF ve **50 özel + sınırsız açık** proje sunar. **Pro Max ($19/ay)** 4K PNG, tamamen sınırsız bulut kotası ve MCP entegrasyonunu ekler. Ayrıntılar [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfasındadır.
 
 ### MCP'yi hangi planlarda kullanabilirim?
 
-MCP entegrasyonu **yalnızca Pro Max** planında kullanılabilir. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; MCP istekleri `403 Forbidden` ile reddedilir. Kurulum için [MCP Entegrasyonu](./mcp.md) sayfasına bakın.
+MCP entegrasyonu **yalnızca Pro Max** planında kullanılabilir. Ücretsiz ve standart Pro hesapları API anahtarı oluşturamaz; MCP istekleri `403 Forbidden` ile reddedilir. Kurulum için [MCP Entegrasyonu](https://www.saraccad.com/docs/cloud/mcp) sayfasına bakın.
 
 ### Çalışmamı nasıl yedeklerim?
 
@@ -2118,26 +2118,26 @@ MCP entegrasyonu **yalnızca Pro Max** planında kullanılabilir. Ücretsiz ve s
 Ücretsiz plan **1 özel + 10 herkese açık** proje sınırına sahiptir. Kotaya ulaştığınızda çalışmanızı `.sarac` olarak indirebilirsiniz.
 
 ::: tip
-Misafir olarak çizim yapabilirsiniz; bulut kayıt için üyelik, DXF için Pro planı gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](./projects-and-sharing.md) ve [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfalarındadır.
+Misafir olarak çizim yapabilirsiniz; bulut kayıt için üyelik, DXF için Pro planı gerekir. Planlar ve paylaşım ayrıntıları [Bulut Projeler ve Paylaşım](https://www.saraccad.com/docs/cloud/projects-and-sharing) ve [Abonelik Planları ve Fiyatlandırma](https://www.saraccad.com/docs/cloud/pricing-and-plans) sayfalarındadır.
 :::
 
 ## Ölçek, çıktı ve dosyalar
 
 ### 1:1 PDF çıktısını nasıl doğrularım?
 
-PDF'i görüntüleyicide **Gerçek boyut / 100%** ile yazdırın, **Sığdır** seçeneğini kullanmayın. Sağ alt köşedeki L-cetvel metrikte `50 mm` (aralıklar `10 mm`), inçte `2"` (aralıklar `0.5"`). Çok sayfalı çıktıda sayfalar `20 mm` örtüşür. Ayrıntılar: [1:1 PDF](../export/pdf-1to1.md).
+PDF'i görüntüleyicide **Gerçek boyut / 100%** ile yazdırın, **Sığdır** seçeneğini kullanmayın. Sağ alt köşedeki L-cetvel metrikte `50 mm` (aralıklar `10 mm`), inçte `2"` (aralıklar `0.5"`). Çok sayfalı çıktıda sayfalar `20 mm` örtüşür. Ayrıntılar: [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1).
 
 ### DXF hangi birimi kullanıyor?
 
-Varsayılan olarak mm (`$INSUNITS = 4`, `$MEASUREMENT = 1`). İnç seçilirse koordinatlar `25.4`'e bölünür ve `$INSUNITS = 1` yazılır. Lazer yazılımında aynı birimi seçin; ölçek karesi (`50 × 50 mm` veya `2″ × 2″`) kontrolü sağlar. Ayrıntılar: [Lazer DXF](../export/dxf-laser.md).
+Varsayılan olarak mm (`$INSUNITS = 4`, `$MEASUREMENT = 1`). İnç seçilirse koordinatlar `25.4`'e bölünür ve `$INSUNITS = 1` yazılır. Lazer yazılımında aynı birimi seçin; ölçek karesi (`50 × 50 mm` veya `2″ × 2″`) kontrolü sağlar. Ayrıntılar: [Lazer DXF](https://www.saraccad.com/docs/export/dxf-laser).
 
 ### Hangi dosyaları içe aktarabilirim?
 
-`PNG`, `JPG/JPEG`, `SVG`, `DXF`, `LeathercraftCAD (.lcc)` ve kendi `.sarac` projeniz. Görsel ve LCC/DXF sınırları sırasıyla `8 MB` ve `20 MB`'dır. LCC `1.8.0–2.5.6` sürümlerini destekler. Ayrıntılar: [İçe Aktarma](../export/import-formats.md).
+`PNG`, `JPG/JPEG`, `SVG`, `DXF`, `LeathercraftCAD (.lcc)` ve kendi `.sarac` projeniz. Görsel ve LCC/DXF sınırları sırasıyla `8 MB` ve `20 MB`'dır. LCC `1.8.0–2.5.6` sürümlerini destekler. Ayrıntılar: [İçe Aktarma](https://www.saraccad.com/docs/export/import-formats).
 
 ### STL bir kesim dosyası mı?
 
-Hayır. STL, 3D yazıcı için şablon dosyasıdır: mm, binary, Z-up, taban `z=0`. Kalıbın kesimi için PDF veya DXF kullanın. Ayrıntılar: [3D Yazıcı STL](../export/stl-3dprint.md).
+Hayır. STL, 3D yazıcı için şablon dosyasıdır: mm, binary, Z-up, taban `z=0`. Kalıbın kesimi için PDF veya DXF kullanın. Ayrıntılar: [3D Yazıcı STL](https://www.saraccad.com/docs/export/stl-3dprint).
 
 ### Görseller DXF'e neden girmez?
 
@@ -2151,11 +2151,11 @@ PDF'de yanlış ölçüm görüyorsanız sorun genellikle yazdırma iletişim ku
 
 ### 3D sahne neden boş?
 
-3D parça için `cut` katmanında **kapalı** bir kontur ve tercihen bir blok gerekir. Açık çizgiler extrude edilmez. Blok kalınlığını ve kat seviyesini sağ panelden kontrol edin. Ayrıntılar: [3D Montaj Sahnesi](../3d/assembly-scene.md).
+3D parça için `cut` katmanında **kapalı** bir kontur ve tercihen bir blok gerekir. Açık çizgiler extrude edilmez. Blok kalınlığını ve kat seviyesini sağ panelden kontrol edin. Ayrıntılar: [3D Montaj Sahnesi](https://www.saraccad.com/docs/3d/assembly-scene).
 
 ### Dikiş delikleri neden yanlış parçada görünüyor?
 
-Her dikiş dizisinin tek bir sahibi vardır (`parentId` veya kaynak hattın bloğu). Transfer edilmiş diziler hedef parçaya aittir; kaynak parçada görünmez. Kenardaki delikler tolerans dahilinde kendi konturuna atanır. Ayrıntılar: [Blok Yönetimi](../layers/block-management.md) ve [Delik Aktarımı](../stitching/transfer-and-accessories.md).
+Her dikiş dizisinin tek bir sahibi vardır (`parentId` veya kaynak hattın bloğu). Transfer edilmiş diziler hedef parçaya aittir; kaynak parçada görünmez. Kenardaki delikler tolerans dahilinde kendi konturuna atanır. Ayrıntılar: [Blok Yönetimi](https://www.saraccad.com/docs/layers/block-management) ve [Delik Aktarımı](https://www.saraccad.com/docs/stitching/transfer-and-accessories).
 
 ### X-Ray ne işe yarar?
 
@@ -2169,7 +2169,7 @@ Hayır. `?project=<id>` ve `/p/<id>` bağlantıları salt okunur açılır. Düz
 
 ### E-posta daveti nasıl çalışır?
 
-Kayıtlı üyelere paylaşım hemen eşleşir; kayıtlı olmayan adreslere davet gönderilir/kuyruğa alınır ve paylaşım kaydı hemen oluşur. Yetki **Yalnızca Görüntüleme** veya **Düzenleyebilir** olabilir; listeden değiştirilebilir veya kaldırılabilir. Ayrıntılar: [Bulut Projeler](./projects-and-sharing.md).
+Kayıtlı üyelere paylaşım hemen eşleşir; kayıtlı olmayan adreslere davet gönderilir/kuyruğa alınır ve paylaşım kaydı hemen oluşur. Yetki **Yalnızca Görüntüleme** veya **Düzenleyebilir** olabilir; listeden değiştirilebilir veya kaldırılabilir. Ayrıntılar: [Bulut Projeler](https://www.saraccad.com/docs/cloud/projects-and-sharing).
 
 ::: tip
 Hassas müşteri kalıplarını herkese açık link yerine e-posta davetiyle paylaşın. Salt-okunur projeler doğrudan kaydedilemez; kopyalama gerekir.
@@ -2179,7 +2179,7 @@ Hassas müşteri kalıplarını herkese açık link yerine e-posta davetiyle pay
 
 ### Komut satırına nasıl odaklanırım?
 
-`Ctrl/⌘ + K` ile komut satırına geçin. Aktif çizimde sayı tuşları otomatik olarak ölçü girişini komut satırına yönlendirir. Tam liste: [Klavye Kısayolları](./shortcuts.md).
+`Ctrl/⌘ + K` ile komut satırına geçin. Aktif çizimde sayı tuşları otomatik olarak ölçü girişini komut satırına yönlendirir. Tam liste: [Klavye Kısayolları](https://www.saraccad.com/docs/cloud/shortcuts).
 
 ### İki harfli kısayollar çalışmıyor
 
@@ -2204,16 +2204,16 @@ Source: https://www.saraccad.com/docs/en
 
 ### Clean 2D editor start screen
 
-![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](/screenshots/saraccad-editor-clean.png)
+![SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü](https://www.saraccad.com/docs/screenshots/saraccad-editor-clean.png)
 
 ### Cardholder pattern 3D assembly and stitching preview — SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı
 
-![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](/screenshots/saraccad-cardholder-3d.png)
+![SaraçCAD kartlık kalıbı 3D montaj ve dikiş önizleme ekranı](https://www.saraccad.com/docs/screenshots/saraccad-cardholder-3d.png)
 
 <VideoTutorial videoId="" title="Designing leather patterns with SaraçCAD" />
 
 ::: tip New here?
-Start with [What Is SaraçCAD?](/en/getting-started/what-is-saraccad), then build [your first project in 5 minutes](/en/getting-started/first-project).
+Start with [What Is SaraçCAD?](https://www.saraccad.com/docs/en/getting-started/what-is-saraccad), then build [your first project in 5 minutes](https://www.saraccad.com/docs/en/getting-started/first-project).
 :::
 
 
@@ -2285,7 +2285,7 @@ The helper strip at the upper-left offers **Horizontal / Display Stand** stance,
 3. Use the **mm / oz** button to show each stack's base height in millimetres (or the current UI unit).
 4. Use **Display Stand** for a vertical presentation and **Horizontal** for the normal working plane.
 
-![Exploded assembly view](/images/exploded-view.png)
+![Exploded assembly view](https://www.saraccad.com/docs/images/exploded-view.png)
 
 | View | What it checks |
 | --- | --- |
@@ -2295,7 +2295,7 @@ The helper strip at the upper-left offers **Horizontal / Display Stand** stance,
 | Display Stand | Vertical presentation / composition |
 
 ::: warning
-X-Ray is an inspection view and does not edit geometry. Differently coloured holes may indicate misalignment; realign them using the rules in [Stitch Transfer and Accessories](/en/stitching/transfer-and-accessories).
+X-Ray is an inspection view and does not edit geometry. Differently coloured holes may indicate misalignment; realign them using the rules in [Stitch Transfer and Accessories](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 :::
 
 ## Textures, thread and stack order
@@ -2321,9 +2321,9 @@ Edge handles snap to parallel edges with roughly `4.5 mm` tolerance. Dragging a 
 ## PNG render and production output
 
 1. Set the camera to the angle you want and click **PNG Render** (camera icon). PNG rendering is limited to **2K (2560 × 1440)** on Pro and **4K (3840 × 2160)** on Pro Max; it is disabled for guests and Free users, who are taken to the plans dialog.
-2. To add a picture to the assembly guide, follow **Add 3D Assembly View** in [Assembly Guide and BOM](/en/3d/guide-and-bom); the guide snapshot is compressed to `1280 × 800` JPEG.
-3. Produce outputs with [True 1:1 PDF](/en/export/pdf-1to1), [Laser DXF](/en/export/dxf-laser) or [3D Printer STL](/en/export/stl-3dprint).
-4. For part definitions and hole ownership, see [Block Management](/en/layers/block-management).
+2. To add a picture to the assembly guide, follow **Add 3D Assembly View** in [Assembly Guide and BOM](https://www.saraccad.com/docs/en/3d/guide-and-bom); the guide snapshot is compressed to `1280 × 800` JPEG.
+3. Produce outputs with [True 1:1 PDF](https://www.saraccad.com/docs/en/export/pdf-1to1), [Laser DXF](https://www.saraccad.com/docs/en/export/dxf-laser) or [3D Printer STL](https://www.saraccad.com/docs/en/export/stl-3dprint).
+4. For part definitions and hole ownership, see [Block Management](https://www.saraccad.com/docs/en/layers/block-management).
 
 ::: warning
 A PNG render is a visual output only; it is not a cutting or print scale reference. Always verify print scale with the L-ruler in the PDF.
@@ -2376,7 +2376,7 @@ Use the **Part view settings** menu on a part card to toggle **Stitch holes**, *
 A stitch group has exactly **one owner**. Holes are filtered to the part whose contours contain them (including edge tolerance); holes transferred to a neighbouring part do not appear on the source template. Opposing stitch holes are therefore not drawn twice.
 
 ::: warning
-The **Part Pool** is empty when there is no closed contour in the 2D drawing. Draw a closed shape on the cut layer and create a block with `Ctrl/⌘ + G`. See [Block Management](/en/layers/block-management).
+The **Part Pool** is empty when there is no closed contour in the 2D drawing. Draw a closed shape on the cut layer and create a block with `Ctrl/⌘ + G`. See [Block Management](https://www.saraccad.com/docs/en/layers/block-management).
 :::
 
 ## Editing the BOM table
@@ -2393,7 +2393,7 @@ The **Production Data Table** is filled from the 2D project when the card is add
 4. Resizing the box scales font size, row spacing and borders together; content is never clipped.
 
 ::: tip
-`Stitch Length` is a thread-consumption estimate. If you change a stitch group's pitch, regenerate it as described in [Parametric Stitch](/en/stitching/parametric-stitch).
+`Stitch Length` is a thread-consumption estimate. If you change a stitch group's pitch, regenerate it as described in [Parametric Stitch](https://www.saraccad.com/docs/en/stitching/parametric-stitch).
 :::
 
 ### Automatic hardware counts
@@ -2427,7 +2427,7 @@ The tool palette contains **Select / Move**, **Text**, **Step number**, **Arrow*
 3. Add notes with the **Text** tool.
 4. Click **Download Guide as PDF** to export all pages. You can prepare and preview the guide for free; downloading the PDF requires the Pro plan.
 
-![Assembly guide and BOM view](/images/guide-bom.png)
+![Assembly guide and BOM view](https://www.saraccad.com/docs/images/guide-bom.png)
 
 ::: warning
 Part blocks are locked at 1:1; resizing on the page does not change measurements. Choose **Actual size / 100%** when printing and verify the scale box with a ruler.
@@ -2438,7 +2438,7 @@ Part blocks are locked at 1:1; resizing on the page does not change measurements
 1. Confirm every part is on the correct page and inside the page boundaries.
 2. Verify stitch holes appear only on the relevant part.
 3. Compare BOM names, quantities and thicknesses with the real material.
-4. Print the guide and measure the `50 mm` scale box, then repeat the check with the [True 1:1 PDF](/en/export/pdf-1to1) output.
+4. Print the guide and measure the `50 mm` scale box, then repeat the check with the [True 1:1 PDF](https://www.saraccad.com/docs/en/export/pdf-1to1) output.
 
 
 ---
@@ -2455,11 +2455,11 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($9/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($19/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
 
 ### Which plans include MCP?
 
-MCP integration is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and MCP requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup.
+MCP integration is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and MCP requests are rejected with `403 Forbidden`. See [MCP Integration](https://www.saraccad.com/docs/en/cloud/mcp) for setup.
 
 ### How do I back up my work?
 
@@ -2470,26 +2470,26 @@ Save with `Ctrl/⌘ + S`. For offline backup and transfer, download a `.sarac` f
 The Free plan allows **1 private + 10 public** projects. At the limit, you can still download your work as `.sarac`.
 
 ::: tip
-You can draw as a guest; cloud saving requires an account and DXF requires Pro. See [Cloud Projects and Sharing](/en/cloud/projects-and-sharing) and [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+You can draw as a guest; cloud saving requires an account and DXF requires Pro. See [Cloud Projects and Sharing](https://www.saraccad.com/docs/en/cloud/projects-and-sharing) and [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
 :::
 
 ## Scale, output and files
 
 ### How do I verify a true 1:1 PDF?
 
-Print the PDF at **Actual size / 100%**, never **Fit to page**. The L-ruler in the bottom-right measures `50 mm` in metric (with `10 mm` intervals) or `2"` in imperial (with `0.5"` intervals). Multi-page output overlaps by `20 mm`. Details: [True 1:1 Scale PDF](/en/export/pdf-1to1).
+Print the PDF at **Actual size / 100%**, never **Fit to page**. The L-ruler in the bottom-right measures `50 mm` in metric (with `10 mm` intervals) or `2"` in imperial (with `0.5"` intervals). Multi-page output overlaps by `20 mm`. Details: [True 1:1 Scale PDF](https://www.saraccad.com/docs/en/export/pdf-1to1).
 
 ### Which units does DXF use?
 
-By default millimetres (`$INSUNITS = 4`, `$MEASUREMENT = 1`). In inch mode coordinates are divided by `25.4` and `$INSUNITS = 1` is written. Select the same unit in your laser software; the scale square (`50 × 50 mm` or `2″ × 2″`) confirms it. Details: [Laser Cutting DXF](/en/export/dxf-laser).
+By default millimetres (`$INSUNITS = 4`, `$MEASUREMENT = 1`). In inch mode coordinates are divided by `25.4` and `$INSUNITS = 1` is written. Select the same unit in your laser software; the scale square (`50 × 50 mm` or `2″ × 2″`) confirms it. Details: [Laser Cutting DXF](https://www.saraccad.com/docs/en/export/dxf-laser).
 
 ### Which files can I import?
 
-`PNG`, `JPG/JPEG`, `SVG`, `DXF`, `LeathercraftCAD (.lcc)` and your own `.sarac` project. Image and LCC/DXF size limits are `8 MB` and `20 MB` respectively. LCC supports versions `1.8.0–2.5.6`. Details: [Import and File Compatibility](/en/export/import-formats).
+`PNG`, `JPG/JPEG`, `SVG`, `DXF`, `LeathercraftCAD (.lcc)` and your own `.sarac` project. Image and LCC/DXF size limits are `8 MB` and `20 MB` respectively. LCC supports versions `1.8.0–2.5.6`. Details: [Import and File Compatibility](https://www.saraccad.com/docs/en/export/import-formats).
 
 ### Is STL a cutting file?
 
-No. STL is a 3D-printer template: mm, binary, Z-up, base at `z=0`. Use PDF or DXF for the actual cutting pattern. Details: [3D Printer STL](/en/export/stl-3dprint).
+No. STL is a 3D-printer template: mm, binary, Z-up, base at `z=0`. Use PDF or DXF for the actual cutting pattern. Details: [3D Printer STL](https://www.saraccad.com/docs/en/export/stl-3dprint).
 
 ### Why are images missing from DXF?
 
@@ -2503,11 +2503,11 @@ A wrong measurement in PDF usually means **Fit to page** was selected in the pri
 
 ### Why is the 3D scene empty?
 
-A 3D part needs a **closed** contour on the `cut` layer and preferably a block. Open lines are not extruded. Check block thickness and stack level in the right panel. Details: [3D Assembly Scene](/en/3d/assembly-scene).
+A 3D part needs a **closed** contour on the `cut` layer and preferably a block. Open lines are not extruded. Check block thickness and stack level in the right panel. Details: [3D Assembly Scene](https://www.saraccad.com/docs/en/3d/assembly-scene).
 
 ### Why do stitch holes appear on the wrong part?
 
-Each stitch group has one owner (`parentId` or the source line's block). Transferred groups belong to the target part and do not appear on the source. Edge holes are assigned to their own contour within tolerance. Details: [Block Management](/en/layers/block-management) and [Stitch Transfer](/en/stitching/transfer-and-accessories).
+Each stitch group has one owner (`parentId` or the source line's block). Transferred groups belong to the target part and do not appear on the source. Edge holes are assigned to their own contour within tolerance. Details: [Block Management](https://www.saraccad.com/docs/en/layers/block-management) and [Stitch Transfer](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 
 ### What does X-Ray do?
 
@@ -2521,7 +2521,7 @@ No. `?project=<id>` and `/p/<id>` links open read-only. Use **Make a Copy (Remix
 
 ### How do email invitations work?
 
-Registered members are matched immediately; unregistered addresses receive a queued/sent invitation and the share record is created right away. Permissions are **View only** or **Can edit** and can be changed or removed from the list. Details: [Cloud Projects](/en/cloud/projects-and-sharing).
+Registered members are matched immediately; unregistered addresses receive a queued/sent invitation and the share record is created right away. Permissions are **View only** or **Can edit** and can be changed or removed from the list. Details: [Cloud Projects](https://www.saraccad.com/docs/en/cloud/projects-and-sharing).
 
 ::: tip
 Share sensitive customer patterns by email invitation rather than a public link. Read-only projects cannot be saved directly; a copy is required.
@@ -2531,7 +2531,7 @@ Share sensitive customer patterns by email invitation rather than a public link.
 
 ### How do I focus the command line?
 
-Press `Ctrl/⌘ + K`. During an active draw, number keys automatically route measurement input to the command line. Full list: [Keyboard Shortcuts](/en/cloud/shortcuts).
+Press `Ctrl/⌘ + K`. During an active draw, number keys automatically route measurement input to the command line. Full list: [Keyboard Shortcuts](https://www.saraccad.com/docs/en/cloud/shortcuts).
 
 ### Two-letter shortcuts do not work
 
@@ -2553,7 +2553,7 @@ Stitch groups on locked layers or locked objects cannot be edited or regenerated
 Source: https://www.saraccad.com/docs/en/cloud/mcp
 
 ::: tip Pro Max only
-MCP integration is only available with the Pro Max subscription plan. Free and standard Pro accounts receive `403 Forbidden` for MCP requests and API key creation. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans) for plan details.
+MCP integration is only available with the Pro Max subscription plan. Free and standard Pro accounts receive `403 Forbidden` for MCP requests and API key creation. See [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans) for plan details.
 :::
 
 # MCP Integration (Claude and Cursor)
@@ -2612,7 +2612,7 @@ Replace `<API_KEY>` with the `scad_live_...` key created in the MCP / API dialog
 
 `list_projects`, `get_project`, `get_project_summary`, `validate_project`, `render_preview`, `create_wallet_pattern`, `create_bag_pattern`, `build_custom_pattern`, `get_leathercraft_standards`, `clone_and_modify_project`, `update_project`, `set_project_settings` and `delete_project`.
 
-For details and the plan comparison, see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+For details and the plan comparison, see [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
 
 
 ---
@@ -2623,11 +2623,11 @@ Source: https://www.saraccad.com/docs/en/cloud/pricing-and-plans
 
 # Subscription Plans and Pricing
 
-SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
+SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $9/month**, **Pro Max $19/month**.
 
 ## Plan comparison
 
-| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
+| Feature | Guest | Free | Pro ($9/month) | Pro Max ($19/month) |
 | --- | --- | --- | --- | --- |
 | Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
 | PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
@@ -2649,7 +2649,7 @@ Any email-verified member can download STL files. The Free plan embeds **SaraçC
 
 ## MCP integration
 
-MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](/en/cloud/mcp) for setup and security rules.
+MCP access (Claude Desktop, Claude Code, Cursor, OpenCode) is available **only on the Pro Max** plan. Free and standard Pro accounts cannot create API keys, and endpoint requests are rejected with `403 Forbidden`. See [MCP Integration](https://www.saraccad.com/docs/en/cloud/mcp) for setup and security rules.
 
 ## Subscription request
 
@@ -2736,7 +2736,7 @@ Adding the same project/email pair again updates the existing record (upsert); d
 
 ## Community, quota and backup
 
-Cloud quotas depend on the plan: **Free 1 private + 10 public**, **Pro ($5/month) 50 private + unlimited public**, **Pro Max ($9/month) unlimited private and public**. When you reach the limit, you can download your work as `.sarac`; see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+Cloud quotas depend on the plan: **Free 1 private + 10 public**, **Pro ($9/month) 50 private + unlimited public**, **Pro Max ($19/month) unlimited private and public**. When you reach the limit, you can download your work as `.sarac`; see [Subscription Plans and Pricing](https://www.saraccad.com/docs/en/cloud/pricing-and-plans).
 
 1. In the **Community Projects** tab, search by project, description, category or maker.
 2. Use sort and category filters; cards show a thumbnail, title and owner information.
@@ -2750,9 +2750,9 @@ Sharing requires sign-in and a Supabase configuration. If configuration is missi
 
 ## Related pages
 
-- [Keyboard Shortcuts](/en/cloud/shortcuts) — full list of file and sharing shortcuts.
-- [Frequently Asked Questions](/en/cloud/faq) — plan, read-only copy and file-format questions.
-- [Import and File Compatibility](/en/export/import-formats) — `.sarac` and other file formats.
+- [Keyboard Shortcuts](https://www.saraccad.com/docs/en/cloud/shortcuts) — full list of file and sharing shortcuts.
+- [Frequently Asked Questions](https://www.saraccad.com/docs/en/cloud/faq) — plan, read-only copy and file-format questions.
+- [Import and File Compatibility](https://www.saraccad.com/docs/en/export/import-formats) — `.sarac` and other file formats.
 
 
 ---
@@ -2785,7 +2785,7 @@ SaraçCAD uses AutoCAD-style single-letter tool shortcuts and two-letter chord c
 | `Enter` | Finish the active draw command |
 
 ::: tip
-`Ctrl/⌘ + S` updates an existing cloud project immediately; if none exists or you are signed out, the relevant dialog opens. See [Cloud Projects](/en/cloud/projects-and-sharing).
+`Ctrl/⌘ + S` updates an existing cloud project immediately; if none exists or you are signed out, the relevant dialog opens. See [Cloud Projects](https://www.saraccad.com/docs/en/cloud/projects-and-sharing).
 :::
 
 ## Tool shortcuts
@@ -2845,7 +2845,7 @@ Focus the command line with `Ctrl/⌘ + K`. It also receives measurements while 
 | `DT` | Transfer stitches to the target part |
 | `S` (selected group) | Regenerate a stitch group |
 
-For stitch parameters, corner detection and regeneration rules, see [Parametric Stitch](/en/stitching/parametric-stitch).
+For stitch parameters, corner detection and regeneration rules, see [Parametric Stitch](https://www.saraccad.com/docs/en/stitching/parametric-stitch).
 
 ::: tip
 `Alt` bypasses snapping and `Shift` locks dragging to an axis in technical dimensioning. Snap tolerance is about `8 screen pixels`, not a fixed millimetre value.
@@ -2869,7 +2869,7 @@ These shortcuts work only in the **3D Assembly** workspace when no text field ha
 | `-` / `_` | Move selected parts one level down |
 | `Shift` + drag | Axis-locked 3D drag |
 
-See [3D Assembly Scene](/en/3d/assembly-scene) for camera, ViewCube and exploded-view details.
+See [3D Assembly Scene](https://www.saraccad.com/docs/en/3d/assembly-scene) for camera, ViewCube and exploded-view details.
 
 ## Assembly guide shortcuts
 
@@ -2878,7 +2878,7 @@ See [3D Assembly Scene](/en/3d/assembly-scene) for camera, ViewCube and exploded
 | `V` / `Esc` | Return to Select / Move |
 | `#` or `Shift + 3` | Open the step-number tool |
 
-Parts are locked at 1:1 in the guide; tools and BOM layout are described in [Assembly Guide and BOM](/en/3d/guide-and-bom).
+Parts are locked at 1:1 in the guide; tools and BOM layout are described in [Assembly Guide and BOM](https://www.saraccad.com/docs/en/3d/guide-and-bom).
 
 ::: warning
 Shortcuts are disabled while an input, textarea or editable element has focus. While typing in the command line, `Esc` leaves editing mode and returns to Select.
@@ -2891,7 +2891,7 @@ Shortcuts are disabled while an input, textarea or editable element has focus. W
 
 Source: https://www.saraccad.com/docs/en/drawing/basics
 
-In SaraçCAD you draw either from the tool groups in the left panel or by typing a shortcut in the command line. Every tool has a letter code; two-letter codes (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) must be typed within 350 ms. This page collects the tools and the basic drawing flow. For numeric entry details see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md); for modifying objects see [Editing Commands](../../en/drawing/editing.md).
+In SaraçCAD you draw either from the tool groups in the left panel or by typing a shortcut in the command line. Every tool has a letter code; two-letter codes (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) must be typed within 350 ms. This page collects the tools and the basic drawing flow. For numeric entry details see [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps); for modifying objects see [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing).
 
 ## Tool set and shortcuts
 
@@ -2970,9 +2970,9 @@ Layer visibility is controlled with the eye icon and editability with the lock i
 
 ## Next steps
 
-- Numeric entry, `Tab` field switching and snap priorities: [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md)
-- Moving, duplicating and mirroring: [Editing Commands](../../en/drawing/editing.md)
-- First-time setup: [Interface Tour](../../en/getting-started/interface-tour.md)
+- Numeric entry, `Tab` field switching and snap priorities: [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps)
+- Moving, duplicating and mirroring: [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing)
+- First-time setup: [Interface Tour](https://www.saraccad.com/docs/en/getting-started/interface-tour)
 
 
 ---
@@ -2981,7 +2981,7 @@ Layer visibility is controlled with the eye icon and editability with the lock i
 
 Source: https://www.saraccad.com/docs/en/drawing/editing
 
-Editing commands turn drafted geometry into a manufacturable pattern. In SaraçCAD, Move and Copy follow a **selection → base point → target** sequence, Mirror can use an existing edge as its axis, and Rotate offers a draggable pivot gizmo. This page gives the exact order and shortcut for each command. For drawing tools see [Basic Drawing Tools](../../en/drawing/basics.md); for numeric entry see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md).
+Editing commands turn drafted geometry into a manufacturable pattern. In SaraçCAD, Move and Copy follow a **selection → base point → target** sequence, Mirror can use an existing edge as its axis, and Rotate offers a draggable pivot gizmo. This page gives the exact order and shortcut for each command. For drawing tools see [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics); for numeric entry see [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps).
 
 <VideoTutorial videoId="" title="Editing commands: move, copy, mirror, rotate" />
 
@@ -3099,9 +3099,9 @@ Entities on a locked layer cannot be moved or deleted. If the command line repor
 
 ## Related pages
 
-- Complete tool shortcuts: [Basic Drawing Tools](../../en/drawing/basics.md)
-- Shift/Alt and numeric entry: [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md)
-- Build your first pattern: [Your First Project: Card Holder Pattern in 5 Minutes](../../en/getting-started/first-project.md)
+- Complete tool shortcuts: [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics)
+- Shift/Alt and numeric entry: [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps)
+- Build your first pattern: [Your First Project: Card Holder Pattern in 5 Minutes](https://www.saraccad.com/docs/en/getting-started/first-project)
 
 
 ---
@@ -3110,7 +3110,7 @@ Entities on a locked layer cannot be moved or deleted. If the command line repor
 
 Source: https://www.saraccad.com/docs/en/drawing/precision-and-snaps
 
-Accurate dimensions in SaraçCAD come from two sources: **numbers you type into the command line** and **geometric points the cursor snaps to**. Used together, they let you draft a pattern to the millimetre. This page explains numeric formats, snap types and precise mouse/keyboard placement. See [Basic Drawing Tools](../../en/drawing/basics.md) for the tool list and [Editing Commands](../../en/drawing/editing.md) for modifying objects.
+Accurate dimensions in SaraçCAD come from two sources: **numbers you type into the command line** and **geometric points the cursor snaps to**. Used together, they let you draft a pattern to the millimetre. This page explains numeric formats, snap types and precise mouse/keyboard placement. See [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics) for the tool list and [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing) for modifying objects.
 
 ## Numeric entry in the command line
 
@@ -3197,9 +3197,9 @@ Snap tolerance is measured in screen pixels. When you zoom far in to edit tiny h
 
 ## Related pages
 
-- All tools and layers: [Basic Drawing Tools](../../en/drawing/basics.md)
-- Move, copy and mirror: [Editing Commands](../../en/drawing/editing.md)
-- Grid and snap buttons in the interface: [Interface Tour](../../en/getting-started/interface-tour.md)
+- All tools and layers: [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics)
+- Move, copy and mirror: [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing)
+- Grid and snap buttons in the interface: [Interface Tour](https://www.saraccad.com/docs/en/getting-started/interface-tour)
 
 
 ---
@@ -3262,7 +3262,7 @@ Stitch holes are not cut paths. In your CAM software assign `CUT` to cutting and
 | No cut path | Wrong layer visibility | Turn on `CUT` |
 
 ::: tip
-You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests a unit from `$INSUNITS`, and you can still confirm it manually. See [Import and File Compatibility](/en/export/import-formats).
+You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests a unit from `$INSUNITS`, and you can still confirm it manually. See [Import and File Compatibility](https://www.saraccad.com/docs/en/export/import-formats).
 :::
 
 ## Final pre-production checks
@@ -3270,8 +3270,8 @@ You can import the DXF back into SaraçCAD: the **Import → DXF** flow suggests
 1. Confirm `CUT` contains closed, separate part contours.
 2. Check stitch holes are on `STITCH_HOLES`.
 3. Inspect inner cutouts (`cutsHole`) in the 3D assembly.
-4. Re-measure with the PDF L-ruler in [True 1:1 Scale PDF](/en/export/pdf-1to1); both outputs must agree.
-5. For part/hole ownership details, see [Block Management](/en/layers/block-management).
+4. Re-measure with the PDF L-ruler in [True 1:1 Scale PDF](https://www.saraccad.com/docs/en/export/pdf-1to1); both outputs must agree.
+5. For part/hole ownership details, see [Block Management](https://www.saraccad.com/docs/en/layers/block-management).
 
 ::: tip
 The Reference layer does not enter the DXF by default. If you also want reference guides such as card or banknote templates in the cutting file, tick **Include reference layer** in the export dialog: those entities are added on the `REFERENCE` layer as grey (color 8) lines.
@@ -3354,18 +3354,18 @@ The importer supports files with `file_type: LeathercraftCAD`; the supported ver
 Invalid JSON, a wrong `file_type`, a missing `shapes` array, no supported geometry, or a file over `20 MB` produces an explicit error. Read warnings carefully: broken `S_HOLE` chains are kept as independent holes and may need manual alignment.
 :::
 
-![Parametric pattern preview](/images/wizard.png)
+![Parametric pattern preview](https://www.saraccad.com/docs/images/wizard.png)
 
 ## Compatibility and next steps
 
 1. Measure the imported geometry on the canvas; the millimetre workspace keeps `1 mm = 1 mm`.
-2. Block the parts, set thickness and stack order, then inspect the [3D Assembly](/en/3d/assembly-scene) scene.
-3. Produce [DXF](/en/export/dxf-laser) for laser, [PDF](/en/export/pdf-1to1) for printing or [STL](/en/export/stl-3dprint) for a printer template.
-4. Generate ready-made cardholder/wallet patterns with the [Parametric Pattern Wizard](/en/stitching/wizard).
-5. Download the project as `.sarac`; for cloud behaviour see [Cloud Projects and Sharing](/en/cloud/projects-and-sharing).
+2. Block the parts, set thickness and stack order, then inspect the [3D Assembly](https://www.saraccad.com/docs/en/3d/assembly-scene) scene.
+3. Produce [DXF](https://www.saraccad.com/docs/en/export/dxf-laser) for laser, [PDF](https://www.saraccad.com/docs/en/export/pdf-1to1) for printing or [STL](https://www.saraccad.com/docs/en/export/stl-3dprint) for a printer template.
+4. Generate ready-made cardholder/wallet patterns with the [Parametric Pattern Wizard](https://www.saraccad.com/docs/en/stitching/wizard).
+5. Download the project as `.sarac`; for cloud behaviour see [Cloud Projects and Sharing](https://www.saraccad.com/docs/en/cloud/projects-and-sharing).
 
 ::: tip
-If imported holes show up on the wrong parts, review ownership rules in [Block Management](/en/layers/block-management) and [Stitch Transfer](/en/stitching/transfer-and-accessories).
+If imported holes show up on the wrong parts, review ownership rules in [Block Management](https://www.saraccad.com/docs/en/layers/block-management) and [Stitch Transfer](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 :::
 
 
@@ -3428,7 +3428,7 @@ The L-ruler sits in the bottom-right margin; its arms approach the corner from t
 3. In the imperial UI the same ruler is `2"` long with `0.5"` intervals.
 4. If it does not measure `50 mm` (or `2"`), fix the print setting and print again; do not rescale the PDF file.
 
-![PDF export dialog](/images/export-dialog.png)
+![PDF export dialog](https://www.saraccad.com/docs/images/export-dialog.png)
 
 ::: tip
 Every page has an L-ruler. When joining a multi-page pattern, measure every page you use, not just the first.
@@ -3439,9 +3439,9 @@ Every page has an L-ruler. When joining a multi-page pattern, measure every page
 | Output | Units / scale | Use |
 | --- | --- | --- |
 | PDF | `1 mm = 1 mm`, page L-ruler | Printed template / hand cutting |
-| [Laser DXF](/en/export/dxf-laser) | `$INSUNITS = 4` (mm) or `1` (inch) | Laser / CNC cutting |
-| [3D Printer STL](/en/export/stl-3dprint) | mm, Z-up, base at `z=0` | Printed template / hole test |
-| [Assembly Guide](/en/3d/guide-and-bom) | A4 / Letter, parts at 1:1 | Step-by-step assembly and BOM |
+| [Laser DXF](https://www.saraccad.com/docs/en/export/dxf-laser) | `$INSUNITS = 4` (mm) or `1` (inch) | Laser / CNC cutting |
+| [3D Printer STL](https://www.saraccad.com/docs/en/export/stl-3dprint) | mm, Z-up, base at `z=0` | Printed template / hole test |
+| [Assembly Guide](https://www.saraccad.com/docs/en/3d/guide-and-bom) | A4 / Letter, parts at 1:1 | Step-by-step assembly and BOM |
 
 ::: warning
 Images are exported to SVG/PDF at their real position and millimetre size. DXF cannot hold raster images, so images are not exported to DXF; images on the reference layer are excluded from production output.
@@ -3498,7 +3498,7 @@ The preview and the downloaded file use the same placement function, so the layo
 Match hole diameter to your printer's capability. Holes below `1 mm` usually close with common nozzle/filament combinations; print a small test piece first.
 :::
 
-![Parts prepared with the parametric pattern wizard](/images/wizard.png)
+![Parts prepared with the parametric pattern wizard](https://www.saraccad.com/docs/images/wizard.png)
 
 ## Hole isolation and placement
 
@@ -3508,7 +3508,7 @@ Match hole diameter to your printer's capability. Holes below `1 mm` usually clo
 4. Parts do not exceed the `220 mm` row width; the layout starts a new row with a `10 mm` gap.
 
 ::: tip
-The same isolation rules apply in the assembly guide and PDF/DXF output. See [Block Management](/en/layers/block-management) and [Stitch Transfer](/en/stitching/transfer-and-accessories).
+The same isolation rules apply in the assembly guide and PDF/DXF output. See [Block Management](https://www.saraccad.com/docs/en/layers/block-management) and [Stitch Transfer](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 :::
 
 ## Slicer checklist
@@ -3516,8 +3516,8 @@ The same isolation rules apply in the assembly guide and PDF/DXF output. See [Bl
 1. Open the STL in your slicer; units should be **mm**, base **`z = 0`**, orientation **Z-up**.
 2. Compare overall dimensions with the preview's `W × H × T` readout.
 3. Check hole count and diameter; increase diameter or wall thickness if holes close.
-4. If needed, generate a cardholder/wallet pattern with the [Parametric Pattern Wizard](/en/stitching/wizard) and apply the same STL settings.
-5. Use [True 1:1 PDF](/en/export/pdf-1to1) or [Laser DXF](/en/export/dxf-laser) for the real cutting pattern; STL is a printer template only.
+4. If needed, generate a cardholder/wallet pattern with the [Parametric Pattern Wizard](https://www.saraccad.com/docs/en/stitching/wizard) and apply the same STL settings.
+5. Use [True 1:1 PDF](https://www.saraccad.com/docs/en/export/pdf-1to1) or [Laser DXF](https://www.saraccad.com/docs/en/export/dxf-laser) for the real cutting pattern; STL is a printer template only.
 
 ::: warning
 STL is not a leather cutting file. Print the template, measure its edges, then produce the final pattern from PDF/DXF.
@@ -3534,7 +3534,7 @@ In this guide you will create a card holder pattern for a standard 85.6 × 54 mm
 
 <VideoTutorial videoId="" title="Your first project: card holder pattern in 5 minutes" />
 
-No prerequisites: open the app and start with an empty workspace. If you want to know what each tool does, follow the [Interface Tour](../../en/getting-started/interface-tour.md) and [Basic Drawing Tools](../../en/drawing/basics.md).
+No prerequisites: open the app and start with an empty workspace. If you want to know what each tool does, follow the [Interface Tour](https://www.saraccad.com/docs/en/getting-started/interface-tour) and [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics).
 
 ## Five-minute work plan
 
@@ -3585,14 +3585,14 @@ Asset dimensions are real product dimensions. A credit card is 85.6 × 54 mm, a 
 
 4. After changing a value, watch the holes redistribute on the canvas. Along smooth arcs, holes are spaced by **arc length**; at hard corners, corner optimisation controls placement.
 
-For more on the stitching engine, return to [Basic Drawing Tools](../../en/drawing/basics.md) and [Editing Commands](../../en/drawing/editing.md).
+For more on the stitching engine, return to [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics) and [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing).
 
 ## Step 4 — Check in 3D assembly
 
 1. Switch to **3D Assembly View** from the top menu.
 2. Drag the part with the mouse to orbit it; the leather grain and thread colour update in real time.
 3. Check leather thickness and layer order in the right panel. For a card holder, a fine veg-tan texture and 1–1.2 mm thickness are a sensible start.
-4. If needed, mirror the flap with `MI` or rotate it with `RO`; see [Editing Commands](../../en/drawing/editing.md).
+4. If needed, mirror the flap with `MI` or rotate it with `RO`; see [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing).
 
 ::: tip
 Parts in the 3D view are locked at 1:1. Orbiting with the mouse never changes geometry; always verify measurements in the 2D canvas command line.
@@ -3615,7 +3615,7 @@ You now have a real-size card holder pattern with ready stitch holes. As a next 
 
 Source: https://www.saraccad.com/docs/en/getting-started/interface-tour
 
-When SaraçCAD opens, the screen is divided into five regions: the top menu, left panel, central 2D canvas, right panel and the command line at the bottom. This tour explains what each region does and in what order you use it during a drawing session. For the product overview, see [What Is SaraçCAD?](../../en/getting-started/what-is-saraccad.md); for a quick start, see [Your First Project](../../en/getting-started/first-project.md).
+When SaraçCAD opens, the screen is divided into five regions: the top menu, left panel, central 2D canvas, right panel and the command line at the bottom. This tour explains what each region does and in what order you use it during a drawing session. For the product overview, see [What Is SaraçCAD?](https://www.saraccad.com/docs/en/getting-started/what-is-saraccad); for a quick start, see [Your First Project](https://www.saraccad.com/docs/en/getting-started/first-project).
 
 ## The five screen regions
 
@@ -3638,7 +3638,7 @@ Press `Ctrl/⌘ + K` to focus the command line. Commands that take no arguments 
 1. **Open a new drawing.** Use *File → New Project* in the top menu or press `Ctrl/⌘ + N`.
 2. **Observe the grid and snapping.** Grid points on the canvas represent millimetres. `G` toggles the grid and `K` toggles object snapping. The default snap tolerance is roughly **8 screen pixels**, not a fixed millimetre value: zooming in reduces the tolerance in world units while the on-screen feel stays the same.
 3. **Choose a tool.** In the left panel's *Draw* group pick *Rectangle* (`R`), or type `R` in the command line and press `Enter`.
-4. **Draw on the canvas.** Click the first corner, then the second corner, or type `90,55` in the command line. See [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md).
+4. **Draw on the canvas.** Click the first corner, then the second corner, or type `90,55` in the command line. See [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps).
 5. **Set the layer in the right panel.** In the *Layer Manager*, keep *Cut Line* active; move stitch and reference geometry to their own layers.
 6. **Pan the view.** The mouse wheel zooms; the middle button, right button or `PAN` tool pans. `Alt + drag` on empty canvas also pans.
 7. **Save.** `Ctrl/⌘ + S` saves to the cloud first; `Ctrl/⌘ + Shift + S` saves a local `.sarac` file.
@@ -3664,7 +3664,7 @@ If you locked a layer and see "objects could not be moved", unlock it first. Loc
 
 ## Keyboard shortcuts
 
-The following shortcuts cover general operations outside drawing tools. The full tool list is in [Basic Drawing Tools](../../en/drawing/basics.md).
+The following shortcuts cover general operations outside drawing tools. The full tool list is in [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics).
 
 | Shortcut | Action |
 | --- | --- |
@@ -3709,7 +3709,7 @@ Source: https://www.saraccad.com/docs/en/getting-started/what-is-saraccad
 
 SaraçCAD is a browser-based CAD workspace for drafting leather patterns with **millimetre precision**, turning the same geometry into stitch holes, and reusing it for 1:1 PDF, laser DXF, 3D-printable STL and 3D assembly output. Unlike a general drawing program, its tools are built for leatherwork: cut lines, stitch allowances, glue zones, crease folds and laser engraving live on separate layers.
 
-This page explains what the product does and the path a pattern takes from idea to production. If you are opening the app for the first time, read the [Interface Tour](../../en/getting-started/interface-tour.md); to draw a pattern immediately, start with [Your First Project: Card Holder Pattern in 5 Minutes](../../en/getting-started/first-project.md).
+This page explains what the product does and the path a pattern takes from idea to production. If you are opening the app for the first time, read the [Interface Tour](https://www.saraccad.com/docs/en/getting-started/interface-tour); to draw a pattern immediately, start with [Your First Project: Card Holder Pattern in 5 Minutes](https://www.saraccad.com/docs/en/getting-started/first-project).
 
 ## What SaraçCAD actually does
 
@@ -3743,13 +3743,13 @@ Everything in SaraçCAD is in millimetres. Typing `90,55` in the command line me
 A project typically follows this order. It is not mandatory; you can return to any stage and edit.
 
 1. **Create a new project.** Press `Ctrl/⌘ + N` for an empty drawing. Add a real-size reference from the asset library or draw from scratch.
-2. **Draft the outline.** Make *Cut Line* the active layer; use `R` for a rectangle, `P` for a closed polyline or `A` for curved edges. See [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md) for numeric input.
+2. **Draft the outline.** Make *Cut Line* the active layer; use `R` for a rectangle, `P` for a closed polyline or `A` for curved edges. See [Precision Entry and Snapping](https://www.saraccad.com/docs/en/drawing/precision-and-snaps) for numeric input.
 3. **Define stitching.** Select `S` (Stitch Hole), click the line and set pitch and hole type in the right panel under *Stitch Hole Settings*.
 4. **Separate layers.** Put glue areas on the yellow *Glue Zone* layer, fold axes on the green *Crease / Fold* layer and measurements on the grey *Reference* layer.
 5. **Check and export.** Inspect the part in the *3D Assembly* workspace, save with `Ctrl/⌘ + S`, then choose PDF/DXF/STL from *Export*.
 
 ::: warning
-The *Reference / Dimension* layer is excluded from exports. Leaving dimension lines on the cut layer adds unwanted cuts to the laser file. Use the layer table in [Basic Drawing Tools](../../en/drawing/basics.md) to keep layers separate.
+The *Reference / Dimension* layer is excluded from exports. Leaving dimension lines on the cut layer adds unwanted cuts to the laser file. Use the layer table in [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics) to keep layers separate.
 :::
 
 ## Outputs and their purposes
@@ -3767,9 +3767,9 @@ When printing the PDF, keep **Actual size / 100 %** selected and check the print
 
 ## Next steps
 
-- Learn the screen regions in the [Interface Tour](../../en/getting-started/interface-tour.md).
-- Learn click-by-click drafting in [Basic Drawing Tools](../../en/drawing/basics.md).
-- Move, duplicate and mirror parts in [Editing Commands](../../en/drawing/editing.md).
+- Learn the screen regions in the [Interface Tour](https://www.saraccad.com/docs/en/getting-started/interface-tour).
+- Learn click-by-click drafting in [Basic Drawing Tools](https://www.saraccad.com/docs/en/drawing/basics).
+- Move, duplicate and mirror parts in [Editing Commands](https://www.saraccad.com/docs/en/drawing/editing).
 
 
 ---
@@ -3846,18 +3846,18 @@ Hole ownership is tracked through the explicit `parentId`. A stitch row's owner 
 - Holes on a shared edge, including holes transferred to a neighbour, do not appear on the old part.
 - When a part moves, only its own holes translate with it.
 
-For detailed transfer rules, see [Stitch Transfer and Assets](/en/stitching/transfer-and-accessories).
+For detailed transfer rules, see [Stitch Transfer and Assets](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 
 ## Preparing a part for production
 
 1. Verify that the contour is closed on the `cut` layer.
 2. Set block thickness to the real leather thickness (for example 1.2 mm or 1.5 mm).
 3. Check grain side and stack level in the 3D view; use `+`/`-` to change the level if needed.
-4. Select stitch rows and adjust pitch and tip on the [Stitch tab](/en/stitching/parametric-stitch).
+4. Select stitch rows and adjust pitch and tip on the [Stitch tab](https://www.saraccad.com/docs/en/stitching/parametric-stitch).
 5. Verify part-specific hole isolation in the 1:1 PDF, laser DXF or STL output.
 
 ::: tip
-Patterns generated by the [Parametric Pattern Wizard](/en/stitching/wizard) already set block names, stack order and grain sides. You still need to match thicknesses to your own leather.
+Patterns generated by the [Parametric Pattern Wizard](https://www.saraccad.com/docs/en/stitching/wizard) already set block names, stack order and grain sides. You still need to match thicknesses to your own leather.
 :::
 
 
@@ -3938,8 +3938,8 @@ A typical layer workflow:
 1. Activate `cut` and draw the closed part contour.
 2. Add the fold axis on `crease` and the glue area on `glue`.
 3. Place a 1:1 card or banknote template on `reference`; this object is not cut.
-4. Draw the stitch line on `stitch` and generate holes; see [Parametric Stitch Engine](/en/stitching/parametric-stitch).
-5. Connect the objects to parts with [Block and Part Management](/en/layers/block-management) and check the stack order in 3D assembly.
+4. Draw the stitch line on `stitch` and generate holes; see [Parametric Stitch Engine](https://www.saraccad.com/docs/en/stitching/parametric-stitch).
+5. Connect the objects to parts with [Block and Part Management](https://www.saraccad.com/docs/en/layers/block-management) and check the stack order in 3D assembly.
 
 ## Common mistakes
 
@@ -3951,7 +3951,7 @@ A typical layer workflow:
 | Object will not move | Object or layer is locked | Click the lock icon to unlock it |
 
 ::: tip
-To keep ready 1:1 reference templates out of production layers, use the reference options in the [Parametric Pattern Wizard](/en/stitching/wizard).
+To keep ready 1:1 reference templates out of production layers, use the reference options in the [Parametric Pattern Wizard](https://www.saraccad.com/docs/en/stitching/wizard).
 :::
 
 
@@ -4016,7 +4016,7 @@ Path analysis finds arc starts/ends and turns greater than `22°`. Each mark cre
 
 All entities are committed in one undo step and the first one is selected. The status bar reports `N objects created as gusset unroll · L mm`. Stitch styles (tip, hole size, thread colour) come from the current defaults at generation time.
 
-Related: [Parametric Stitch](parametric-stitch.md) · [Match Stitch Length (MD)](match-stitch-length.md) · [Transfer & Accessories](transfer-and-accessories.md)
+Related: [Parametric Stitch](https://www.saraccad.com/docs/en/stitching/parametric-stitch) · [Match Stitch Length (MD)](https://www.saraccad.com/docs/en/stitching/match-stitch-length) · [Transfer & Accessories](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories)
 
 
 ---
@@ -4067,7 +4067,7 @@ The live preview is a straight line labelled `L · N holes`. When applied to an 
 - Tip, hole size and thread colour come from the current defaults at generation time.
 - Locked sources are rejected; after generation the target is cleared but the angle setting persists.
 
-Related: [Gusset Unroll (GU)](gusset-unroll.md) · [Parametric Stitch](parametric-stitch.md) · [Transfer & Accessories](transfer-and-accessories.md)
+Related: [Gusset Unroll (GU)](https://www.saraccad.com/docs/en/stitching/gusset-unroll) · [Parametric Stitch](https://www.saraccad.com/docs/en/stitching/parametric-stitch) · [Transfer & Accessories](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories)
 
 
 ---
@@ -4164,10 +4164,10 @@ Stitch holes remain on the `stitch` layer and do not enter laser DXF; they are u
 
 1. Switch to the 3D view and verify that holes really pass through the part.
 2. Set thread colour and width per row; defaults are Ecru `#F4EFE6` and 0.5 mm.
-3. If the same holes are needed on a neighbouring part, follow [Stitch Transfer and Assets](/en/stitching/transfer-and-accessories).
-4. To flatten a curve's true arc length into a strip with stitch rails, use [Gusset Unroll (GU)](/en/stitching/gusset-unroll).
-5. To copy a reference length and hole count exactly onto a new line or curve, use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
-6. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](/en/stitching/wizard) instead of rebuilding stitches manually.
+3. If the same holes are needed on a neighbouring part, follow [Stitch Transfer and Assets](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
+4. To flatten a curve's true arc length into a strip with stitch rails, use [Gusset Unroll (GU)](https://www.saraccad.com/docs/en/stitching/gusset-unroll).
+5. To copy a reference length and hole count exactly onto a new line or curve, use [Match Stitch Length (MD)](https://www.saraccad.com/docs/en/stitching/match-stitch-length).
+6. For a ready wallet or card-holder pattern, set pitch in the [Parametric Pattern Wizard](https://www.saraccad.com/docs/en/stitching/wizard) instead of rebuilding stitches manually.
 
 ::: warning
 Stitch rows on a locked layer or locked object cannot be edited or regenerated. Unlock them first.
@@ -4188,7 +4188,7 @@ When two leather pieces are sewn along a shared edge, the holes must exist on bo
 
 Sources are directly selected stitch rows, or all rows attached to a selected source line. If only a block is selected, its stitch rows outside the `reference` layer are used as sources.
 
-1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](/en/stitching/parametric-stitch). For gusset strips, [Gusset Unroll (GU)](/en/stitching/gusset-unroll) prepares source holes; for equal-length rows use [Match Stitch Length (MD)](/en/stitching/match-stitch-length).
+1. Draw the stitch line on the upper part and generate the hole row; see [Parametric Stitch Engine](https://www.saraccad.com/docs/en/stitching/parametric-stitch). For gusset strips, [Gusset Unroll (GU)](https://www.saraccad.com/docs/en/stitching/gusset-unroll) prepares source holes; for equal-length rows use [Match Stitch Length (MD)](https://www.saraccad.com/docs/en/stitching/match-stitch-length).
 2. Select the hole row or its source line.
 3. Add the lower part blocks that should receive the holes to the selection.
 4. Run **Transfer Holes to Child Blocks** from the top menu, type `DT`, `TRF` or `TRANSFER` on the command line, or use the **Hole Transfer (Transfer to Child Blocks)** tool. The keyboard chord `D` then `T` also works within 350 ms.
@@ -4345,12 +4345,12 @@ Stitch paths are polylines on the `stitch` layer; each hole row links to its pat
 
 ## Checking and editing after generation
 
-1. Open the layer manager as described in [Layer System](/en/layers/layer-system): cut contours are on `cut`, stitch paths and holes on `stitch`, and the fold axis, if any, on `crease`.
+1. Open the layer manager as described in [Layer System](https://www.saraccad.com/docs/en/layers/layer-system): cut contours are on `cut`, stitch paths and holes on `stitch`, and the fold axis, if any, on `crease`.
 2. If holes are not visible, enable **View Settings** > **Show stitch holes**.
-3. Select a block or a hole and change pitch, tip and thread appearance using the steps in [Parametric Stitch Engine](/en/stitching/parametric-stitch).
+3. Select a block or a hole and change pitch, tip and thread appearance using the steps in [Parametric Stitch Engine](https://www.saraccad.com/docs/en/stitching/parametric-stitch).
 4. Shared-edge holes already exist on each part as a copy at the same coordinates. Do not run a transfer unless you are adding a new part.
-5. Set block thickness to the real leather thickness and check stack order and grain side in the 3D view. Details are in [Block and Part Management](/en/layers/block-management).
-6. If you need to copy the same holes to a new part, follow [Stitch Transfer and Assets](/en/stitching/transfer-and-accessories).
+5. Set block thickness to the real leather thickness and check stack order and grain side in the 3D view. Details are in [Block and Part Management](https://www.saraccad.com/docs/en/layers/block-management).
+6. If you need to copy the same holes to a new part, follow [Stitch Transfer and Assets](https://www.saraccad.com/docs/en/stitching/transfer-and-accessories).
 
 ::: tip
 Wizard stitch rows are normal rows; they carry no `delik-transferi:` tag and no `aligned` mark. If the source line changes, they can be regenerated with `S`.

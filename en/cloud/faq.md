@@ -12,7 +12,7 @@ This page summarizes the questions SaraçCAD users ask most often. Detailed step
 
 ### Is SaraçCAD free? Does my data stay in the browser?
 
-SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($5/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($9/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+SaraçCAD is a **local-first** browser workspace. Geometry is kept locally in millimetres; cloud saving is optional. Free includes watermarked A4/A3 PDFs, SaraçCAD-stamped STL and **1 private + 10 public** cloud projects. **Pro ($9/month)** adds 2K PNG, DXF, assembly-guide PDF, watermark-free branded PDF and **50 private + unlimited public** projects. **Pro Max ($19/month)** adds 4K PNG, fully unlimited cloud storage and MCP integration. See [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 ### Which plans include MCP?
 

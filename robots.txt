@@ -1,17 +1,22 @@
 User-agent: *
 Allow: /screenshots/
 Allow: /
+Disallow: /*?project=
 
 User-agent: GPTBot
 Allow: /screenshots/
 Allow: /
+Disallow: /*?project=
 
 User-agent: OAI-SearchBot
 Allow: /screenshots/
 Allow: /
+Disallow: /*?project=
 
 User-agent: Bingbot
 Allow: /screenshots/
 Allow: /
+Disallow: /*?project=
 
+Sitemap: https://www.saraccad.com/sitemap.xml
 Sitemap: https://www.saraccad.com/docs/sitemap.xml

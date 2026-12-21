@@ -1,16 +1,16 @@
 ---
 title: Abonelik Planları ve Fiyatlandırma
-description: SaraçCAD Misafir, Ücretsiz, Pro ($5/ay) ve Pro Max ($9/ay) planlarının bulut kotası, PNG render, STL, 3D GLB, PDF, DXF, MCP ve montaj kılavuzu karşılaştırması.
+description: SaraçCAD Misafir, Ücretsiz, Pro ($9/ay) ve Pro Max ($19/ay) planlarının bulut kotası, PNG render, STL, 3D GLB, PDF, DXF, MCP ve montaj kılavuzu karşılaştırması.
 image: /images/wizard.png
 ---
 
 # Abonelik Planları ve Fiyatlandırma
 
-SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Pro $5/ay**, **Pro Max $9/ay**.
+SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyelik; bulut proje kotası, gelişmiş çıktılar ve markalı üretim dosyaları içindir. Fiyatlar aylıktır: **Ücretsiz $0**, **Pro $9/ay**, **Pro Max $19/ay**.
 
 ## Plan karşılaştırması
 
-| Özellik | Misafir | Ücretsiz | Pro ($5/ay) | Pro Max ($9/ay) |
+| Özellik | Misafir | Ücretsiz ($0) | Pro ($9/ay) | Pro Max ($19/ay) |
 | --- | --- | --- | --- | --- |
 | Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
 | PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |

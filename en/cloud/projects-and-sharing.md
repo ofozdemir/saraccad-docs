@@ -78,7 +78,7 @@ Adding the same project/email pair again updates the existing record (upsert); d
 
 ## Community, quota and backup
 
-Cloud quotas depend on the plan: **Free 1 private + 10 public**, **Pro ($5/month) 50 private + unlimited public**, **Pro Max ($9/month) unlimited private and public**. When you reach the limit, you can download your work as `.sarac`; see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
+Cloud quotas depend on the plan: **Free 1 private + 10 public**, **Pro ($9/month) 50 private + unlimited public**, **Pro Max ($19/month) unlimited private and public**. When you reach the limit, you can download your work as `.sarac`; see [Subscription Plans and Pricing](/en/cloud/pricing-and-plans).
 
 1. In the **Community Projects** tab, search by project, description, category or maker.
 2. Use sort and category filters; cards show a thumbnail, title and owner information.

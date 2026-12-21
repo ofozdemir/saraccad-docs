@@ -1,16 +1,16 @@
 ---
 title: Subscription Plans and Pricing
-description: Comparison of SaraçCAD Guest, Free, Pro ($5/month) and Pro Max ($9/month) cloud quotas, PNG render, STL, 3D GLB, PDF, DXF, MCP and assembly guide output.
+description: Comparison of SaraçCAD Guest, Free, Pro ($9/month) and Pro Max ($19/month) cloud quotas, PNG render, STL, 3D GLB, PDF, DXF, MCP and assembly guide output.
 image: /images/wizard.png
 ---
 
 # Subscription Plans and Pricing
 
-SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Pro $5/month**, **Pro Max $9/month**.
+SaraçCAD runs in the browser; an account is not required to draw. Membership adds cloud project quotas, advanced exports and branded production files. Prices are monthly: **Free $0**, **Pro $9/month**, **Pro Max $19/month**.
 
 ## Plan comparison
 
-| Feature | Guest | Free | Pro ($5/month) | Pro Max ($9/month) |
+| Feature | Guest | Free ($0) | Pro ($9/month) | Pro Max ($19/month) |
 | --- | --- | --- | --- | --- |
 | Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
 | PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
