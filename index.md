@@ -6,7 +6,7 @@ image: /screenshots/saraccad-cardholder-3d.png
 hero:
   name: SaraçCAD
   text: Deri kalıbını milimetre hassasiyetinde tasarla
-  tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF · Pro DXF/PNG · Üye STL
+  tagline: 2D CAD · Akıllı dikiş · 3D montaj · 1:1 PDF · Pro DXF · Free 1x / Pro 2K / Pro Max 4K PNG · Üye STL
   image:
     src: /screenshots/saraccad-editor-clean.png
     alt: SaraçCAD tarayıcı tabanlı 2D deri kalıp çizim editörü temiz başlangıç arayüzü
@@ -36,7 +36,7 @@ features:
     link: /3d/assembly-scene
   - icon: 🖨️
     title: Üretime hazır çıktı
-    details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF ve 2K/4K PNG; Pro Max ile öncelikli özellik talebi.
+    details: 20 mm bindirmeli 1:1 PDF, üyelere damgalı STL, Pro/Pro Max ile mm DXF; PNG render üyelere açık (Ücretsiz 1600 × 900 · 72–96 DPI / 1x, Pro 2K, Pro Max 4K); Pro Max ile öncelikli özellik talebi.
     link: /cloud/pricing-and-plans
 ---
 

@@ -13,7 +13,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | Özellik | Misafir | Ücretsiz ($0) | Pro ($9/ay) | Pro Max ($19/ay) |
 | --- | --- | --- | --- | --- |
 | Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
-| PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| PNG render | Kapalı | 1600 × 900 · 72–96 DPI / 1x (üyelere özel; misafirlerde kapalı) | 2560 × 1440 · 300 DPI / 3x (2K) | 3840 × 2160 · 300 DPI / 4x (4K) |
 | STL çıktısı | Kapalı | Üyelere açık, SaraçCAD damgalı | Damgasız / kendi markanızla | Damgasız / kendi markanızla |
 | 3D model (.glb) | Kapalı | Kapalı | Açık, Blender / CAD için | Açık, Blender / CAD için |
 | 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |

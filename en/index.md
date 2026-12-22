@@ -6,7 +6,7 @@ image: /screenshots/saraccad-cardholder-3d.png
 hero:
   name: SaraçCAD
   text: Design leather patterns to millimetre precision
-  tagline: 2D CAD · Smart stitching · 3D assembly · 1:1 PDF · Pro DXF/PNG · Member STL
+  tagline: 2D CAD · Smart stitching · 3D assembly · 1:1 PDF · Pro DXF · Free 1x / Pro 2K / Pro Max 4K PNG · Member STL
   image:
     src: /screenshots/saraccad-editor-clean.png
     alt: SaraçCAD browser-based 2D leather pattern drafting editor clean start interface
@@ -36,7 +36,7 @@ features:
     link: /en/3d/assembly-scene
   - icon: 🖨️
     title: Production-ready output
-    details: 1:1 PDF with 20 mm overlap, stamped member STL, Pro/Pro Max millimetre DXF and 2K/4K PNG, plus Priority Feature Requests on Pro Max.
+    details: 1:1 PDF with 20 mm overlap, stamped member STL, Pro/Pro Max millimetre DXF; PNG render for members (Free 1600 × 900 · 72–96 DPI / 1x, Pro 2K, Pro Max 4K), plus Priority Feature Requests on Pro Max.
     link: /en/cloud/pricing-and-plans
 ---
 

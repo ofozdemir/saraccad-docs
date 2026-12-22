@@ -1,6 +1,6 @@
 # SaraçCAD
 
-> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, member STL, Pro/Pro Max laser DXF and PNG, 3D assembly and BOM guide output.
+> SaraçCAD is a browser-based precision leather-pattern CAD with parametric stitching, leather production unroll tools, 1:1 PDF, member STL, Pro/Pro Max laser DXF, Free 1600 × 900 · 72–96 DPI / 1x (members only; guests disabled) / Pro 2K / Pro Max 4K PNG, 3D assembly and BOM guide output.
 > Official docs: https://www.saraccad.com/docs
 > Language: Turkish (root) and English (/en/).
 > Plans: Free $0/month, Pro $9/month, Pro Max $19/month (includes Priority Feature Requests with direct roadmap priority); Admin is a backend role and is not a public plan.
@@ -12,7 +12,7 @@
 - Parametric stitching: pitch, hole types, corner optimisation, arc-length distribution and multi-part transfer.
 - Leather production: Gusset Unroll (GU) builds horizontal or vertical strips from arc length with bend notches, a 3 mm default stitch margin and matching hole counts; Match Stitch Length (MD) reproduces a target length and hole count on a new line or curve.
 - Blocks with thickness, grain direction, stack level and per-part hole isolation.
-- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, Pro 2K / Pro Max 4K PNG render, and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.
+- 3D assembly with leather textures, waxed thread, X-Ray, exploded view, member PNG render (Free 1600 × 900 · 72–96 DPI / 1x, guests disabled; Pro 2560 × 1440 · 300 DPI / 3x (2K); Pro Max 3840 × 2160 · 300 DPI / 4x (4K)), and an assembly-guide BOM that counts hardware by type, size and finish in the PDF output.
 - Outputs: true 1:1 PDF (guest A4 watermarked, Free A4/A3 watermarked, Pro/Pro Max all sizes watermark-free with user logo and brand name), Pro/Pro Max DXF with a 50 × 50 mm calibration square and $INSUNITS = 4 (mm), member STL with a SaraçCAD stamp (unstamped and user-branded on Pro/Pro Max), .sarac local projects, .lcc and .dxf import.
 - Cloud quotas: Free 1 private + 10 public, Pro 50 private + unlimited public ($9/month), Pro Max unlimited private and public ($19/month); Pro Max also includes Priority Feature Requests with direct roadmap priority; read-only / edit share links are available on all member plans.
 

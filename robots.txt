@@ -18,5 +18,10 @@ Allow: /screenshots/
 Allow: /
 Disallow: /*?project=
 
+User-agent: Google-Extended
+Allow: /screenshots/
+Allow: /
+Disallow: /*?project=
+
 Sitemap: https://www.saraccad.com/sitemap.xml
 Sitemap: https://www.saraccad.com/docs/sitemap.xml

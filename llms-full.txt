@@ -1307,7 +1307,7 @@ Kenar tutamaçları yaklaşık `4.5 mm` toleransla paralel kenarlara yapışır.
 
 ## PNG render ve üretim çıktıları
 
-1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render Pro planda **2K (2560 × 1440)**, Pro Max planda **4K (3840 × 2160)** ile sınırlıdır; Misafir ve Ücretsiz planlarda kapalıdır ve düğme plan penceresini açar.
+1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render üyelere açıktır: Ücretsiz planda **1600 × 900 · 72–96 DPI / 1x**, Pro planda **2560 × 1440 · 300 DPI / 3x (2K)**, Pro Max planda **3840 × 2160 · 300 DPI / 4x (4K)**. Misafir kullanıcılarda kapalıdır ve düğme plan penceresini açar.
 2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](https://www.saraccad.com/docs/3d/guide-and-bom) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
 3. Üretim için ölçeği [1:1 PDF](https://www.saraccad.com/docs/export/pdf-1to1), lazer için [DXF](https://www.saraccad.com/docs/export/dxf-laser), yazıcı şablonu için [STL](https://www.saraccad.com/docs/export/stl-3dprint) çıktısını alın.
 4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](https://www.saraccad.com/docs/layers/block-management) sayfasına dönün.
@@ -1765,7 +1765,7 @@ SaraçCAD tarayıcıda çalışır; çizim yapmak için üyelik gerekmez. Üyeli
 | Özellik | Misafir | Ücretsiz | Pro ($9/ay) | Pro Max ($19/ay) |
 | --- | --- | --- | --- | --- |
 | Bulut kaydı | Kapalı (üye girişi gerekli) | 1 Özel + 10 Açık proje | 50 Özel + Sınırsız Açık proje | Tamamen Sınırsız |
-| PNG render | Kapalı | Kapalı | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| PNG render | Kapalı | 1600 × 900 · 72–96 DPI / 1x (üyelere özel; misafirlerde kapalı) | 2560 × 1440 · 300 DPI / 3x (2K) | 3840 × 2160 · 300 DPI / 4x (4K) |
 | STL çıktısı | Kapalı | Üyelere açık, SaraçCAD damgalı | Damgasız / kendi markanızla | Damgasız / kendi markanızla |
 | 1:1 PDF | Yalnızca A4, filigranlı | A4 + A3, filigranlı | Tüm boyutlar, filigransız + logo & marka adı | Tüm boyutlar, filigransız + logo & marka adı |
 | DXF çıktısı | Kapalı | Kapalı | Açık, logo & marka adı | Açık, logo & marka adı |
@@ -2321,7 +2321,7 @@ Edge handles snap to parallel edges with roughly `4.5 mm` tolerance. Dragging a 
 
 ## PNG render and production output
 
-1. Set the camera to the angle you want and click **PNG Render** (camera icon). PNG rendering is limited to **2K (2560 × 1440)** on Pro and **4K (3840 × 2160)** on Pro Max; it is disabled for guests and Free users, who are taken to the plans dialog.
+1. Set the camera to the angle you want and click **PNG Render** (camera icon). PNG render is available to members: **1600 × 900 · 72–96 DPI / 1x** on Free, **2560 × 1440 · 300 DPI / 3x (2K)** on Pro and **3840 × 2160 · 300 DPI / 4x (4K)** on Pro Max. It is disabled for guests, who are taken to the plans dialog.
 2. To add a picture to the assembly guide, follow **Add 3D Assembly View** in [Assembly Guide and BOM](https://www.saraccad.com/docs/en/3d/guide-and-bom); the guide snapshot is compressed to `1280 × 800` JPEG.
 3. Produce outputs with [True 1:1 PDF](https://www.saraccad.com/docs/en/export/pdf-1to1), [Laser DXF](https://www.saraccad.com/docs/en/export/dxf-laser) or [3D Printer STL](https://www.saraccad.com/docs/en/export/stl-3dprint).
 4. For part definitions and hole ownership, see [Block Management](https://www.saraccad.com/docs/en/layers/block-management).
@@ -2631,7 +2631,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | Feature | Guest | Free | Pro ($9/month) | Pro Max ($19/month) |
 | --- | --- | --- | --- | --- |
 | Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
-| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| PNG render | Off | 1600 × 900 · 72–96 DPI / 1x (members only; guests disabled) | 2560 × 1440 · 300 DPI / 3x (2K) | 3840 × 2160 · 300 DPI / 4x (4K) |
 | STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
 | 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
 | DXF export | Off | Off | Available, logo & brand name | Available, logo & brand name |

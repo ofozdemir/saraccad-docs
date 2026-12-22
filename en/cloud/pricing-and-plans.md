@@ -13,7 +13,7 @@ SaraçCAD runs in the browser; an account is not required to draw. Membership ad
 | Feature | Guest | Free ($0) | Pro ($9/month) | Pro Max ($19/month) |
 | --- | --- | --- | --- | --- |
 | Cloud save | Off (sign-in required) | 1 private + 10 public projects | 50 private + unlimited public projects | Fully unlimited |
-| PNG render | Off | Off | 2K (2560 × 1440) | 4K (3840 × 2160) |
+| PNG render | Off | 1600 × 900 · 72–96 DPI / 1x (members only; guests disabled) | 2560 × 1440 · 300 DPI / 3x (2K) | 3840 × 2160 · 300 DPI / 4x (4K) |
 | STL export | Off | Available to members, SaraçCAD stamped | Unstamped / your own brand | Unstamped / your own brand |
 | 3D model (.glb) | Off | Off | Available, for Blender / CAD | Available, for Blender / CAD |
 | 1:1 PDF | A4 only, watermarked | A4 + A3, watermarked | All sizes, no watermark + logo & brand name | All sizes, no watermark + logo & brand name |
