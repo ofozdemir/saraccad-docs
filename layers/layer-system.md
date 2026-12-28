@@ -75,8 +75,8 @@ Katmanlarla ilgili tipik bir iş akışı:
 1. `cut` katmanını etkinleştirin ve kapalı parça konturunu çizin.
 2. `crease` katmanına katlama eksenini, `glue` katmanına yapıştırma alanını ekleyin.
 3. `reference` katmanına 1:1 kart veya banknot şablonu yerleştirin; bu nesne kesilmez.
-4. `stitch` katmanında dikiş hattını çizin ve delikleri üretin; ayrıntı için [Parametrik Dikiş Motoru](../stitching/parametric-stitch.md) sayfasına bakın.
-5. Nesneleri [Blok ve Parça Yönetimi](./block-management.md) ile parçalara bağlayıp 3D montajda kat sırasını doğrulayın.
+4. `stitch` katmanında dikiş hattını çizin ve delikleri üretin; ayrıntı için [Parametrik Dikiş Motoru](/stitching/parametric-stitch) sayfasına bakın.
+5. Nesneleri [Blok ve Parça Yönetimi](/layers/block-management) ile parçalara bağlayıp 3D montajda kat sırasını doğrulayın.
 
 ## Sık yapılan hatalar
 
@@ -88,5 +88,5 @@ Katmanlarla ilgili tipik bir iş akışı:
 | Nesne taşınmıyor | Katman veya nesne kilitli | Kilit simgesine tıklayın |
 
 ::: tip
-Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) içindeki referans seçeneklerini kullanın.
+Hazır 1:1 referans şablonlarını üretim katmanına karıştırmamak için [Parametrik Kalıp Sihirbazı](/stitching/wizard) içindeki referans seçeneklerini kullanın.
 :::

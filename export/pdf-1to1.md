@@ -68,9 +68,9 @@ Her sayfada L-cetvel bulunur. Çok sayfalı bir kalıpta yalnızca ilk sayfayı 
 | Çıktı | Birim / ölçek | Kullanım |
 | --- | --- | --- |
 | PDF | `1 mm = 1 mm`, sayfa L-cetveli | Yazdırıp elle kesim / şablon kontrolü |
-| [Lazer Kesim DXF](./dxf-laser.md) | `$INSUNITS = 4` (mm) veya `1` (inç) | Lazer/CNC kesim |
-| [3D Yazıcı STL](./stl-3dprint.md) | mm, Z-up, taban `z=0` | Baskı şablonu / delik testi |
-| [Montaj Kılavuzu](../3d/guide-and-bom.md) | A4 / Letter, parçalar 1:1 | Adım adım montaj ve BOM |
+| [Lazer Kesim DXF](/export/dxf-laser) | `$INSUNITS = 4` (mm) veya `1` (inç) | Lazer/CNC kesim |
+| [3D Yazıcı STL](/export/stl-3dprint) | mm, Z-up, taban `z=0` | Baskı şablonu / delik testi |
+| [Montaj Kılavuzu](/3d/guide-and-bom) | A4 / Letter, parçalar 1:1 | Adım adım montaj ve BOM |
 
 ::: warning
 Görseller SVG/PDF çıktısına gerçek konum ve mm ölçüsüyle aktarılır; DXF raster tutmadığından görseller DXF'e girmez. Referans katmanındaki görseller üretim çıktılarına dahil edilmez.

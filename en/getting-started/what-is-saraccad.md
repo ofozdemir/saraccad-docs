@@ -6,7 +6,7 @@ image: /images/editor-2d.png
 
 SaraçCAD is a browser-based CAD workspace for drafting leather patterns with **millimetre precision**, turning the same geometry into stitch holes, and reusing it for 1:1 PDF, laser DXF, 3D-printable STL and 3D assembly output. Unlike a general drawing program, its tools are built for leatherwork: cut lines, stitch allowances, glue zones, crease folds and laser engraving live on separate layers.
 
-This page explains what the product does and the path a pattern takes from idea to production. If you are opening the app for the first time, read the [Interface Tour](../../en/getting-started/interface-tour.md); to draw a pattern immediately, start with [Your First Project: Card Holder Pattern in 5 Minutes](../../en/getting-started/first-project.md).
+This page explains what the product does and the path a pattern takes from idea to production. If you are opening the app for the first time, read the [Interface Tour](/en/getting-started/interface-tour); to draw a pattern immediately, start with [Your First Project: Card Holder Pattern in 5 Minutes](/en/getting-started/first-project).
 
 ## What SaraçCAD actually does
 
@@ -40,13 +40,13 @@ Everything in SaraçCAD is in millimetres. Typing `90,55` in the command line me
 A project typically follows this order. It is not mandatory; you can return to any stage and edit.
 
 1. **Create a new project.** Press `Ctrl/⌘ + N` for an empty drawing. Add a real-size reference from the asset library or draw from scratch.
-2. **Draft the outline.** Make *Cut Line* the active layer; use `R` for a rectangle, `P` for a closed polyline or `A` for curved edges. See [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md) for numeric input.
+2. **Draft the outline.** Make *Cut Line* the active layer; use `R` for a rectangle, `P` for a closed polyline or `A` for curved edges. See [Precision Entry and Snapping](/en/drawing/precision-and-snaps) for numeric input.
 3. **Define stitching.** Select `S` (Stitch Hole), click the line and set pitch and hole type in the right panel under *Stitch Hole Settings*.
 4. **Separate layers.** Put glue areas on the yellow *Glue Zone* layer, fold axes on the green *Crease / Fold* layer and measurements on the grey *Reference* layer.
 5. **Check and export.** Inspect the part in the *3D Assembly* workspace, save with `Ctrl/⌘ + S`, then choose PDF/DXF/STL from *Export*.
 
 ::: warning
-The *Reference / Dimension* layer is excluded from exports. Leaving dimension lines on the cut layer adds unwanted cuts to the laser file. Use the layer table in [Basic Drawing Tools](../../en/drawing/basics.md) to keep layers separate.
+The *Reference / Dimension* layer is excluded from exports. Leaving dimension lines on the cut layer adds unwanted cuts to the laser file. Use the layer table in [Basic Drawing Tools](/en/drawing/basics) to keep layers separate.
 :::
 
 ## Outputs and their purposes
@@ -64,6 +64,6 @@ When printing the PDF, keep **Actual size / 100 %** selected and check the print
 
 ## Next steps
 
-- Learn the screen regions in the [Interface Tour](../../en/getting-started/interface-tour.md).
-- Learn click-by-click drafting in [Basic Drawing Tools](../../en/drawing/basics.md).
-- Move, duplicate and mirror parts in [Editing Commands](../../en/drawing/editing.md).
+- Learn the screen regions in the [Interface Tour](/en/getting-started/interface-tour).
+- Learn click-by-click drafting in [Basic Drawing Tools](/en/drawing/basics).
+- Move, duplicate and mirror parts in [Editing Commands](/en/drawing/editing).

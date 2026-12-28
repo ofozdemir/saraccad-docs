@@ -4,7 +4,7 @@ description: "SaraçCAD'de taşıma, kopyalama, aynalama, döndürme, kırpma, u
 image: /images/editor-2d.png
 ---
 
-Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](./basics.md), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md) sayfasına bakın.
+Düzenleme komutları, çizdiğiniz geometriyi üretilebilir bir kalıba dönüştürür. SaraçCAD'de taşıma ve kopyalama **seçim → baz nokta → hedef** üç adımını izler; aynalama mevcut bir kenarı eksen olarak kullanabilir; döndürme ise sürüklenebilir bir pivot gizmosu sunar. Bu sayfa her komutun tam sırasını ve kısayollarını verir. Çizim araçları için [Temel Çizim Araçları](/drawing/basics), ölçü girişi için [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps) sayfasına bakın.
 
 <VideoTutorial videoId="" title="Düzenleme komutları: taşı, kopyala, aynala, döndür" />
 
@@ -122,6 +122,6 @@ Kilitli katmandaki nesneler taşınamaz ve silinemez. Komut satırında *Katman 
 
 ## İlgili sayfalar
 
-- Araç kısayollarının tamamı: [Temel Çizim Araçları](./basics.md)
-- Shift/Alt ve sayısal giriş ayrıntıları: [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md)
-- İlk kalıbınızı oluşturma: [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](../getting-started/first-project.md)
+- Araç kısayollarının tamamı: [Temel Çizim Araçları](/drawing/basics)
+- Shift/Alt ve sayısal giriş ayrıntıları: [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps)
+- İlk kalıbınızı oluşturma: [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](/getting-started/first-project)

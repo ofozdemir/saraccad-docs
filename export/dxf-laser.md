@@ -58,7 +58,7 @@ Dikiş delikleri kesim lazeri için değildir. Üretici yazılımınızda yalnı
 | Kesim hattı yok | Yanlış katman görünürlüğü | `CUT` katmanını açın |
 
 ::: tip
-DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `$INSUNITS` değeri önerilen birim olarak gelir, siz yine de onaylayabilirsiniz. Ayrıntılar için [İçe Aktarma ve Dosya Uyumluluğu](./import-formats.md) sayfasına bakın.
+DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `$INSUNITS` değeri önerilen birim olarak gelir, siz yine de onaylayabilirsiniz. Ayrıntılar için [İçe Aktarma ve Dosya Uyumluluğu](/export/import-formats) sayfasına bakın.
 :::
 
 ## Üretim öncesi son kontrol
@@ -66,8 +66,8 @@ DXF'i tekrar SaraçCAD'e aktarabilirsiniz: **İçe Aktar → DXF** akışında `
 1. `CUT` katmanının kapalı ve tek parça konturlar içerdiğini doğrulayın.
 2. Dikiş deliklerinin `STITCH_HOLES` katmanında ayrı olduğunu kontrol edin.
 3. İç içe kesiklerin (`cutsHole`) doğru parçada açıldığını 3D montajda görün.
-4. [1:1 PDF](./pdf-1to1.md) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
-5. Detaylı parça/delik sahipliği için [Blok Yönetimi](../layers/block-management.md) sayfasına dönün.
+4. [1:1 PDF](/export/pdf-1to1) çıktısındaki L-cetvelle aynı ölçümü yapın; iki çıktı birbiriyle çelişmemeli.
+5. Detaylı parça/delik sahipliği için [Blok Yönetimi](/layers/block-management) sayfasına dönün.
 
 ::: tip
 Referans katmanı varsayılan olarak DXF'e girmez. Kart/banknot şablonu gibi referans çizgilerini kesim dosyasına da isterseniz, dışa aktarma penceresindeki **Referans katmanını dahil et** onay kutusunu işaretleyin: bu varlıklar `REFERENCE` katmanında, gri (renk 8) çizgi olarak eklenir.

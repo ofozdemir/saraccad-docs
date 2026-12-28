@@ -46,4 +46,4 @@ The live preview is a straight line labelled `L · N holes`. When applied to an 
 - Tip, hole size and thread colour come from the current defaults at generation time.
 - Locked sources are rejected; after generation the target is cleared but the angle setting persists.
 
-Related: [Gusset Unroll (GU)](gusset-unroll.md) · [Parametric Stitch](parametric-stitch.md) · [Transfer & Accessories](transfer-and-accessories.md)
+Related: [Gusset Unroll (GU)](/en/stitching/gusset-unroll) · [Parametric Stitch](/en/stitching/parametric-stitch) · [Transfer & Accessories](/en/stitching/transfer-and-accessories)

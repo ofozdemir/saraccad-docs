@@ -76,7 +76,7 @@ Sol üstteki yardımcı şeritte **Yatay / Dik Vitrin** duruşu, **Patlatılmı�
 | Dik Vitrin | Dikey sunum / kompozisyon |
 
 ::: warning
-X-Ray bir denetim görünümüdür; geometriyi değiştirmez. Deliklerin farklı renkte görünmesi hizalama sorununa işaret edebilir; delikleri [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfasındaki kurallarla yeniden hizalayın.
+X-Ray bir denetim görünümüdür; geometriyi değiştirmez. Deliklerin farklı renkte görünmesi hizalama sorununa işaret edebilir; delikleri [Delik Aktarımı](/stitching/transfer-and-accessories) sayfasındaki kurallarla yeniden hizalayın.
 :::
 
 ## Dokular, iplik ve kat sırası
@@ -102,9 +102,9 @@ Kenar tutamaçları yaklaşık `4.5 mm` toleransla paralel kenarlara yapışır.
 ## PNG render ve üretim çıktıları
 
 1. Kamerayı istediğiniz açıya getirin ve **PNG Render** düğmesine (veya kamera ikonuna) basın. PNG render üyelere açıktır: Ücretsiz planda **1600 × 900 · 72–96 DPI / 1x**, Pro planda **2560 × 1440 · 300 DPI / 3x (2K)**, Pro Max planda **3840 × 2160 · 300 DPI / 4x (4K)**. Misafir kullanıcılarda kapalıdır ve düğme plan penceresini açar.
-2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](./guide-and-bom.md) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
-3. Üretim için ölçeği [1:1 PDF](../export/pdf-1to1.md), lazer için [DXF](../export/dxf-laser.md), yazıcı şablonu için [STL](../export/stl-3dprint.md) çıktısını alın.
-4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasına dönün.
+2. Montaj kılavuzuna görsel ekleyecekseniz [Montaj Kılavuzu ve BOM](/3d/guide-and-bom) sayfasındaki **3D Montaj Görünümü Ekle** akışını izleyin; kılavuz görseli `1280 × 800` JPEG olarak sıkıştırılır.
+3. Üretim için ölçeği [1:1 PDF](/export/pdf-1to1), lazer için [DXF](/export/dxf-laser), yazıcı şablonu için [STL](/export/stl-3dprint) çıktısını alın.
+4. Parça tanımı ve delik sahipliği kuralları için [Blok ve Parça Yönetimi](/layers/block-management) sayfasına dönün.
 
 ::: warning
 PNG render yalnızca görsel çıktıdır; kesim veya yazdırma ölçüsü yerine geçmez. Baskı ölçeğini her zaman PDF'teki L-cetvel ile doğrulayın.

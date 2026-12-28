@@ -28,7 +28,7 @@ SaraçCAD, AutoCAD esintili tek harfli araç kısayolları ve iki harfli `chord`
 | `Enter` | Aktif çizimi tamamla |
 
 ::: tip
-`Ctrl/⌘ + S` kayıtlı bulut projesini anında günceller; proje yoksa veya giriş yapılmadıysa ilgili pencere açılır. Ayrıntılar için [Bulut Projeler](./projects-and-sharing.md) sayfasına bakın.
+`Ctrl/⌘ + S` kayıtlı bulut projesini anında günceller; proje yoksa veya giriş yapılmadıysa ilgili pencere açılır. Ayrıntılar için [Bulut Projeler](/cloud/projects-and-sharing) sayfasına bakın.
 :::
 
 ## Araç kısayolları
@@ -88,7 +88,7 @@ Komut satırı (`Ctrl/⌘ + K`) çizim sırasında ölçü girişi için de kull
 | `DT` | Dikişleri hedef parçaya transfer et |
 | `S` (seçili dizi) | Dikiş dizisini yeniden üret |
 
-Dikiş parametreleri, köşe algılama ve yeniden üretme kuralları için [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasına bakın.
+Dikiş parametreleri, köşe algılama ve yeniden üretme kuralları için [Parametrik Dikiş](/stitching/parametric-stitch) sayfasına bakın.
 
 ::: tip
 `Alt` ile snap atlama, `Shift` ile eksende kilitli taşıma teknik çizim ölçüsünde kullanılır. Yakalama toleransı sabit mm değil, yaklaşık `8 ekran pikselidir`.
@@ -112,7 +112,7 @@ Bu kısayollar yalnızca **3D Montaj** çalışma alanında, metin alanı odakl�
 | `-` / `_` | Seçili parçaları bir kat aşağı al |
 | `Shift` + sürükleme | Eksen kilitli 3D taşıma |
 
-Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sahnesi](../3d/assembly-scene.md) sayfasına bakın.
+Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sahnesi](/3d/assembly-scene) sayfasına bakın.
 
 ## Montaj kılavuzu kısayolları
 
@@ -121,7 +121,7 @@ Kamera, ViewCube ve patlatılmış görünüm ayrıntıları için [3D Montaj Sa
 | `V` / `Esc` | Seç / Taşı aracına döner |
 | `#` veya `Shift + 3` | Adım numarası aracını açar |
 
-Kılavuzda parçalar 1:1 kilitlidir; araçlar ve BOM düzeni için [Montaj Kılavuzu ve BOM](../3d/guide-and-bom.md) sayfasını izleyin.
+Kılavuzda parçalar 1:1 kilitlidir; araçlar ve BOM düzeni için [Montaj Kılavuzu ve BOM](/3d/guide-and-bom) sayfasını izleyin.
 
 ::: warning
 Kısayollar input, textarea veya düzenlenebilir alan odaktayken çalışmaz. Komut satırına yazarken `Esc` düzenlemeyi bırakır ve seçim aracına döner.

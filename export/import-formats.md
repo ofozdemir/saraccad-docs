@@ -75,11 +75,11 @@ Geçersiz JSON, hatalı `file_type`, eksik `shapes` dizisi, desteklenen geometri
 ## Uyumluluk ve sonraki adımlar
 
 1. İçe aktarılan geometriyi 2D tuvalde ölçün; mm esaslı çalışma alanında `1 mm = 1 mm` korunur.
-2. Parçaları bloklayıp kalınlık/kat sırasını ayarlayın; ardından [3D Montaj](../3d/assembly-scene.md) sahnesinde kontrol edin.
-3. Lazer için [DXF](./dxf-laser.md), baskı için [PDF](./pdf-1to1.md), yazıcı şablonu için [STL](./stl-3dprint.md) çıktısını alın.
-4. Sık kullanılan ölçüler için [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile şablon üretebilirsiniz.
-5. Proje dosyasını `.sarac` olarak indirip yedekleyin; bulut tarafı için [Bulut Projeler ve Paylaşım](../cloud/projects-and-sharing.md) sayfasına bakın.
+2. Parçaları bloklayıp kalınlık/kat sırasını ayarlayın; ardından [3D Montaj](/3d/assembly-scene) sahnesinde kontrol edin.
+3. Lazer için [DXF](/export/dxf-laser), baskı için [PDF](/export/pdf-1to1), yazıcı şablonu için [STL](/export/stl-3dprint) çıktısını alın.
+4. Sık kullanılan ölçüler için [Parametrik Kalıp Sihirbazı](/stitching/wizard) ile şablon üretebilirsiniz.
+5. Proje dosyasını `.sarac` olarak indirip yedekleyin; bulut tarafı için [Bulut Projeler ve Paylaşım](/cloud/projects-and-sharing) sayfasına bakın.
 
 ::: tip
-İçe aktarma sonrası delikler farklı parçalarda görünüyorsa delik sahipliği kurallarını [Blok Yönetimi](../layers/block-management.md) ve [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfalarından kontrol edin.
+İçe aktarma sonrası delikler farklı parçalarda görünüyorsa delik sahipliği kurallarını [Blok Yönetimi](/layers/block-management) ve [Delik Aktarımı](/stitching/transfer-and-accessories) sayfalarından kontrol edin.
 :::

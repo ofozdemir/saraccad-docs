@@ -151,6 +151,13 @@ export default defineConfig({
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'generator', content: 'VitePress' }],
   ],
+  // VitePress links its locale home (navbar logo, home link) as `/docs/` and
+  // `/docs/en/`. The canonical policy is no trailing slash, so normalize every
+  // emitted `/docs...` HTML href at build time instead of relying on a 308.
+  transformHtml: (code) => code.replace(
+    /href="(\/docs(?:\/[^"]*)?)\/"/g,
+    'href="$1"',
+  ),
   buildEnd: (siteConfig) => generateDocsArtifacts(siteConfig, { siteUrl: SITE_URL, docsUrl: DOCS_URL }),
   locales: {
     root: {

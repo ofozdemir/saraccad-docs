@@ -4,7 +4,7 @@ description: "Use SaraçCAD's move, copy, mirror, rotate, trim, extend, join, fi
 image: /images/editor-2d.png
 ---
 
-Editing commands turn drafted geometry into a manufacturable pattern. In SaraçCAD, Move and Copy follow a **selection → base point → target** sequence, Mirror can use an existing edge as its axis, and Rotate offers a draggable pivot gizmo. This page gives the exact order and shortcut for each command. For drawing tools see [Basic Drawing Tools](../../en/drawing/basics.md); for numeric entry see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md).
+Editing commands turn drafted geometry into a manufacturable pattern. In SaraçCAD, Move and Copy follow a **selection → base point → target** sequence, Mirror can use an existing edge as its axis, and Rotate offers a draggable pivot gizmo. This page gives the exact order and shortcut for each command. For drawing tools see [Basic Drawing Tools](/en/drawing/basics); for numeric entry see [Precision Entry and Snapping](/en/drawing/precision-and-snaps).
 
 <VideoTutorial videoId="" title="Editing commands: move, copy, mirror, rotate" />
 
@@ -122,6 +122,6 @@ Entities on a locked layer cannot be moved or deleted. If the command line repor
 
 ## Related pages
 
-- Complete tool shortcuts: [Basic Drawing Tools](../../en/drawing/basics.md)
-- Shift/Alt and numeric entry: [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md)
-- Build your first pattern: [Your First Project: Card Holder Pattern in 5 Minutes](../../en/getting-started/first-project.md)
+- Complete tool shortcuts: [Basic Drawing Tools](/en/drawing/basics)
+- Shift/Alt and numeric entry: [Precision Entry and Snapping](/en/drawing/precision-and-snaps)
+- Build your first pattern: [Your First Project: Card Holder Pattern in 5 Minutes](/en/getting-started/first-project)

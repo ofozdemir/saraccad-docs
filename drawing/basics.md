@@ -4,7 +4,7 @@ description: "SaraçCAD'deki tüm çizim ve düzenleme araçlarını, kısayolla
 image: /images/editor-2d.png
 ---
 
-SaraçCAD'de çizim, sol paneldeki araç gruplarından veya komut satırından kısaltma yazılarak yapılır. Her aracın bir harf kodu vardır; iki harfli kodlar (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) 350 ms içinde art arda basılır. Bu sayfa araçları ve temel çizim akışını toplu olarak anlatır. Ölçü girişinin incelikleri için [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md), nesneleri değiştirmek için [Düzenleme Komutları](./editing.md) sayfasına bakın.
+SaraçCAD'de çizim, sol paneldeki araç gruplarından veya komut satırından kısaltma yazılarak yapılır. Her aracın bir harf kodu vardır; iki harfli kodlar (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) 350 ms içinde art arda basılır. Bu sayfa araçları ve temel çizim akışını toplu olarak anlatır. Ölçü girişinin incelikleri için [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps), nesneleri değiştirmek için [Düzenleme Komutları](/drawing/editing) sayfasına bakın.
 
 ## Araç kümesi ve kısayollar
 
@@ -83,6 +83,6 @@ Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simges
 
 ## Sonraki adımlar
 
-- Sayısal giriş, `Tab` ile alan değiştirme ve snap öncelikleri: [Hassas Ölçü ve Snap Sistemi](./precision-and-snaps.md).
-- Taşıma, çoğaltma, aynalama ve döndürme: [Düzenleme Komutları](./editing.md).
-- Uygulamayı ilk kez kullanıyorsanız: [Arayüz Turu](../getting-started/interface-tour.md).
+- Sayısal giriş, `Tab` ile alan değiştirme ve snap öncelikleri: [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps).
+- Taşıma, çoğaltma, aynalama ve döndürme: [Düzenleme Komutları](/drawing/editing).
+- Uygulamayı ilk kez kullanıyorsanız: [Arayüz Turu](/getting-started/interface-tour).

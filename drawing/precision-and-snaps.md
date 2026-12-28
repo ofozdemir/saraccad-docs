@@ -4,7 +4,7 @@ description: "SaraçCAD'de komut satırıyla milimetre girişi, göreli koordina
 image: /images/editor-2d.png
 ---
 
-SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığınız sayılar** ve **fare imlecinin yakalandığı geometrik noktalar**. İkisini birlikte kullanarak kalıbı milimetre hassasiyetinde çizersiniz. Bu sayfa sayısal giriş biçimlerini, snap türlerini ve klavye ile hassas yerleştirmeyi ayrıntılı olarak anlatır. Araç listesi için [Temel Çizim Araçları](./basics.md), nesne değiştirme için [Düzenleme Komutları](./editing.md) sayfasına bakın.
+SaraçCAD'de doğru ölçü iki kaynaktan gelir: **komut satırına yazdığınız sayılar** ve **fare imlecinin yakalandığı geometrik noktalar**. İkisini birlikte kullanarak kalıbı milimetre hassasiyetinde çizersiniz. Bu sayfa sayısal giriş biçimlerini, snap türlerini ve klavye ile hassas yerleştirmeyi ayrıntılı olarak anlatır. Araç listesi için [Temel Çizim Araçları](/drawing/basics), nesne değiştirme için [Düzenleme Komutları](/drawing/editing) sayfasına bakın.
 
 ## Komut satırı ile sayısal giriş
 
@@ -91,6 +91,6 @@ Snap toleransı ekran pikseli cinsindendir. Çok fazla yakınlaştırıp küçü
 
 ## İlgili sayfalar
 
-- Tüm araçlar ve katmanlar: [Temel Çizim Araçları](./basics.md)
-- Taşıma, kopyalama ve aynalama: [Düzenleme Komutları](./editing.md)
-- Arayüzdeki snap ve grid düğmeleri: [Arayüz Turu](../getting-started/interface-tour.md)
+- Tüm araçlar ve katmanlar: [Temel Çizim Araçları](/drawing/basics)
+- Taşıma, kopyalama ve aynalama: [Düzenleme Komutları](/drawing/editing)
+- Arayüzdeki snap ve grid düğmeleri: [Arayüz Turu](/getting-started/interface-tour)

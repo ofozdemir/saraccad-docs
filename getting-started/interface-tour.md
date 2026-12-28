@@ -4,7 +4,7 @@ description: "SaraçCAD'in üst menüsünü, sol araç çubuğunu, 2D tuvali, sa
 image: /images/editor-2d.png
 ---
 
-SaraçCAD açıldığında ekran beş ana bölgeye ayrılır: üst menü, sol panel, ortadaki 2D tuval, sağ panel ve alttaki komut satırı. Bu tur her bölgenin ne işe yaradığını ve bir çizim oturumunda hangi sırayla kullanıldığını anlatır. Uygulamanın genel amacı için [SaraçCAD Nedir?](./what-is-saraccad.md) sayfasını, hızlı başlangıç için [İlk Projeniz](./first-project.md) sayfasını okuyun.
+SaraçCAD açıldığında ekran beş ana bölgeye ayrılır: üst menü, sol panel, ortadaki 2D tuval, sağ panel ve alttaki komut satırı. Bu tur her bölgenin ne işe yaradığını ve bir çizim oturumunda hangi sırayla kullanıldığını anlatır. Uygulamanın genel amacı için [SaraçCAD Nedir?](/getting-started/what-is-saraccad) sayfasını, hızlı başlangıç için [İlk Projeniz](/getting-started/first-project) sayfasını okuyun.
 
 ## Ekranın beş bölgesi
 
@@ -27,7 +27,7 @@ Komut satırına odaklanmak için `Ctrl/⌘ + K` kullanın. Argument almayan kom
 1. **Yeni bir çizim açın.** Üst menüde *Dosya → Yeni Proje* veya `Ctrl/⌘ + N`.
 2. **Izgarayı ve snap'i gözlemleyin.** Tuvaldeki noktalar grid aralığına karşılık gelir. `G` ızgarayı, `K` nesne yakalamayı açıp kapatır. Varsayılan yakalama toleransı yaklaşık **8 ekran pikselidir**; yakınlaştırdığınızda mm cinsinden tolerans küçülür, ekrandaki his aynı kalır.
 3. **Bir araç seçin.** Sol panelde *Çizim* grubundan *Dikdörtgen*'i (`R`) tıklayın veya komut satırına `R` yazıp `Enter`'a basın.
-4. **Tuvalde çizin.** İlk köşeyi tıklayın, ikinci köşeyi tıklayın ya da komut satırına `90,55` yazın. Ayrıntılar için [Hassas Ölçü ve Snap Sistemi](../drawing/precision-and-snaps.md).
+4. **Tuvalde çizin.** İlk köşeyi tıklayın, ikinci köşeyi tıklayın ya da komut satırına `90,55` yazın. Ayrıntılar için [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps).
 5. **Sağ panelden katmanı değiştirin.** *Katman Yöneticisi*'nde aktif katmanı *Kesim Çizgisi* olarak bırakın; dikiş ve referans çizgilerini ayrı katmanlara taşıyın.
 6. **Görünümü kaydırın.** Fare tekerleği yakınlaştırır; orta tuş, sağ tuş veya `PAN` aracıyla görünüm kaydırılır. Boş tuvalde `Alt + sürükleme` de kaydırma yapar.
 7. **Kaydedin.** `Ctrl/⌘ + S` buluta öncelikli kaydeder; `Ctrl/⌘ + Shift + S` yerel `.sarac` dosyası olarak farklı kaydeder.
@@ -53,7 +53,7 @@ Bir katmanı kilitlediyseniz ve nesne "taşınamadı" uyarısı alıyorsanız ö
 
 ## Klavye kısayolları
 
-Aşağıdaki kısayollar çizim araçları dışındaki genel işlemleri kapsar. Araç kısayollarının tam listesi [Temel Çizim Araçları](../drawing/basics.md) sayfasındadır.
+Aşağıdaki kısayollar çizim araçları dışındaki genel işlemleri kapsar. Araç kısayollarının tam listesi [Temel Çizim Araçları](/drawing/basics) sayfasındadır.
 
 | Kısayol | İşlev |
 | --- | --- |

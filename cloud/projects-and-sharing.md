@@ -78,7 +78,7 @@ Aynı proje/e-posta çifti yeniden eklendiğinde kayıt güncellenir (upsert); y
 
 ## Topluluk, kota ve yedekleme
 
-Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($9/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($19/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](./pricing-and-plans.md) sayfasındadır.
+Bulut kotası plana göre değişir: **Ücretsiz 1 özel + 10 herkese açık**, **Pro ($9/ay) 50 özel + sınırsız herkese açık**, **Pro Max ($19/ay) sınırsız özel + sınırsız herkese açık**. Kotaya ulaşıldığında çalışmanızı `.sarac` olarak indirebilirsiniz; ayrıntılar [Abonelik Planları ve Fiyatlandırma](/cloud/pricing-and-plans) sayfasındadır.
 
 1. **Topluluk Projeleri** sekmesinde proje, açıklama, kategori veya üreticiye göre arama yapın.
 2. Sıralama ve kategori filtrelerini kullanın; kartlar küçük resim, başlık ve sahip bilgisi gösterir.
@@ -92,6 +92,6 @@ Paylaşım işlemleri giriş ve Supabase yapılandırması gerektirir. Yapıland
 
 ## İlgili sayfalar
 
-- [Klavye Kısayolları](./shortcuts.md) — dosya ve paylaşım kısayollarının tam listesi.
-- [Sıkça Sorulan Sorular](./faq.md) — ücretsiz plan, salt-okunur kopya ve biçim soruları.
-- [İçe Aktarma ve Dosya Uyumluluğu](../export/import-formats.md) — `.sarac` ve diğer dosya biçimleri.
+- [Klavye Kısayolları](/cloud/shortcuts) — dosya ve paylaşım kısayollarının tam listesi.
+- [Sıkça Sorulan Sorular](/cloud/faq) — ücretsiz plan, salt-okunur kopya ve biçim soruları.
+- [İçe Aktarma ve Dosya Uyumluluğu](/export/import-formats) — `.sarac` ve diğer dosya biçimleri.

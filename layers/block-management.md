@@ -72,16 +72,16 @@ Delik sahipliği açık `parentId` üzerinden izlenir. Bir dikiş dizisinin sahi
 - Ortak kenarda kalan delikler dahil, komşu parçaya transfer edilmiş delikler eski parçada görünmez.
 - Parça taşınırken yalnızca kendi delikleri birlikte ötelenir.
 
-Detaylı aktarım kuralları için [Delik Aktarımı ve Varlıklar](../stitching/transfer-and-accessories.md) sayfasına bakın.
+Detaylı aktarım kuralları için [Delik Aktarımı ve Varlıklar](/stitching/transfer-and-accessories) sayfasına bakın.
 
 ## Parçayı üretime hazırlama
 
 1. Konturun `cut` katmanında kapalı olduğunu doğrulayın.
 2. Blok kalınlığını gerçek deri kalınlığına (örneğin 1.2 mm veya 1.5 mm) ayarlayın.
 3. Sırça yönünü ve kat seviyesini 3D görünümde kontrol edin; gerekirse `+`/`-` ile kademeyi değiştirin.
-4. Dikiş dizilerini seçip adım aralığını ve uç tipini [Dikiş sekmesinde](../stitching/parametric-stitch.md) düzenleyin.
+4. Dikiş dizilerini seçip adım aralığını ve uç tipini [Dikiş sekmesinde](/stitching/parametric-stitch) düzenleyin.
 5. 1:1 PDF, lazer DXF veya STL çıktısında parçaya özel delik izolasyonunu doğrulayın.
 
 ::: tip
-[Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile üretilen kartlık ve cüzdan kalıplarında blok adları, kat sırası ve sırça yönleri zaten otomatik ayarlanır; yine de kalınlıkları kendi derinizle eşleştirmeniz gerekir.
+[Parametrik Kalıp Sihirbazı](/stitching/wizard) ile üretilen kartlık ve cüzdan kalıplarında blok adları, kat sırası ve sırça yönleri zaten otomatik ayarlanır; yine de kalınlıkları kendi derinizle eşleştirmeniz gerekir.
 :::

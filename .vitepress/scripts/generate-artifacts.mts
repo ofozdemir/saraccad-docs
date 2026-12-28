@@ -319,7 +319,7 @@ export function robotsTxt(options: ArtifactOptions): string {
     `User-agent: ${agent}`,
     'Allow: /screenshots/',
     'Allow: /',
-    'Disallow: /*?project=',
+    'Disallow: /api/',
     '',
   ])
   return [

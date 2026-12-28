@@ -46,4 +46,4 @@ Canlı önizleme doğru olarak görünür ve `L · N delik` etiketini taşır. M
 - Uç tipi, delik boyutu ve iplik rengi araç anındaki varsayılanlardan alınır.
 - Kaynak kilitliyse işlem reddedilir; üretim sonrası hedef temizlenir, açı ayarı korunur.
 
-İlgili araçlar: [Körük Açılımı (GU)](gusset-unroll.md) · [Parametrik Dikiş](parametric-stitch.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
+İlgili araçlar: [Körük Açılımı (GU)](/stitching/gusset-unroll) · [Parametrik Dikiş](/stitching/parametric-stitch) · [Aktarım ve Varlıklar](/stitching/transfer-and-accessories)

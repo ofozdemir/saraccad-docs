@@ -44,7 +44,7 @@ Parça kartının üstündeki **Parça görünüm ayarları** menüsünden **Dik
 Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kendi konturları içinde (kenar toleransı dahil) filtrelenir; komşu parçaya transfer edilmiş delikler kaynak parçanın şablonunda görünmez. Bu sayede karşılıklı dikişlerde delikler iki parçada tekrar çizilmez.
 
 ::: warning
-2D çizimde kapalı kontur yoksa **Parça Havuzu** boş kalır. Önce kesim katmanında kapalı bir şekil çizin ve `Ctrl/⌘ + G` ile blok oluşturun. Ayrıntılar için [Blok Yönetimi](../layers/block-management.md) sayfasına bakın.
+2D çizimde kapalı kontur yoksa **Parça Havuzu** boş kalır. Önce kesim katmanında kapalı bir şekil çizin ve `Ctrl/⌘ + G` ile blok oluşturun. Ayrıntılar için [Blok Yönetimi](/layers/block-management) sayfasına bakın.
 :::
 
 ## BOM tablosunu düzenleme
@@ -61,7 +61,7 @@ Bir dikiş dizisinin yalnızca **bir sahibi** olabilir. Delikler parçanın kend
 4. Kutuyu yeniden boyutlandırdığınızda yazı boyutu, satır aralığı ve kenarlıklar birlikte ölçeklenir; içerik kırpılmaz.
 
 ::: tip
-BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](../stitching/parametric-stitch.md) sayfasındaki yeniden üretme adımlarını uygulayın.
+BOM'daki `Dikiş Uzunluğu` alanı iplik tüketimi tahminidir. Gerçek değişim bir dikiş dizisinin adımını (`pitch`) değiştirdiğinizde [Parametrik Dikiş](/stitching/parametric-stitch) sayfasındaki yeniden üretme adımlarını uygulayın.
 :::
 
 ### Otomatik donanım adetleri
@@ -106,4 +106,4 @@ Parça blokları 1:1 kilitlidir; sayfada küçültüp büyütmek ölçüyü değ
 1. Her parçanın doğru sayfada ve sayfa sınırları içinde olduğunu kontrol edin.
 2. Dikiş deliklerinin yalnızca ilgili parçada göründüğünü doğrulayın.
 3. BOM satırlarının ad, adet ve kalınlık değerlerini gerçek malzemeyle karşılaştırın.
-4. Kılavuz PDF'ini yazdırıp `50 mm` ölçek kutusunu ölçün; ardından [1:1 PDF](../export/pdf-1to1.md) çıktısıyla aynı ölçek kontrolünü tekrarlayın.
+4. Kılavuz PDF'ini yazdırıp `50 mm` ölçek kutusunu ölçün; ardından [1:1 PDF](/export/pdf-1to1) çıktısıyla aynı ölçek kontrolünü tekrarlayın.

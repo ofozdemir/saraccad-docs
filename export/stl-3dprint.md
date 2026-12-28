@@ -58,7 +58,7 @@ Delik çapını yazıcınızın çözünürlüğüne göre ayarlayın. `1 mm` al
 4. Parçalar satır genişliği `220 mm`'yi aşacak şekilde dizilmez; yeni satıra geçilir ve satırlar arası `10 mm` boşluk bırakılır.
 
 ::: tip
-Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geçerlidir. Kuralların arka planı için [Blok ve Parça Yönetimi](../layers/block-management.md) ve [Delik Aktarımı](../stitching/transfer-and-accessories.md) sayfalarına bakın.
+Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geçerlidir. Kuralların arka planı için [Blok ve Parça Yönetimi](/layers/block-management) ve [Delik Aktarımı](/stitching/transfer-and-accessories) sayfalarına bakın.
 :::
 
 ## Slicer kontrol listesi
@@ -66,8 +66,8 @@ Aynı izolasyon kuralları montaj kılavuzunda ve PDF/DXF çıktısında da geç
 1. STL dosyasını slicer'da açın; birim **mm**, taban **`z = 0`**, yön **Z-up** olmalı.
 2. Toplam boyutları önizlemedeki `G × Y × K` bilgisiyle karşılaştırın.
 3. Delik sayısını ve çapını kontrol edin; delikler kapanmışsa çapı artırın veya duvar kalınlığını değiştirin.
-4. Gerekirse [Parametrik Kalıp Sihirbazı](../stitching/wizard.md) ile kartlık/cüzdan şablonu üretip aynı STL ayarlarını uygulayın.
-5. Gerçek kesim şablonu için [1:1 PDF](./pdf-1to1.md) veya [Lazer DXF](./dxf-laser.md) çıktısını kullanın; STL yalnızca yazıcı şablonudur.
+4. Gerekirse [Parametrik Kalıp Sihirbazı](/stitching/wizard) ile kartlık/cüzdan şablonu üretip aynı STL ayarlarını uygulayın.
+5. Gerçek kesim şablonu için [1:1 PDF](/export/pdf-1to1) veya [Lazer DXF](/export/dxf-laser) çıktısını kullanın; STL yalnızca yazıcı şablonudur.
 
 ::: warning
 STL, deri kesim dosyası yerine geçmez. Şablonu yazdırıp kenarlarını ölçtükten sonra nihai kalıbı PDF/DXF'den üretin.

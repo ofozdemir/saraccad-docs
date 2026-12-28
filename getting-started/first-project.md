@@ -8,7 +8,7 @@ Bu kılavuzda 85,6 × 54 mm kredi kartı ölçüsüne göre bir kartlık kalıb�
 
 <VideoTutorial videoId="" title="İlk proje: 5 dakikada kartlık kalıbı" />
 
-Ön koşul yoktur: uygulamayı açın ve boş bir çalışma alanıyla başlayın. Araçların ne işe yaradığını merak ediyorsanız [Arayüz Turu](./interface-tour.md) ve [Temel Çizim Araçları](../drawing/basics.md) sayfalarını takip edebilirsiniz.
+Ön koşul yoktur: uygulamayı açın ve boş bir çalışma alanıyla başlayın. Araçların ne işe yaradığını merak ediyorsanız [Arayüz Turu](/getting-started/interface-tour) ve [Temel Çizim Araçları](/drawing/basics) sayfalarını takip edebilirsiniz.
 
 ## Beş dakikalık çalışma planı
 
@@ -59,14 +59,14 @@ Varlık kütüphanesindeki ölçüler gerçek ürün ölçüleridir. Kredi kart�
 
 4. Değerleri değiştirdikten sonra tuvaldeki deliklerin yeniden dağıldığını gözlemleyin. Yumuşak yaylarda delikler **yay uzunluğuna göre**, sert köşelerde ise köşe optimizasyonuna göre yerleştirilir.
 
-Dikiş sisteminin ayrıntıları için [Temel Çizim Araçları](../drawing/basics.md) ve [Düzenleme Komutları](../drawing/editing.md) sayfalarına dönün.
+Dikiş sisteminin ayrıntıları için [Temel Çizim Araçları](/drawing/basics) ve [Düzenleme Komutları](/drawing/editing) sayfalarına dönün.
 
 ## Adım 4 — 3D montajda kontrol
 
 1. Üst menüden **3D Montaj Görünümü**'ne geçin.
 2. Parçayı fare ile sürükleyerek döndürün; deri dokusu ve iplik rengi gerçek zamanlı güncellenir.
 3. Sağ panelden deri kalınlığını ve kat sırasını kontrol edin. Kartlık için ince vaketa (veg-tan) dokusu ve 1–1,2 mm kalınlık makul bir başlangıçtır.
-4. Gerekirse kapağı `MI` ile aynalayın veya `RO` ile döndürün; düzenleme adımları için [Düzenleme Komutları](../drawing/editing.md) sayfasına bakın.
+4. Gerekirse kapağı `MI` ile aynalayın veya `RO` ile döndürün; düzenleme adımları için [Düzenleme Komutları](/drawing/editing) sayfasına bakın.
 
 ::: tip
 3D görünümde parçalar 1:1 kilitlidir. Görseli sürükleyerek döndürmek geometriyi değiştirmez; ölçüleri daima 2D tuvaldeki komut satırıyla doğrulayın.

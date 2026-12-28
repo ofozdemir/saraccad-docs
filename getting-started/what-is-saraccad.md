@@ -6,7 +6,7 @@ image: /images/editor-2d.png
 
 SaraçCAD; deri kalıplarını **milimetre hassasiyetinde** çizmenizi, aynı geometriyi dikiş deliklerine dönüştürmenizi ve tek bir proje dosyasından 1:1 PDF, lazer DXF, 3D yazıcı STL ve 3D montaj görünümü üretmenizi sağlayan tarayıcı tabanlı bir CAD çalışma alanıdır. Klasik çizim programlarının aksine araçlar deri işçiliğine özeldir: kesim hattı, dikiş payı, yapıştırma alanı, katlama izi ve lazer kazıma ayrı katmanlarda tutulur.
 
-Bu sayfa ürünün ne yaptığını ve bir kalıbın fikirden üretime kadar hangi adımlardan geçtiğini anlatır. Uygulamayı ilk kez açıyorsanız önce [Arayüz Turu](./interface-tour.md) sayfasını, ilk kalıbınızı hemen çizmek istiyorsanız [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](./first-project.md) sayfasını okuyun.
+Bu sayfa ürünün ne yaptığını ve bir kalıbın fikirden üretime kadar hangi adımlardan geçtiğini anlatır. Uygulamayı ilk kez açıyorsanız önce [Arayüz Turu](/getting-started/interface-tour) sayfasını, ilk kalıbınızı hemen çizmek istiyorsanız [İlk Projeniz: 5 Dakikada Kartlık Kalıbı](/getting-started/first-project) sayfasını okuyun.
 
 ## SaraçCAD tam olarak nedir?
 
@@ -40,13 +40,13 @@ SaraçCAD'de her şey milimetre cinsindendir. Komut satırına `90,55` yazdığ�
 Bir proje aşağıdaki sırayla ilerler. Bu sıra zorunlu değildir; dilediğiniz aşamaya geri dönüp düzenleme yapabilirsiniz.
 
 1. **Yeni proje açın.** `Ctrl/⌘ + N` ile boş çizim başlatın. Varlık kütüphanesinden gerçek ölçülü bir referans ekleyebilir veya sıfırdan çizebilirsiniz.
-2. **Konturu çizin.** Aktif katmanı *Kesim Çizgisi* yapın; `R` ile dikdörtgen, `P` ile kapalı polyline veya `A` ile yaylı kenarlar oluşturun. Sayısal ölçü girişi için [Hassas Ölçü ve Snap Sistemi](./../drawing/precision-and-snaps.md) sayfasına bakın.
+2. **Konturu çizin.** Aktif katmanı *Kesim Çizgisi* yapın; `R` ile dikdörtgen, `P` ile kapalı polyline veya `A` ile yaylı kenarlar oluşturun. Sayısal ölçü girişi için [Hassas Ölçü ve Snap Sistemi](/drawing/precision-and-snaps) sayfasına bakın.
 3. **Dikişi tanımlayın.** `S` (Dikiş Deliği) aracını seçip hattı tıklayın; adım aralığı ve delik tipini sağ paneldeki *Dikiş Deliği Ayarları* bölümünden düzenleyin.
 4. **Katmanları ayırın.** Yapıştırma alanını sarı *Yapıştırma Bölgesi* katmanına, katlama eksenini yeşil *Katlama İzi* katmanına, ölçüleri gri *Referans* katmanına koyun.
 5. **Kontrol edip çıktı alın.** *3D Montaj* sekmesinde parçayı inceleyin, ardından `Ctrl/⌘ + S` ile kaydedip *Dışa Aktar* menüsünden PDF/DXF/STL seçin.
 
 ::: warning
-*Referans / Ölçü* katmanı çıktılara dahil edilmez. Ölçü çizgilerini kesim katmanında bırakırsanız lazer dosyası istenmeyen kesimler içerir. Katmanları ayırmak için [Temel Çizim Araçları](./../drawing/basics.md) sayfasındaki katman tablosunu kullanın.
+*Referans / Ölçü* katmanı çıktılara dahil edilmez. Ölçü çizgilerini kesim katmanında bırakırsanız lazer dosyası istenmeyen kesimler içerir. Katmanları ayırmak için [Temel Çizim Araçları](/drawing/basics) sayfasındaki katman tablosunu kullanın.
 :::
 
 ## Çıktılar ve kullanım amaçları
@@ -64,6 +64,6 @@ PDF'yi yazdırırken **Gerçek boyut / 100 %** seçeneğini koruyun ve sayfadaki
 
 ## Sonraki adımlar
 
-- Uygulamanın bölümlerini tanımak için [Arayüz Turu](./interface-tour.md).
-- Tıklamalarla kalıp çizmeyi öğrenmek için [Temel Çizim Araçları](../drawing/basics.md).
-- Parçaları taşımak, çoğaltmak ve simetrilemek için [Düzenleme Komutları](./../drawing/editing.md).
+- Uygulamanın bölümlerini tanımak için [Arayüz Turu](/getting-started/interface-tour).
+- Tıklamalarla kalıp çizmeyi öğrenmek için [Temel Çizim Araçları](/drawing/basics).
+- Parçaları taşımak, çoğaltmak ve simetrilemek için [Düzenleme Komutları](/drawing/editing).

@@ -59,4 +59,4 @@ Path analysis finds arc starts/ends and turns greater than `22°`. Each mark cre
 
 All entities are committed in one undo step and the first one is selected. The status bar reports `N objects created as gusset unroll · L mm`. Stitch styles (tip, hole size, thread colour) come from the current defaults at generation time.
 
-Related: [Parametric Stitch](parametric-stitch.md) · [Match Stitch Length (MD)](match-stitch-length.md) · [Transfer & Accessories](transfer-and-accessories.md)
+Related: [Parametric Stitch](/en/stitching/parametric-stitch) · [Match Stitch Length (MD)](/en/stitching/match-stitch-length) · [Transfer & Accessories](/en/stitching/transfer-and-accessories)

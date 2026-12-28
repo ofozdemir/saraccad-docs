@@ -4,7 +4,7 @@ description: "Learn every SaraçCAD drawing and editing tool, its shortcut and l
 image: /images/editor-2d.png
 ---
 
-In SaraçCAD you draw either from the tool groups in the left panel or by typing a shortcut in the command line. Every tool has a letter code; two-letter codes (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) must be typed within 350 ms. This page collects the tools and the basic drawing flow. For numeric entry details see [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md); for modifying objects see [Editing Commands](../../en/drawing/editing.md).
+In SaraçCAD you draw either from the tool groups in the left panel or by typing a shortcut in the command line. Every tool has a letter code; two-letter codes (`CO`, `MI`, `TR`, `EX`, `RO`, `YK`, `BS`, `DI`) must be typed within 350 ms. This page collects the tools and the basic drawing flow. For numeric entry details see [Precision Entry and Snapping](/en/drawing/precision-and-snaps); for modifying objects see [Editing Commands](/en/drawing/editing).
 
 ## Tool set and shortcuts
 
@@ -83,6 +83,6 @@ Layer visibility is controlled with the eye icon and editability with the lock i
 
 ## Next steps
 
-- Numeric entry, `Tab` field switching and snap priorities: [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md)
-- Moving, duplicating and mirroring: [Editing Commands](../../en/drawing/editing.md)
-- First-time setup: [Interface Tour](../../en/getting-started/interface-tour.md)
+- Numeric entry, `Tab` field switching and snap priorities: [Precision Entry and Snapping](/en/drawing/precision-and-snaps)
+- Moving, duplicating and mirroring: [Editing Commands](/en/drawing/editing)
+- First-time setup: [Interface Tour](/en/getting-started/interface-tour)

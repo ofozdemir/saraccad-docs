@@ -4,7 +4,7 @@ description: "Master millimetre entry in SaraçCAD: relative coordinates, Tab fi
 image: /images/editor-2d.png
 ---
 
-Accurate dimensions in SaraçCAD come from two sources: **numbers you type into the command line** and **geometric points the cursor snaps to**. Used together, they let you draft a pattern to the millimetre. This page explains numeric formats, snap types and precise mouse/keyboard placement. See [Basic Drawing Tools](../../en/drawing/basics.md) for the tool list and [Editing Commands](../../en/drawing/editing.md) for modifying objects.
+Accurate dimensions in SaraçCAD come from two sources: **numbers you type into the command line** and **geometric points the cursor snaps to**. Used together, they let you draft a pattern to the millimetre. This page explains numeric formats, snap types and precise mouse/keyboard placement. See [Basic Drawing Tools](/en/drawing/basics) for the tool list and [Editing Commands](/en/drawing/editing) for modifying objects.
 
 ## Numeric entry in the command line
 
@@ -91,6 +91,6 @@ Snap tolerance is measured in screen pixels. When you zoom far in to edit tiny h
 
 ## Related pages
 
-- All tools and layers: [Basic Drawing Tools](../../en/drawing/basics.md)
-- Move, copy and mirror: [Editing Commands](../../en/drawing/editing.md)
-- Grid and snap buttons in the interface: [Interface Tour](../../en/getting-started/interface-tour.md)
+- All tools and layers: [Basic Drawing Tools](/en/drawing/basics)
+- Move, copy and mirror: [Editing Commands](/en/drawing/editing)
+- Grid and snap buttons in the interface: [Interface Tour](/en/getting-started/interface-tour)

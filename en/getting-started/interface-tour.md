@@ -4,7 +4,7 @@ description: "Explore SaraçCAD's top menu, left toolbar, 2D canvas, right prope
 image: /images/editor-2d.png
 ---
 
-When SaraçCAD opens, the screen is divided into five regions: the top menu, left panel, central 2D canvas, right panel and the command line at the bottom. This tour explains what each region does and in what order you use it during a drawing session. For the product overview, see [What Is SaraçCAD?](../../en/getting-started/what-is-saraccad.md); for a quick start, see [Your First Project](../../en/getting-started/first-project.md).
+When SaraçCAD opens, the screen is divided into five regions: the top menu, left panel, central 2D canvas, right panel and the command line at the bottom. This tour explains what each region does and in what order you use it during a drawing session. For the product overview, see [What Is SaraçCAD?](/en/getting-started/what-is-saraccad); for a quick start, see [Your First Project](/en/getting-started/first-project).
 
 ## The five screen regions
 
@@ -27,7 +27,7 @@ Press `Ctrl/⌘ + K` to focus the command line. Commands that take no arguments 
 1. **Open a new drawing.** Use *File → New Project* in the top menu or press `Ctrl/⌘ + N`.
 2. **Observe the grid and snapping.** Grid points on the canvas represent millimetres. `G` toggles the grid and `K` toggles object snapping. The default snap tolerance is roughly **8 screen pixels**, not a fixed millimetre value: zooming in reduces the tolerance in world units while the on-screen feel stays the same.
 3. **Choose a tool.** In the left panel's *Draw* group pick *Rectangle* (`R`), or type `R` in the command line and press `Enter`.
-4. **Draw on the canvas.** Click the first corner, then the second corner, or type `90,55` in the command line. See [Precision Entry and Snapping](../../en/drawing/precision-and-snaps.md).
+4. **Draw on the canvas.** Click the first corner, then the second corner, or type `90,55` in the command line. See [Precision Entry and Snapping](/en/drawing/precision-and-snaps).
 5. **Set the layer in the right panel.** In the *Layer Manager*, keep *Cut Line* active; move stitch and reference geometry to their own layers.
 6. **Pan the view.** The mouse wheel zooms; the middle button, right button or `PAN` tool pans. `Alt + drag` on empty canvas also pans.
 7. **Save.** `Ctrl/⌘ + S` saves to the cloud first; `Ctrl/⌘ + Shift + S` saves a local `.sarac` file.
@@ -53,7 +53,7 @@ If you locked a layer and see "objects could not be moved", unlock it first. Loc
 
 ## Keyboard shortcuts
 
-The following shortcuts cover general operations outside drawing tools. The full tool list is in [Basic Drawing Tools](../../en/drawing/basics.md).
+The following shortcuts cover general operations outside drawing tools. The full tool list is in [Basic Drawing Tools](/en/drawing/basics).
 
 | Shortcut | Action |
 | --- | --- |

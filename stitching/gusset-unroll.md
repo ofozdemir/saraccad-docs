@@ -59,4 +59,4 @@ Komut satırından `40` genişliği, `40,3` genişlik ve payı birlikte ayarlar.
 
 Tüm nesneler tek geri alma adımına yazılır ve ilk nesne seçilir. Durum çubuğu `N nesne körük açılımı olarak oluşturuldu · L mm` mesajını gösterir. Dikiş stilleri (uç tipi, delik boyutu, iplik rengi) araç anındaki varsayılanlardan alınır.
 
-İlgili araçlar: [Parametrik Dikiş](parametric-stitch.md) · [Denk Dikiş (MD)](match-stitch-length.md) · [Aktarım ve Varlıklar](transfer-and-accessories.md)
+İlgili araçlar: [Parametrik Dikiş](/stitching/parametric-stitch) · [Denk Dikiş (MD)](/stitching/match-stitch-length) · [Aktarım ve Varlıklar](/stitching/transfer-and-accessories)

@@ -8,7 +8,7 @@ In this guide you will create a card holder pattern for a standard 85.6 × 54 mm
 
 <VideoTutorial videoId="" title="Your first project: card holder pattern in 5 minutes" />
 
-No prerequisites: open the app and start with an empty workspace. If you want to know what each tool does, follow the [Interface Tour](../../en/getting-started/interface-tour.md) and [Basic Drawing Tools](../../en/drawing/basics.md).
+No prerequisites: open the app and start with an empty workspace. If you want to know what each tool does, follow the [Interface Tour](/en/getting-started/interface-tour) and [Basic Drawing Tools](/en/drawing/basics).
 
 ## Five-minute work plan
 
@@ -59,14 +59,14 @@ Asset dimensions are real product dimensions. A credit card is 85.6 × 54 mm, a 
 
 4. After changing a value, watch the holes redistribute on the canvas. Along smooth arcs, holes are spaced by **arc length**; at hard corners, corner optimisation controls placement.
 
-For more on the stitching engine, return to [Basic Drawing Tools](../../en/drawing/basics.md) and [Editing Commands](../../en/drawing/editing.md).
+For more on the stitching engine, return to [Basic Drawing Tools](/en/drawing/basics) and [Editing Commands](/en/drawing/editing).
 
 ## Step 4 — Check in 3D assembly
 
 1. Switch to **3D Assembly View** from the top menu.
 2. Drag the part with the mouse to orbit it; the leather grain and thread colour update in real time.
 3. Check leather thickness and layer order in the right panel. For a card holder, a fine veg-tan texture and 1–1.2 mm thickness are a sensible start.
-4. If needed, mirror the flap with `MI` or rotate it with `RO`; see [Editing Commands](../../en/drawing/editing.md).
+4. If needed, mirror the flap with `MI` or rotate it with `RO`; see [Editing Commands](/en/drawing/editing).
 
 ::: tip
 Parts in the 3D view are locked at 1:1. Orbiting with the mouse never changes geometry; always verify measurements in the 2D canvas command line.

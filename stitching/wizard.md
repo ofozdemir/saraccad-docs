@@ -57,12 +57,12 @@ Dikiş yolları `stitch` katmanındaki polyline nesneleridir; her delik dizisi b
 
 ## Ürettikten sonra kontrol ve düzenleme
 
-1. [Katman Sistemi](../layers/layer-system.md) sayfasındaki yöntemle katman yöneticisini açın: kesim konturları `cut`, dikiş yolları ve delikler `stitch`, katlama izi varsa `crease` katmanındadır.
+1. [Katman Sistemi](/layers/layer-system) sayfasındaki yöntemle katman yöneticisini açın: kesim konturları `cut`, dikiş yolları ve delikler `stitch`, katlama izi varsa `crease` katmanındadır.
 2. Dikiş deliklerini görmüyorsanız **Görünüm Ayarları** > **Dikiş deliklerini göster** seçeneğini açın.
-3. Bir bloğu veya deliğe tıklayın; [Parametrik Dikiş Motoru](./parametric-stitch.md) sayfasındaki adımlarla adım aralığını, uç tipini ve iplik görünümünü değiştirin.
+3. Bir bloğu veya deliğe tıklayın; [Parametrik Dikiş Motoru](/stitching/parametric-stitch) sayfasındaki adımlarla adım aralığını, uç tipini ve iplik görünümünü değiştirin.
 4. Ortak dikiş hatlarındaki delikler zaten her parçada kendi kopyasıyla ve aynı koordinatta bulunur. Yeni bir parça eklemediyseniz ayrıca aktarım çalıştırmayın.
-5. Blok kalınlıklarını kullandığınız derinin gerçek kalınlığına ayarlayın; 3D görünümde kat sırasını ve sırça yönünü kontrol edin. Ayrıntılar [Blok ve Parça Yönetimi](../layers/block-management.md) sayfasındadır.
-6. Yalnızca yeni bir parçaya aynı delikleri kopyalamanız gerekiyorsa [Delik Aktarımı ve Varlıklar](./transfer-and-accessories.md) adımlarını izleyin.
+5. Blok kalınlıklarını kullandığınız derinin gerçek kalınlığına ayarlayın; 3D görünümde kat sırasını ve sırça yönünü kontrol edin. Ayrıntılar [Blok ve Parça Yönetimi](/layers/block-management) sayfasındadır.
+6. Yalnızca yeni bir parçaya aynı delikleri kopyalamanız gerekiyorsa [Delik Aktarımı ve Varlıklar](/stitching/transfer-and-accessories) adımlarını izleyin.
 
 ::: tip
 Sihirbazın dikiş delikleri normal dizilerdir; `delik-transferi:` etiketi veya `aligned` işareti taşımaz. Kaynak hattı değişirse `S` ile yeniden üretilebilirler.
