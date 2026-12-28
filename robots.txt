@@ -2,26 +2,32 @@ User-agent: *
 Allow: /screenshots/
 Allow: /
 Disallow: /api/
+Disallow: /*?project=
 
 User-agent: GPTBot
 Allow: /screenshots/
 Allow: /
 Disallow: /api/
+Disallow: /*?project=
 
 User-agent: OAI-SearchBot
 Allow: /screenshots/
 Allow: /
 Disallow: /api/
+Disallow: /*?project=
 
 User-agent: Bingbot
 Allow: /screenshots/
 Allow: /
 Disallow: /api/
+Disallow: /*?project=
 
 User-agent: Google-Extended
 Allow: /screenshots/
 Allow: /
 Disallow: /api/
+Disallow: /*?project=
 
 Sitemap: https://www.saraccad.com/sitemap.xml
+Sitemap: https://www.saraccad.com/sitemap-patterns.xml
 Sitemap: https://www.saraccad.com/docs/sitemap.xml

@@ -313,6 +313,7 @@ async function createDirectoryIndexes(outDir: string): Promise<number> {
 
 export function robotsTxt(options: ArtifactOptions): string {
   const rootSitemapUrl = new URL('sitemap.xml', options.siteUrl).toString()
+  const dynamicSitemapUrl = new URL('sitemap-patterns.xml', options.siteUrl).toString()
   const docsSitemapUrl = new URL('sitemap.xml', options.docsUrl).toString()
   const agents = ['*', 'GPTBot', 'OAI-SearchBot', 'Bingbot', 'Google-Extended']
   const groups = agents.flatMap((agent) => [
@@ -320,11 +321,13 @@ export function robotsTxt(options: ArtifactOptions): string {
     'Allow: /screenshots/',
     'Allow: /',
     'Disallow: /api/',
+    'Disallow: /*?project=',
     '',
   ])
   return [
     ...groups,
     `Sitemap: ${rootSitemapUrl}`,
+    `Sitemap: ${dynamicSitemapUrl}`,
     `Sitemap: ${docsSitemapUrl}`,
     '',
   ].join('\n')
