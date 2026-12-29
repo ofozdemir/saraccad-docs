@@ -42,10 +42,10 @@ The layer list in the right panel is not just a colour legend; it is a productio
 | Stitch Line | `#4d9fff` | Dashed | Stitch allowance line and parametric holes. |
 | Glue Zone | `#f2c94c` | Hatched | Area to glue. |
 | Skiving | `#fb923c` | Dashed | Area to skive; guide only, excluded from laser cut. |
-| Edge Crease | `#5fd38a` | Dash-dot | Edge crease and liner / decorative edge line. |
+| Edge Crease | `#5fd38a` | Dash-dot | Edge crease and edge creaser. |
 | 3D Fold Axis | `#2dd4bf` | Dash-dot | 3D assembly simulation bend axis; straight line only. |
 | Laser | `#c084fc` | Dashed | Patterns and text to engrave on the surface. |
-| Stamp / Emboss | `#f0abfc` | Dashed | Stamps, lettering and kraft. |
+| Stamp / Emboss | `#f0abfc` | Dashed | Stamps/clichés, lettering and kraft. |
 | Reference / Measure | `#8b98a8` | Dashed | Helper lines excluded from output. |
 
 Each layer has an eye (visibility) and a lock icon. Entities on a locked layer can be selected but not moved or deleted. On small parts such as card holders, temporarily hiding the reference layer makes snapping faster.

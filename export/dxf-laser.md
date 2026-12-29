@@ -35,8 +35,8 @@ Başlık seçeneği açıksa DXF içine `SARACCAD - 1:1 LEATHER PATTERN`, proje 
 | Dikiş Çizgisi | `STITCH_HOLES` | `2` | Dikiş delikleri |
 | Yapıştırma Bölgesi | `GLUE_AREA` | `3` | Tıraşlanıp yapıştırılacak alan |
 | İnceltme | `SKIVE` | `30` | İnceltme kılavuz alanı (kesim değil) |
-| Kenar İzi | `CREASE` | `4` | Kenar izi / linör |
-| Baskı | `STAMP` | `5` | Klişe ve baskı işaretleri |
+| Kenar İzi | `CREASE` | `4` | Kenar izi ve kenar maatı |
+| Baskı | `STAMP` | `5` | Klişe/mühür, harf baskıları ve kraft |
 | Referans | `REFERENCE` | `8` | Ölçü ve yardımcı çizgiler |
 | Lazer | `LASER` | `6` | Kazıma geometrisi |
 

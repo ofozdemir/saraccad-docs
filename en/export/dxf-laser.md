@@ -35,8 +35,8 @@ With the header option on, DXF contains `SARACCAD - 1:1 LEATHER PATTERN`, the pr
 | Stitch Line | `STITCH_HOLES` | `2` | Stitch holes |
 | Glue Zone | `GLUE_AREA` | `3` | Areas to skive and glue |
 | Skiving | `SKIVE` | `30` | Skiving guide area (not cut) |
-| Edge Crease | `CREASE` | `4` | Edge crease / liner |
-| Stamp / Emboss | `STAMP` | `5` | Stamp and emboss marks |
+| Edge Crease | `CREASE` | `4` | Edge crease and edge creaser |
+| Stamp / Emboss | `STAMP` | `5` | Stamps/clichés, lettering and kraft |
 | Reference | `REFERENCE` | `8` | Dimensions and helpers |
 | Laser | `LASER` | `6` | Engraving geometry |
 

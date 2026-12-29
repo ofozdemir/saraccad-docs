@@ -18,10 +18,10 @@ Nine layers are ready when a project opens. Each layer has its own visible (`vis
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Area to glue |
 | `skive` | İnceltme | Skiving | `#fb923c` | dashed | Area to skive; guide only, excluded from laser cut |
-| `crease` | Kenar İzi | Edge Crease | `#5fd38a` | dashdot | Edge crease and liner (also decorative edge line) |
+| `crease` | Kenar İzi | Edge Crease | `#5fd38a` | dashdot | Edge crease and edge creaser (also decorative edge line) |
 | `fold` | 3D Katlama Ekseni | 3D Fold Axis | `#2dd4bf` | dashdot | 3D assembly simulation bend axis; straight lines only |
 | `laser` | Lazer | Laser | `#c084fc` | dashed | Patterns and text to engrave on the surface |
-| `stamp` | Baskı | Stamp / Emboss | `#f0abfc` | dashed | Stamps, lettering and kraft |
+| `stamp` | Baskı | Stamp / Emboss | `#f0abfc` | dashed | Stamps/clichés, lettering and kraft |
 | `reference` | Referans / Ölçü | Reference / Measure | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
 
 The number next to a layer shows how many entities it contains. The active layer is highlighted on its left edge; newly drawn objects are written to the active layer.

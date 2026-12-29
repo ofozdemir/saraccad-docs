@@ -18,10 +18,10 @@ Proje açıldığında dokuz katman hazır gelir. Her katmanın görünürlük (
 | `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | kesikli (`dashed`) | Dikiş payı hattı |
 | `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | taralı (`hatched`) | Yapıştırılacak alan |
 | `skive` | İnceltme | Skiving | `#fb923c` | kesikli (`dashed`) | İnceltilecek alan; kesim hattı değildir, lazer kesime girmez |
-| `crease` | Kenar İzi | Edge Crease | `#5fd38a` | çizgi-nokta (`dashdot`) | Kenar izi ve linör (aynı zamanda kenar süs çizgisi) |
+| `crease` | Kenar İzi | Edge Crease | `#5fd38a` | çizgi-nokta (`dashdot`) | Kenar izi ve kenar maatı (aynı zamanda kenar süs çizgisi) |
 | `fold` | 3D Katlama Ekseni | 3D Fold Axis | `#2dd4bf` | çizgi-nokta (`dashdot`) | 3D montaj simülasyonu büküm ekseni; yalnızca düz çizgi kabul eder |
 | `laser` | Lazer | Laser | `#c084fc` | kesikli (`dashed`) | Yüzeye işlenecek desen ve yazılar |
-| `stamp` | Baskı | Stamp / Emboss | `#f0abfc` | kesikli (`dashed`) | Klişe, harf baskıları ve kraft |
+| `stamp` | Baskı | Stamp / Emboss | `#f0abfc` | kesikli (`dashed`) | Klişe/mühür, harf baskıları ve kraft |
 | `reference` | Referans / Ölçü | Reference / Measure | `#8b98a8` | kesikli (`dashed`) | Ölçü ve yerleşim yardımcıları; **çıktıya dahil edilmez** |
 
 Katman listesindeki sayı, o katmandaki nesne sayısını gösterir. Aktif katmanın sol kenarı vurgulanır; yeni çizilen nesneler aktif katmana yazılır.

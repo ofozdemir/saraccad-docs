@@ -76,10 +76,10 @@ Varsayılan dokuz katman vardır. Renk kodu ve çizgi stili sabittir:
 | Dikiş Çizgisi | `#4d9fff` | Kesikli | Dikiş payı hattı ve delik dizileri. |
 | Yapıştırma Bölgesi | `#f2c94c` | Taralı | Yapıştırılacak alan; `H` ile taranır. |
 | İnceltme | `#fb923c` | Kesikli | İnceltilecek alan; kılavuzdur, lazer kesime girmez. |
-| Kenar İzi | `#5fd38a` | Kesikli-noktalı | Kenar izi ve linör / kenar süs çizgisi. |
+| Kenar İzi | `#5fd38a` | Kesikli-noktalı | Kenar izi ve kenar maatı. |
 | 3D Katlama Ekseni | `#2dd4bf` | Kesikli-noktalı | 3D montaj simülasyonu büküm ekseni; yalnızca düz çizgi. |
 | Lazer | `#c084fc` | Kesikli | Yüzeye işlenecek desen ve yazılar; `T`, `YK`. |
-| Baskı | `#f0abfc` | Kesikli | Klişe, harf baskıları ve kraft. |
+| Baskı | `#f0abfc` | Kesikli | Klişe/mühür, harf baskıları ve kraft. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Çıktılara girmeyen yardımcı çizgi ve ölçüler. |
 
 Katman görünürlüğünü göz simgesiyle, düzenlenebilirliğini kilit simgesiyle kontrol edersiniz. Gizli katmandaki nesneler snap adayı olarak da görünmez; bu, kalabalık dikiş dizilerinde çalışmayı kolaylaştırır.
