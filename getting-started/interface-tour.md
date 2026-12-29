@@ -38,11 +38,14 @@ Sağ paneldeki katman listesi yalnızca renk göstergesi değil, üretim talimat
 
 | Katman | Renk | Varsayılan çizgi stili | Açıklama |
 | --- | --- | --- | --- |
-| Kesim Çizgisi | `#ff4d4d` | Düz | Lazer kesim ana hattı. |
-| Dikiş Çizgisi | `#4d9fff` | Kesikli | Parametrik dikiş payı hattı. |
-| Yapıştırma Bölgesi | `#f2c94c` | Taralı | Tıraşlanıp yapıştırılacak alan. |
-| Katlama İzi | `#5fd38a` | Kesikli-noktalı | Katlanma ve büküm ekseni. |
-| Lazer & Baskı | `#c084fc` | Kesikli | Lazerle kazınacak yazı ve desenler. |
+| Kesim Çizgisi | `#ff4d4d` | Düz | Kesim hattı; lazer kesim ana hattı. |
+| Dikiş Çizgisi | `#4d9fff` | Kesikli | Dikiş payı hattı ve parametrik delikler. |
+| Yapıştırma Bölgesi | `#f2c94c` | Taralı | Yapıştırılacak alan. |
+| İnceltme | `#fb923c` | Kesikli | İnceltilecek alan; kılavuz, lazer kesime girmez. |
+| Kenar İzi | `#5fd38a` | Kesikli-noktalı | Kenar izi ve linör / kenar süs çizgisi. |
+| 3D Katlama Ekseni | `#2dd4bf` | Kesikli-noktalı | 3D montaj simülasyonu büküm ekseni; düz çizgi. |
+| Lazer | `#c084fc` | Kesikli | Yüzeye işlenecek desen ve yazılar. |
+| Baskı | `#f0abfc` | Kesikli | Klişe, harf baskıları ve kraft. |
 | Referans / Ölçü | `#8b98a8` | Kesikli | Çıktıya dahil edilmeyen yardımcı çizgi. |
 
 Her katmanın göz (görünürlük) ve kilit simgesi vardır. Kilitli katmandaki nesne seçilebilir ama taşınamaz; silinemez. Kartlık gibi küçük parçalarda referans katmanını geçici olarak gizlemek snap işlemini hızlandırır.

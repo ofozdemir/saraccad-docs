@@ -34,9 +34,11 @@ With the header option on, DXF contains `SARACCAD - 1:1 LEATHER PATTERN`, the pr
 | Cut Line | `CUT` | `7` | Main laser-cut path |
 | Stitch Line | `STITCH_HOLES` | `2` | Stitch holes |
 | Glue Zone | `GLUE_AREA` | `3` | Areas to skive and glue |
-| Crease / Fold | `CREASE` | `4` | Fold / bend axes |
+| Skiving | `SKIVE` | `30` | Skiving guide area (not cut) |
+| Edge Crease | `CREASE` | `4` | Edge crease / liner |
+| Stamp / Emboss | `STAMP` | `5` | Stamp and emboss marks |
 | Reference | `REFERENCE` | `8` | Dimensions and helpers |
-| Laser & Deboss | `LASER` | `7` | Engraving geometry |
+| Laser | `LASER` | `6` | Engraving geometry |
 
 Line styles are written as `CONTINUOUS` or `DASHED`. Closed polylines become `LWPOLYLINE` with bulge support, arcs become `ARC` (start/end angle group codes `50` / `51`), circles `CIRCLE` and lines `LINE`. Block references are expanded through `INSERT` / `BLOCK` pairs.
 

@@ -34,9 +34,11 @@ Başlık seçeneği açıksa DXF içine `SARACCAD - 1:1 LEATHER PATTERN`, proje 
 | Kesim Çizgisi | `CUT` | `7` | Lazer kesim ana hattı |
 | Dikiş Çizgisi | `STITCH_HOLES` | `2` | Dikiş delikleri |
 | Yapıştırma Bölgesi | `GLUE_AREA` | `3` | Tıraşlanıp yapıştırılacak alan |
-| Katlama İzi | `CREASE` | `4` | Katlama / büküm ekseni |
+| İnceltme | `SKIVE` | `30` | İnceltme kılavuz alanı (kesim değil) |
+| Kenar İzi | `CREASE` | `4` | Kenar izi / linör |
+| Baskı | `STAMP` | `5` | Klişe ve baskı işaretleri |
 | Referans | `REFERENCE` | `8` | Ölçü ve yardımcı çizgiler |
-| Lazer & Baskı | `LASER` | `7` | Kazıma geometrisi |
+| Lazer | `LASER` | `6` | Kazıma geometrisi |
 
 Çizgi stilleri DXF'te `CONTINUOUS` veya `DASHED` olarak yazılır. Kapalı çoklu çizgiler `LWPOLYLINE` (bulge destekli), yaylar `ARC` (başlangıç/bitiş açıları grup kodları `50` / `51`), daireler `CIRCLE`, doğrular `LINE` olarak aktarılır. Blok referansları `INSERT` / `BLOCK` çiftleriyle genişletilir.
 

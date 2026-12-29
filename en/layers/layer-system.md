@@ -1,6 +1,6 @@
 ---
 title: Layer System
-description: The six default layers in SaraçCAD, their colours and line styles, visibility and lock settings, and their effect on production output.
+description: The nine default layers in SaraçCAD, their colours and line styles, visibility and lock settings, and their effect on production output.
 image: /images/layer-manager.png
 ---
 
@@ -10,16 +10,19 @@ In SaraçCAD every line, polyline, arc, text object, stitch row and accessory be
 
 ## Default layers
 
-Six layers are ready when a project opens. Each layer has its own visible (`visible`) and locked (`locked`) state.
+Nine layers are ready when a project opens. Each layer has its own visible (`visible`) and locked (`locked`) state.
 
-| Layer ID | Turkish name | English name | Colour | Line style | Purpose |
+| Layer ID | Turkish name | English name | Colour | Line style | Description |
 | --- | --- | --- | --- | --- | --- |
-| `cut` | Kesim Çizgisi | Cut Line | `#ff4d4d` | solid | Main laser-cut path; the basis of production output |
-| `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line and parametric hole rows |
-| `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Areas to skive and glue |
-| `crease` | Katlama İzi | Crease / Fold | `#5fd38a` | dashdot | Folding and bending axes |
-| `laser` | Lazer & Baskı | Laser & Deboss | `#c084fc` | dashed | Text and patterns to laser-engrave |
-| `reference` | Referans / Ölçü | Reference | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
+| `cut` | Kesim Çizgisi | Cut Line | `#ff4d4d` | solid | Cut line |
+| `stitch` | Dikiş Çizgisi | Stitch Line | `#4d9fff` | dashed | Stitch allowance line |
+| `glue` | Yapıştırma Bölgesi | Glue Zone | `#f2c94c` | hatched | Area to glue |
+| `skive` | İnceltme | Skiving | `#fb923c` | dashed | Area to skive; guide only, excluded from laser cut |
+| `crease` | Kenar İzi | Edge Crease | `#5fd38a` | dashdot | Edge crease and liner (also decorative edge line) |
+| `fold` | 3D Katlama Ekseni | 3D Fold Axis | `#2dd4bf` | dashdot | 3D assembly simulation bend axis; straight lines only |
+| `laser` | Lazer | Laser | `#c084fc` | dashed | Patterns and text to engrave on the surface |
+| `stamp` | Baskı | Stamp / Emboss | `#f0abfc` | dashed | Stamps, lettering and kraft |
+| `reference` | Referans / Ölçü | Reference / Measure | `#8b98a8` | dashed | Measurement and layout helpers; **excluded from output** |
 
 The number next to a layer shows how many entities it contains. The active layer is highlighted on its left edge; newly drawn objects are written to the active layer.
 
@@ -38,7 +41,7 @@ Always draw the cut outline on `cut` and stitch holes on `stitch`. This separati
 
 | View toggle | Effect |
 | --- | --- |
-| Show non-cut layers | Shows or hides `stitch`, `glue`, `crease`, `laser` and `reference` objects on the canvas |
+| Show non-cut layers | Shows or hides `stitch`, `glue`, `skive`, `crease`, `fold`, `laser`, `stamp` and `reference` objects on the canvas |
 | Show stitch holes | Shows or hides hole markers belonging to stitch rows |
 | Dimension labels | Shows or hides dimension entity labels |
 | Block line and name | Shows or hides the block boundary and part name |
@@ -67,13 +70,13 @@ A locked image cannot be moved, rotated, resized, replaced or deleted. Images ke
 
 - **Laser DXF:** Laser cutting uses only the `cut` layer. By default the Reference layer is excluded from every output; tick **Include reference layer** in the export dialog to add reference lines and dimensions to PDF, SVG and DXF files. Stitch and crease layers do not enter the cut file.
 - **1:1 PDF:** Cut contours, stitch holes and fold lines are laid out together. Reference and measurement helpers are not printed by default; the **Include reference layer** option adds them on request.
-- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`. Every part carries only its own stitch, `Laser & Deboss` and fold marks; lower-layer marks never bleed onto upper part surfaces.
+- **3D assembly:** Blocks are extruded by their `thickness` value; stitch rows become holes and thread, and accessories create holes according to `cutsHole`. Every part carries only its own stitch, `Laser`, `Stamp / Emboss` and `Edge Crease` marks; lower-layer marks never bleed onto upper part surfaces. `Skiving` is a 2D guide layer and `3D Fold Axis` creates the 3D bend hinge.
 - **Production summary:** Cut length and area are calculated only from the `cut` layer, part count from blocks, and hole and thread length from stitch rows.
 
 A typical layer workflow:
 
 1. Activate `cut` and draw the closed part contour.
-2. Add the fold axis on `crease` and the glue area on `glue`.
+2. Add the 3D fold axis on `fold`, edge creases on `crease` and the glue area on `glue`.
 3. Place a 1:1 card or banknote template on `reference`; this object is not cut.
 4. Draw the stitch line on `stitch` and generate holes; see [Parametric Stitch Engine](/en/stitching/parametric-stitch).
 5. Connect the objects to parts with [Block and Part Management](/en/layers/block-management) and check the stack order in 3D assembly.

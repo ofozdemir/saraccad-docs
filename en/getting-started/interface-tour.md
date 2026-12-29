@@ -36,14 +36,17 @@ Press `Ctrl/⌘ + K` to focus the command line. Commands that take no arguments 
 
 The layer list in the right panel is not just a colour legend; it is a production instruction. Laser cutting reads **only the cut layer**.
 
-| Layer | Colour | Default line style | Purpose |
+| Layer | Colour | Default line style | Description |
 | --- | --- | --- | --- |
-| Cut Line | `#ff4d4d` | Solid | Main laser-cut contour. |
-| Stitch Line | `#4d9fff` | Dashed | Parametric stitch allowance line. |
-| Glue Zone | `#f2c94c` | Hatched | Area to be skived and glued. |
-| Crease / Fold | `#5fd38a` | Dash-dot | Folding and bending axis. |
-| Laser & Deboss | `#c084fc` | Dashed | Text and patterns to engrave. |
-| Reference / Dimension | `#8b98a8` | Dashed | Helper lines excluded from output. |
+| Cut Line | `#ff4d4d` | Solid | Cut line; main laser-cut contour. |
+| Stitch Line | `#4d9fff` | Dashed | Stitch allowance line and parametric holes. |
+| Glue Zone | `#f2c94c` | Hatched | Area to glue. |
+| Skiving | `#fb923c` | Dashed | Area to skive; guide only, excluded from laser cut. |
+| Edge Crease | `#5fd38a` | Dash-dot | Edge crease and liner / decorative edge line. |
+| 3D Fold Axis | `#2dd4bf` | Dash-dot | 3D assembly simulation bend axis; straight line only. |
+| Laser | `#c084fc` | Dashed | Patterns and text to engrave on the surface. |
+| Stamp / Emboss | `#f0abfc` | Dashed | Stamps, lettering and kraft. |
+| Reference / Measure | `#8b98a8` | Dashed | Helper lines excluded from output. |
 
 Each layer has an eye (visibility) and a lock icon. Entities on a locked layer can be selected but not moved or deleted. On small parts such as card holders, temporarily hiding the reference layer makes snapping faster.
 

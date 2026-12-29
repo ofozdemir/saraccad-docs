@@ -24,7 +24,8 @@ image: /images/3d-assembly.png
 | `stackLevel` | Kat taban yüksekliği / yığın sırası |
 | Dikiş dizisi (`stitch`) | Delikler + mumlu iplik görünümü |
 | `cutsHole` nesneleri | İçinde kaldığı parçada açılan kesikler |
-| Lazer & Baskı | Üst yüzeyde kazıma ve baskı izi |
+| Lazer | Üst yüzeyde kazıma izi |
+| Baskı | Üst yüzeyde klişe / kabartma baskı izi |
 | Referans objeleri ve aksesuarlar | Sahnedeki sabit ölçülü yardımcı cisimler / donanım |
 
 ::: tip
