@@ -7,67 +7,932 @@
   "redirects": [
     {
       "source": "/docs/en/docs",
-      "destination": "/docs/en",
+      "destination": "https://www.saraccad.com/docs/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/docs/",
+      "destination": "https://www.saraccad.com/docs/en",
       "statusCode": 301
     },
     {
       "source": "/docs/en/en",
-      "destination": "/docs/en",
+      "destination": "https://www.saraccad.com/docs/en",
       "statusCode": 301
     },
     {
-      "source": "/docs/en/en/:path*",
-      "destination": "/docs/en/:path*",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/drawing/editing",
-      "destination": "/docs/en/drawing/editing",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/drawing/editing/",
-      "destination": "/docs/en/drawing/editing",
+      "source": "/docs/en/en/",
+      "destination": "https://www.saraccad.com/docs/en",
       "statusCode": 301
     },
     {
       "source": "/docs/drawing/getting-started/interface-tour",
-      "destination": "/docs/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/getting-started/interface-tour",
       "statusCode": 301
     },
     {
       "source": "/docs/drawing/getting-started/interface-tour/",
-      "destination": "/docs/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/getting-started/interface-tour",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/transfer-and-accessories",
-      "destination": "/docs/stitching/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/stitching/transfer-and-accessories",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/transfer-and-accessories/",
-      "destination": "/docs/stitching/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/stitching/transfer-and-accessories",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/gusset-unroll",
-      "destination": "/docs/stitching/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/stitching/gusset-unroll",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/gusset-unroll/",
-      "destination": "/docs/stitching/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/stitching/gusset-unroll",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/wizard",
-      "destination": "/docs/stitching/wizard",
+      "destination": "https://www.saraccad.com/docs/stitching/wizard",
       "statusCode": 301
     },
     {
       "source": "/docs/stitching/parametric-stitch/wizard/",
-      "destination": "/docs/stitching/wizard",
+      "destination": "https://www.saraccad.com/docs/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/gusset-unroll/parametric-stitch",
+      "destination": "https://www.saraccad.com/docs/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/stitching/gusset-unroll/parametric-stitch/",
+      "destination": "https://www.saraccad.com/docs/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/gusset-unroll/parametric-stitch",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/gusset-unroll/parametric-stitch/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/export/dxf-laser/import-formats",
+      "destination": "https://www.saraccad.com/docs/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/export/dxf-laser/import-formats/",
+      "destination": "https://www.saraccad.com/docs/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/export/dxf-laser/import-formats",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/export/dxf-laser/import-formats/",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/drawing/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/drawing/getting-started/interface-tour/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/transfer-and-accessories/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/gusset-unroll/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/wizard",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/stitching/parametric-stitch/wizard/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/tr",
+      "destination": "https://www.saraccad.com/docs",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/tr/",
+      "destination": "https://www.saraccad.com/docs",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/tr/:path*/",
+      "destination": "https://www.saraccad.com/docs/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/tr/:path*",
+      "destination": "https://www.saraccad.com/docs/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr",
+      "destination": "https://www.saraccad.com/docs",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/",
+      "destination": "https://www.saraccad.com/docs",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/:path*/",
+      "destination": "https://www.saraccad.com/docs/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/tr/:path*",
+      "destination": "https://www.saraccad.com/docs/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/",
+      "destination": "https://www.saraccad.com/docs",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/3d/assembly-scene",
+      "destination": "https://www.saraccad.com/docs/en/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/3d/assembly-scene/",
+      "destination": "https://www.saraccad.com/docs/en/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/3d/guide-and-bom",
+      "destination": "https://www.saraccad.com/docs/en/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/3d/guide-and-bom/",
+      "destination": "https://www.saraccad.com/docs/en/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/faq",
+      "destination": "https://www.saraccad.com/docs/en/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/faq/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/mcp",
+      "destination": "https://www.saraccad.com/docs/en/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/mcp/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/pricing-and-plans",
+      "destination": "https://www.saraccad.com/docs/en/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/pricing-and-plans/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/projects-and-sharing",
+      "destination": "https://www.saraccad.com/docs/en/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/projects-and-sharing/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/shortcuts",
+      "destination": "https://www.saraccad.com/docs/en/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/cloud/shortcuts/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/basics",
+      "destination": "https://www.saraccad.com/docs/en/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/basics/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/editing",
+      "destination": "https://www.saraccad.com/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/editing/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/precision-and-snaps",
+      "destination": "https://www.saraccad.com/docs/en/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/drawing/precision-and-snaps/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/dxf-laser",
+      "destination": "https://www.saraccad.com/docs/en/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/dxf-laser/",
+      "destination": "https://www.saraccad.com/docs/en/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/import-formats",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/import-formats/",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/pdf-1to1",
+      "destination": "https://www.saraccad.com/docs/en/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/pdf-1to1/",
+      "destination": "https://www.saraccad.com/docs/en/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/stl-3dprint",
+      "destination": "https://www.saraccad.com/docs/en/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/export/stl-3dprint/",
+      "destination": "https://www.saraccad.com/docs/en/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/first-project",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/first-project/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/interface-tour/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/what-is-saraccad",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/getting-started/what-is-saraccad/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/layers/block-management",
+      "destination": "https://www.saraccad.com/docs/en/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/layers/block-management/",
+      "destination": "https://www.saraccad.com/docs/en/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/layers/layer-system",
+      "destination": "https://www.saraccad.com/docs/en/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/layers/layer-system/",
+      "destination": "https://www.saraccad.com/docs/en/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/gusset-unroll/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/match-stitch-length",
+      "destination": "https://www.saraccad.com/docs/en/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/match-stitch-length/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/parametric-stitch",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/parametric-stitch/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/transfer-and-accessories/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/wizard",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/stitching/wizard/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/3d/assembly-scene",
+      "destination": "https://www.saraccad.com/docs/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/3d/assembly-scene/",
+      "destination": "https://www.saraccad.com/docs/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/3d/guide-and-bom",
+      "destination": "https://www.saraccad.com/docs/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/3d/guide-and-bom/",
+      "destination": "https://www.saraccad.com/docs/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/faq",
+      "destination": "https://www.saraccad.com/docs/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/faq/",
+      "destination": "https://www.saraccad.com/docs/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/mcp",
+      "destination": "https://www.saraccad.com/docs/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/mcp/",
+      "destination": "https://www.saraccad.com/docs/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/pricing-and-plans",
+      "destination": "https://www.saraccad.com/docs/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/pricing-and-plans/",
+      "destination": "https://www.saraccad.com/docs/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/projects-and-sharing",
+      "destination": "https://www.saraccad.com/docs/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/projects-and-sharing/",
+      "destination": "https://www.saraccad.com/docs/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/shortcuts",
+      "destination": "https://www.saraccad.com/docs/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/cloud/shortcuts/",
+      "destination": "https://www.saraccad.com/docs/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/basics",
+      "destination": "https://www.saraccad.com/docs/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/basics/",
+      "destination": "https://www.saraccad.com/docs/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/editing",
+      "destination": "https://www.saraccad.com/docs/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/editing/",
+      "destination": "https://www.saraccad.com/docs/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/precision-and-snaps",
+      "destination": "https://www.saraccad.com/docs/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/drawing/precision-and-snaps/",
+      "destination": "https://www.saraccad.com/docs/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/dxf-laser",
+      "destination": "https://www.saraccad.com/docs/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/dxf-laser/",
+      "destination": "https://www.saraccad.com/docs/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/import-formats",
+      "destination": "https://www.saraccad.com/docs/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/import-formats/",
+      "destination": "https://www.saraccad.com/docs/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/pdf-1to1",
+      "destination": "https://www.saraccad.com/docs/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/pdf-1to1/",
+      "destination": "https://www.saraccad.com/docs/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/stl-3dprint",
+      "destination": "https://www.saraccad.com/docs/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/export/stl-3dprint/",
+      "destination": "https://www.saraccad.com/docs/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/first-project",
+      "destination": "https://www.saraccad.com/docs/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/first-project/",
+      "destination": "https://www.saraccad.com/docs/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/interface-tour/",
+      "destination": "https://www.saraccad.com/docs/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/what-is-saraccad",
+      "destination": "https://www.saraccad.com/docs/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/getting-started/what-is-saraccad/",
+      "destination": "https://www.saraccad.com/docs/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/layers/block-management",
+      "destination": "https://www.saraccad.com/docs/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/layers/block-management/",
+      "destination": "https://www.saraccad.com/docs/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/layers/layer-system",
+      "destination": "https://www.saraccad.com/docs/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/layers/layer-system/",
+      "destination": "https://www.saraccad.com/docs/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/gusset-unroll/",
+      "destination": "https://www.saraccad.com/docs/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/match-stitch-length",
+      "destination": "https://www.saraccad.com/docs/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/match-stitch-length/",
+      "destination": "https://www.saraccad.com/docs/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/parametric-stitch",
+      "destination": "https://www.saraccad.com/docs/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/parametric-stitch/",
+      "destination": "https://www.saraccad.com/docs/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/transfer-and-accessories/",
+      "destination": "https://www.saraccad.com/docs/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/wizard",
+      "destination": "https://www.saraccad.com/docs/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/stitching/wizard/",
+      "destination": "https://www.saraccad.com/docs/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/en",
+      "destination": "https://www.saraccad.com/docs/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/",
+      "destination": "https://www.saraccad.com/docs/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/3d/assembly-scene",
+      "destination": "https://www.saraccad.com/docs/en/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/3d/assembly-scene/",
+      "destination": "https://www.saraccad.com/docs/en/3d/assembly-scene",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/3d/guide-and-bom",
+      "destination": "https://www.saraccad.com/docs/en/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/3d/guide-and-bom/",
+      "destination": "https://www.saraccad.com/docs/en/3d/guide-and-bom",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/faq",
+      "destination": "https://www.saraccad.com/docs/en/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/faq/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/mcp",
+      "destination": "https://www.saraccad.com/docs/en/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/mcp/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/mcp",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/pricing-and-plans",
+      "destination": "https://www.saraccad.com/docs/en/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/pricing-and-plans/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/pricing-and-plans",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/projects-and-sharing",
+      "destination": "https://www.saraccad.com/docs/en/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/projects-and-sharing/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/projects-and-sharing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/shortcuts",
+      "destination": "https://www.saraccad.com/docs/en/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/cloud/shortcuts/",
+      "destination": "https://www.saraccad.com/docs/en/cloud/shortcuts",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/basics",
+      "destination": "https://www.saraccad.com/docs/en/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/basics/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/basics",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/editing",
+      "destination": "https://www.saraccad.com/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/editing/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/editing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/precision-and-snaps",
+      "destination": "https://www.saraccad.com/docs/en/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/drawing/precision-and-snaps/",
+      "destination": "https://www.saraccad.com/docs/en/drawing/precision-and-snaps",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/dxf-laser",
+      "destination": "https://www.saraccad.com/docs/en/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/dxf-laser/",
+      "destination": "https://www.saraccad.com/docs/en/export/dxf-laser",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/import-formats",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/import-formats/",
+      "destination": "https://www.saraccad.com/docs/en/export/import-formats",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/pdf-1to1",
+      "destination": "https://www.saraccad.com/docs/en/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/pdf-1to1/",
+      "destination": "https://www.saraccad.com/docs/en/export/pdf-1to1",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/stl-3dprint",
+      "destination": "https://www.saraccad.com/docs/en/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/export/stl-3dprint/",
+      "destination": "https://www.saraccad.com/docs/en/export/stl-3dprint",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/first-project",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/first-project/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/first-project",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/interface-tour",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/interface-tour/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/interface-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/what-is-saraccad",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/getting-started/what-is-saraccad/",
+      "destination": "https://www.saraccad.com/docs/en/getting-started/what-is-saraccad",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/layers/block-management",
+      "destination": "https://www.saraccad.com/docs/en/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/layers/block-management/",
+      "destination": "https://www.saraccad.com/docs/en/layers/block-management",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/layers/layer-system",
+      "destination": "https://www.saraccad.com/docs/en/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/layers/layer-system/",
+      "destination": "https://www.saraccad.com/docs/en/layers/layer-system",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/gusset-unroll",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/gusset-unroll/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/gusset-unroll",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/match-stitch-length",
+      "destination": "https://www.saraccad.com/docs/en/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/match-stitch-length/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/match-stitch-length",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/parametric-stitch",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/parametric-stitch/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/parametric-stitch",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/transfer-and-accessories",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/transfer-and-accessories/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/transfer-and-accessories",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/wizard",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/stitching/wizard/",
+      "destination": "https://www.saraccad.com/docs/en/stitching/wizard",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/:path*/",
+      "destination": "https://www.saraccad.com/docs/en/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/en/en/:path*",
+      "destination": "https://www.saraccad.com/docs/en/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/docs/:path*/",
+      "destination": "https://www.saraccad.com/docs/:path*",
       "statusCode": 301
     }
   ],

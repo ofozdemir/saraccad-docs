@@ -88,7 +88,19 @@ function routeFromFile(file: string): { route: string; lang: 'tr' | 'en' } {
 }
 
 export function urlFor(route: string, docsUrl: string): string {
-  const clean = route.replace(/^\/+|\/+$/g, '')
+  const withoutQuery = route.split(/[?#]/, 1)[0] ?? ''
+  const segments = withoutQuery
+    .split('/')
+    .map((segment) => segment.trim())
+    .filter((segment) => segment.length > 0)
+  while (segments[0] === 'docs') segments.shift()
+  // Canonical Turkish docs have no locale prefix; drop duplicated or explicit
+  // `tr` prefixes, and collapse repeated `en` prefixes.
+  while (segments[0] === 'en' && segments[1] === 'en') segments.shift()
+  while (segments[0] === 'tr' && segments[1] === 'tr') segments.shift()
+  if (segments[0] === 'tr') segments.shift()
+  if (segments[0] === 'en' && segments[1] === 'docs') segments.splice(1, 1)
+  const clean = segments.join('/')
   const url = new URL(clean, docsUrl)
   url.search = ''
   url.hash = ''

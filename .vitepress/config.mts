@@ -152,11 +152,20 @@ export default defineConfig({
     ['meta', { name: 'generator', content: 'VitePress' }],
   ],
   // VitePress links its locale home (navbar logo, home link) as `/docs/` and
-  // `/docs/en/`. The canonical policy is no trailing slash, so normalize every
-  // emitted `/docs...` HTML href at build time instead of relying on a 308.
+  // `/docs/en/`, and older builds emitted duplicated `/docs/en/en/...` or
+  // `/docs/tr/tr/...` links. The canonical policy is no trailing slash and a
+  // single locale prefix, so normalize every emitted `/docs...` HTML href at
+  // build time instead of relying on a redirect hop.
   transformHtml: (code) => code.replace(
-    /href="(\/docs(?:\/[^"]*)?)\/"/g,
-    'href="$1"',
+    /href="(\/docs(?:\/[^"]*)?)"/g,
+    (_match, rawHref: string) => {
+      const normalized = rawHref
+        .replace(/^\/docs\/en\/en(?=\/|$)/, '/docs/en')
+        .replace(/^\/docs\/tr\/tr(?=\/|$)/, '/docs/tr')
+        .replace(/^\/docs\/tr(?=\/|$)/, '/docs')
+        .replace(/\/+$/, '')
+      return `href="${normalized || '/docs'}"`
+    },
   ),
   buildEnd: (siteConfig) => generateDocsArtifacts(siteConfig, { siteUrl: SITE_URL, docsUrl: DOCS_URL }),
   locales: {
